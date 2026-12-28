@@ -1,0 +1,9 @@
+define sum(x,y) {
+return x+y
+}
+
+print "  Enter x and y value.\n\n"
+print "x=? "; x = read()
+print "y=? "; y = read()
+sum(x,y)
+quit

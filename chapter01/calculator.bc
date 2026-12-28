@@ -1,0 +1,17 @@
+#!/bin/bc -lq 
+scale=2
+print "\nA Simple Arithmetic Calculator using bc\n"
+print "  Enter x and y value then select an operation.\n\n"
+
+  print "x=? "; x = read()
+  print "y=? "; y = read()
+  print "Choose an operation: addition (1), subtraction (2), multiplication (3), division (4), "; op = read()
+
+  if (op == 1) print "Addition: ", x, "+", y, "=", x+y;
+  if (op == 2) print "Subtraction: ", x, "-", y, "=", x-y;
+  if (op == 3) print "Multiplication: ", x, "*", y, "=", x*y;
+  if (op == 4) print "Division: ", x, "/", y, "=", x/y;
+
+print "\n\n"
+
+quit

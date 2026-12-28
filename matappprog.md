@@ -2,11 +2,11 @@
 
 by Lev Lafayette
 
-ISBN-10: 
+ISBN-10: 099-4-337-329
 
 ISBN-13: 978-0-9943373-2-0
 
-Mathematical Applications and Programming: R, Octave, Maxima and Gretl by Lev Lafayette, 2015
+Mathematical Applications and Programming: R, Octave, Maxima by Lev Lafayette, 2015, 2021, 2026
 
 Published by the Victorian Partnership for Advanced Computing (trading as V3 Alliance) .
 
@@ -16,71 +16,84 @@ Cover art composed by Michael D'Silva, featuring several clusters operated by th
 
 All trademarks are property of their respective owners.
 
-
 ## Table of Contents
 
 0.0 Introduction
-0.1 Foreword
-0.2 Preface
+0.1 Preface
 
-1.0 Statistical Computation with R
-1.1 About R and Setup
-1.2 Invoking, Help, and Quitting
-1.3 Calculations and Assignment
-1.4 Data Types
-1.5 Numerical Vectors
-1.6 Logical Vectors
-1.7 Character and Index Vectors
-1.8 Objects, Modes, and Class
-1.9 Factors
-1.10 Simple Arrays and Matrices
-1.11 Linear Equations, Eigenvalues, and Decomposition
-1.12 Matrix Creation, Concatenation, and Frequency
-1.13 Lists and Data Frames
-1.14 Files, Data, and Editing
-1.15 Probability
-1.16 Basic Statistical Models
-1.17 Conditions, Loops, and Functions 
-1.18 Graphics
+1.0 Linux Shell Tools, bc, Datamash
+1.1 Shell Arithmetic
+1.2 Basic Calculator (bc)
+1.3 Datamash
 
-2.0 Numerical Computations with Octave
-2.1 About Octave and Setup
-2.2 Help, Editing, and Errors
-2.3 Data and Argumentation Types
-2.4 Numerical Data Types
-2.5 Strings
-2.6 Simple Matrix Mathematics
-2.7 Variables and Operations
-2.8 Manipulating Matrices
-2.9 Indexing Matrices
-2.10 Polynomials
-2.11 Functions
-2.12 Global Variables, Conditions, and Loops
-2.13 Graphics
-2.14 Octave and MATLAB(R)
+2.0 Statistical Computing with R
+2.1 The Relationship between Mathematics and Statistics
+2.2 About R and Setup
+2.3 An Overview of R
+2.4 File Management
+2.5 Arrays and Matrices
+2.6 Datatypes, Objects, and Factors
+2.7 Operators, Conditionals, Loops
+2.8 Functions
+2.9 Probability
+2.10 Graphics
+2.11 Profiling
+2.12 High Performance Computing
 
-3.0 Symbolic Computation with Maxima
-3.1 About Maxima and Installation
+3.0 Numerical Computations with Octave
+3.1 About Octave and Setup
 3.2 Help, Editing, and Errors
-3.3 Operators and Expressions
-3.4 Datatypes
-3.5 Plots and Files
-3.6 Polynominals
-3.7 Special and Elliptic Functions
-3.8 Differentiation, Integration, and Differential Equations
-3.9 Matrices and Linear Equations
-3.10 Programming Maxima
+3.3 Data and Argumentation Types
+3.4 Numerical Data Types
+3.5 Strings
+3.6 Simple Matrix Mathematics
+3.7 Variables and Operations
+3.8 Manipulating Matrices
+3.9 Indexing Matrices
+3.10 Polynomials
+3.11 Linear Algebra and Eigenvalues
+3.12 Functions
+3.13 Global Variables, Conditions, and Loops
+3.14 Graphics
+3.15 Octave and MATLAB(R)
 
-4.0 Gretl, Julia, and UNUMs
+4.0 Symbolic Computation with Maxima
+4.1 About Maxima and Installation
+4.2 Help, Editing, and Errors
+4.3 Operators and Expressions
+4.4 Datatypes
+4.5 Plots and Files
+4.6 Polynominals
+4.7 Special and Elliptic Functions
+4.8 Differentiation, Integration, and Differential Equations
+4.9 Matrices and Linear Equations
+4.10 Programming Maxima
+
+4.0 Other Languages and Applications
+4.1 Julia Basics
+4.2 Julia Variables, Values, and Types
+4.3 Julia Commands
+4.4 Julia Arrays
+4.5 Julia Programming Structures
+4.6 Julia Data Structures
+4.7 Gretl
+4.8 Gretl
+4.9 Gretl
+4.10 Stata
+4.11 Stata in Batch Mode and Data Files
+4.12 Stata in Parallel Mode and HPC Job Submission
+4.13 Grace for Plotting
+4.14 Grace in Batch Mode
 
 
 # 0.0 Introduction
 
-## 0.1 Foreword
+A canonical copy of this document, along with sample code, is available at the VPAC github repository at:
+`https://github.com/VPAC/matappprog`
 
-## 0.2 Preface
+## 0.1 Preface
 
-From a naive perspective, it is initially surprising to discover that there are multiple mathematical application and programming languages. "Surely", the reasoning goes, "all computation is a mathematical problem. Do we really need this multiplicity of languages?" Of course, when one comes to the realisation that there are multiple subfields of mathematics and the ways that these are structures and, in using their "quasi-empiricism" (to use the phrase perhaps first used by Imre Lakatos), they will have different ways of interacting with the actual computer system itself and with varying levels of efficiency and effectiveness. Thus, different mathematical programming languages. 
+From a very naive perspective, it is initially surprising to discover that there are multiple mathematical and statistical applications and programming languages. "Surely", the reasoning goes, "all computation is a mathematical problem. Do we really need this multiplicity of languages?" Of course, when one comes to the realisation that there are multiple subfields of mathematics and the ways that these are structures and, in using their "quasi-empiricism" (to use the phrase perhaps first used by Imre Lakatos), they will have different ways of interacting with the actual computer system itself and with varying levels of efficiency and effectiveness. Thus, different mathematical programming languages. 
 
 In one sense, mathematical programming is an optimisation problem; the selection of the best solution from available solutions. This is certainly a major treatment of the well-known journal "Mathematical Programming". Whilst important, it is only indirectly referred to in this publication, except perhaps in analogy with the slight change in title: 'Mathematical Applications and Programming'. In providing an introduction to three major mathematical applications and programming languages that are available as free and open-source products - R, Octave, and Maxima - as the best solution for three different types of mathematical problems - statistics, numerical computation, and symbolic computation. In addition to this there are always new developments in the field and emergent technologies such as Gretl, Julia, and UNUMs are explored in the final chapter.
 
@@ -90,7 +103,7 @@ Of course there are some similarities involved. Each of these applications and l
 
 Galileo Galilei, Il Saggiatore (1623)
 
-Source material this book has primarily come from the official documentation of the relevant progamming languages, that is, "An Introduction to R" (2015), "GNU Octave: A high-level interactive language for numerical computations" (2015), "Maxima 5.37.3 Manual" (2015), "The Julia Manual" (2015), along with "The End of Error: Unum Computing" by John Gustafson (2015), "Learning R" by Richrd Cotton (2013), "GNU Octave: Beginner's Guide" (2011) by Jesper Schmidt Hansen, "The Maxima Book" (2003) by Paulo Ney de Souza, Richard J. Fateman, Joel Moses, and Cliff Yapp, the frankly quite brilliant "Classical Mechanics with Maxima" (2016) by Todd Keene Timberlake, and J. Wilson Mixon.Jr., and, interestingly, "MATLAB(R) For Engineers" (2012) by Holly Moore.
+Main source material this book has primarily come from the official documentation of the relevant progamming languages, that is, "An Introduction to R" (2015), "GNU Octave: A high-level interactive language for numerical computations" (2015), "Maxima 5.37.3 Manual" (2015), "The Julia Manual" (2015), along with "The End of Error: Unum Computing" by John Gustafson (2015), "Learning R" by Richrd Cotton (2013), "GNU Octave: Beginner's Guide" (2011) by Jesper Schmidt Hansen, "The Maxima Book" (2003) by Paulo Ney de Souza, Richard J. Fateman, Joel Moses, and Cliff Yapp, the frankly quite brilliant "Classical Mechanics with Maxima" (2016) by Todd Keene Timberlake, and J. Wilson Mixon.Jr., and, "MATLAB(R) For Engineers" (2012) by Holly Moore.
 
 Another particular feature of this book however, is that it is particularly designed from the perspective of using high-performance computing and as an educational text. This makes it a little different from the numerous similar texts that are available for the various programming environments that are covered here. This difference is, of course, in partially contextual. Much of the material draws upon training manuals produced at the Victorian Partnership for Advanced Computing over several years. However there is also a practical engagement. Whilst the book itself is aimed at providing a base overview of mathematical programming, and therefore the examples are not particularly complex, it is also recognised that serious mathematical computation requires resources which simply are not available on a single user's desktop. This book addresses that gap in the marketplace. 
 
@@ -98,59 +111,400 @@ One point must be emphasised however; there is a temptation to use computational
 
 This book is part of a series designed to assist researchers, systems administrators, and managers in a variety of advanced computational tasks. Other books that have been published in this series include: Supercomputing with Linux, Sequential and Parallel Programming., Data Management Tools for eResearchers., Building HPC Clusters and Clouds., Teaching Research Computing to Advanced Learners., Quality Assurance in Technical Organisations., Technical Project Management, and A History of the Victorian Partnership of Advanced Computing.
 
-Thanks are given to the Victorian Partnership of Advanced Computing for the time and resources necessary for the publication of this book, and especially Bill Yeadon, manager of research and development, and Ann Borda, Chief Executive Officer, who both authorised its publication. I also wish to thank several other contributors who assisted in this manuscript, including Chelton Evans from the Royal Melbourne Institute of Technology, and  Mark Greenaway of the University of Sydney. All errors and omissions are my own.
+Thanks are given to the Victorian Partnership of Advanced Computing for the time and resources necessary for the publication of this book, and especially Bill Yeadon, manager of research and development, and Ann Borda, Chief Executive Officer, who both authorised its publication. I also wish to thank several other contributors who assisted in this manuscript, including John Maindonald of the Centre for Mathematics and Its Applications, Australian National University, Chelton Evans from the Royal Melbourne Institute of Technology, Mark Greenaway of the University of Sydney, and Tim Rice at the University of Melbourne. All errors and omissions are my own.
 
 
-Lev Lafayette, 2016
+Lev Lafayette
  
+## 1.0 Linux Shell Tools, bc, Datamash
 
-# 1.0 Statistical Computation with R
+### 1.1 Shell Arithmetic
 
-## 1.1 About R and Setup
+**Math Basics**
 
-R originated as an open-source implementaion of the S language mainly for statistical compution with an initial point release in 1997, and version 1.0 in 2000. It was originally developed by Ross Ihaka and Robert Gentleman of the University of Aukland and is free and open source software, licensed under the GPL. In addition to the base environment, R is extended by numerous packages produced my members of a particularly enthusiastic community.
+As a book on mathematical programming and applications and often one needs to engage in some relatively simple calculations on the Linux command line interactively or in a script. Rather than a powerful, fully-fledged environment, such as Octave, R, Maxima, Julia, etc, or even writing one's own program, one can make use of various Linux utilities and lightweight applications instead. When appropriate these will almost certainly be faster and will use less resources and can be simply incorporated in shell scripts, although this is certainly not recommended for heavy-duty mathematical operations. 
 
-Documentation and packages is available at 
+**Shell Arithmetic**
 
-`http://cran.r-project.org`
+The following examples are from the "Supercomputing with Linux" book as part of this series and illustrates the the simple integer arithmetic used in the bash shell through a loop structure. Note that spacing is important when testing conditionals. The statement `$x = 6` is a conditional test on whether the variable x is equal to 6. The statement `$x=6` is a variable itself (and a rather poorly-named one at that).
 
-"CRAN" stands for "Comprehensive R Archive Network"
+`x=1; while [ $x -le 5 ]; do echo "While-do count up $x"; x=$(( $x + 1 )); done`
+`x=5; until [ $x -le 0 ]; do echo "Until-do count down $x"; x=$(( $x - 1 )); done`
+`x=1; until [ $x = 6 ]; do echo "Until-do count up $x"; x=$(( $x + 1 )); done`
 
-To install R on a local Linux machine either use a prefereed package manager or download a source code version from a local respository (e.g., `http://cran.ms.unimelb.edu.au/`). Be aware that for source-code installations may require additional optimisations but are also computationally faster when these optimisations are put into place.
-
-A simple installation process would be as follows:
+The format for bash shell arithmetic is `$(( expression ))`. The shell expansion returns the result the given expression. Some simple examples making use of a variable follows:
 
 ```
+$ x=5 && echo $x			# Sets x to 5.
+$ echo $((x+2))				# Returns 7, x is still 5.
+$ x=$((x+3)) && echo $x			# Sets x to 8.
+$ ((x+=3)) && echo $x			# Sets x to 11.
+$ echo $((x++)) && echo $x		# Echo x, increment by 1, echo x again.
+$ echo $((++x)) && echo $x		# Increment by 1, echo x.
+$ echo $((--x)) && echo $x		# Decrement by 1, echo x.
+$ x=$((x/4)) && echo $x			# Division
+$ x=$((x*4)) && echo $x			# Multiplication
+$ x=$((x%4)) && echo $x			# Modulus
+$ x=3 && ((x=x**2)) && echo $x		# Set x to 3, exponent ^2, echo result.
+$ echo $((x=4,y=5,z=x*y,w=z/2))		# Multiple statements must be comma-separated. Shell gives last expression.
+$ echo $x $y $z $w			# ... but all statements are evaluated and variables saved.
+```
+
+The file `fibonacci.sh`, available in the github repository, provides for a simple example of taking in user input for shell calculations.
+
+**Expr**
+
+The command `expr` evaluates an expression of strings or integers, optionally signed, and writes to standard output; any 
+other operand is converted to an integer or string, depending on the operation being applied to it. Operators and operands must be 
+separated by spaces and operators may need to be escaped. For example;
+
+```
+$ expr 1 + 2 + 3	# Addition. Note separation of operators and operands
+$ expr 1+2+3		# Note no separation; treated as a whole.
+$ expr 100 - 9		# Subtraction
+$ expr 100 / 9		# Division. Note that the result in an integer
+$ expr 100 * 9		# An error; multiplication operator must be escaped.
+$ expr 100 \* 9	# Multiplication; metacharacter now a literal.
+$ expr 20 % 3		# Modulus i.e., 20/3 = 6 residual 2.
+$ expr 29 % 30		# Modulus, how much is left over if less than 1?
+$ expr 2 \> 10		# Greater than, escape the metacharacter, returns false (0)
+$ expr 2 \< 10		# Less than, escape the metacharacter, returns true (1)
+$ expr 2 = 2		# Equals. Returns true (1), thankfully. 
+$ expr 2 \<= 2		# Less than or equal to.
+$ expr 2 \>= 2		# Greater than or equal to.
+$ expr A = A		# String test for equality, returns true. Ayn Rand likes this.
+$ expr a = A		# String test for equality, returns false. Operating system is case-sensitive.
+$ expr a + b		# Addition of strings generates error.
+$ expr a \< b		# Comparison of strings is based on alphabetical order.
+```
+
+Strings are not quotes although one may wish to do this to protect against special or metacharacters (e.g., spaces). Quoted numbers 
+are treated like strings. Special operators for strings include length, index, and count of matching characters with regular 
+expression meta-characters.
+
+```
+$ expr "1 + 2"					# This is a string
+$ expr length "This is a long string"		# Length includes spaces.
+$ expr index "This is a long string" "l"	# Index requires $string first, value second.
+$ expr substr "This is a long string" 6 2       # Starting from character 6, provide next 2 characters.
+$ expr "This is a long string" : "This is"	# Count matching character
+$ expr "This is a long string" : "This is l"	# Characters must be contiguous
+$ expr "This is a long string" : "^This"	# RegEx metacharacts apply; `^` is implicit.
+$ expr "This is a long string" : "This$"	# RegEx metacharacters apply
+$ expr match "This is a string" "This$"		# Alternative representation, RegEx metacharacters apply. 
+```
+
+Previous examples showed comparisons in numerical expressions. However, these values are arguments and can equally apply with 
+variables. The following illustrates this use, along with with AND/OR evaluation.
+
+```
+$ value1=20; value2=30			# Set some shell variables.
+$ test1=$(expr $value1 \<= $value2)	# Set a variable that evaluates an expr command.
+$ test2=$(expr $value1 \> $value2)	# Set a variable that evaluates an expr command.
+$ action=$(expr $test1 \| test2)	# Use of logical 'OR' (other option, logical AND with `&`)
+$ echo $action				# Provide result.
+```
+
+Although `expr` may seem to be quite limited, operating on integers only, apart from these mathematical functions note that it can also be used with filenames with integer values, or sub-values, such as in HPC job arrays. In addition, with GNU parallel, some calculations can be arranged to make use of a multicore environment. e.g., `parallel echo {1} '$(expr {2} \* 2 )' ::: {1..2} ::: {1..2}`
+
+### 1.2 Basic Calculator (bc)
+
+The bc (basic calculator) utility and language is an extremely powerful tool as an arbitrary precision calculator. It was first written by Lorinda Cherry and released in 1975 and is still in active development. The GNU version of bc is elaborated here. It is a programming language in its own right and well worth learning in detail one is going to engage in extensive calculations from first principles. However, in many cases it is used in an interactive mode on the command-line, which is initially illustrated here. 
+
+One significant advantage of bc is its ability to perform calculations on real numbers when invoked with the standard math library (`bc -lq`, `quit` or `Cntrl-D` to exit), or as a herestring (`bc -l <<< "expression"`), or as a piped echo statement (`echo "statement" | bc -l`). The math library is defined before processing any files or content. The math library extends the scale variable, the number of values after the decimal, in bc to its maximum value by default. Quoting is recommended to pass any bracketed content in the order of operations. Because bc is also a programming language it can make use of variables for the shell environment, or to its own session.
+
+The basic element of bc is a number which include "length" and "scale" attributes. The length is the total number of decimal digits and the scale is the total number of decimal digits after the decimal point. The number 7699 (a very interesting number; a superprime, emirp, sum of first 60 primes, first prime above 281 to be the sum of the first k primes for some k) has a length of 4 and a scale of 0, whereas .7699 has a length of four and a scale of four. The "scale" attribute has a default value of 0.
+
+Numbers are stored as simple variables or as arrays, both of which are named. Variable names begin with a letter and can be followed by letters, digits, or underscores. Use of lowercase letters is the POSIX standard. All array variable names are followed by brackets `[]`. In addition to the special `scale` variable, the `ibase` and `obase` special variables define the conversion base for input and output numbers with a default of both is 10. The `last` variable has the value of the last printed number.
+
+Comments can be expressed on a single line with the `#` symbol, or begin with `/*` and end with `*/`. The latter is very useful for multiline comments, such as used in scripts.
+
+```
+$ bc -l <<< 1.1+2.2+3.3		# Simple addition. Note the _lack_ of spaces between operands and operators, different to expr.
+$ bc -l <<< 10.3-9.1			# Simple subtraction.
+$ bc -l <<< 100/9			# Simple division. Note that the real number generated.
+$ bc <<< 100/9				# Without scale, acts with integer arithmetic.
+$ bc -l <<< "scale=2; 100/9"		# Quote expression, include scale. 
+$ bc -l <<< 100*9			# Simple multiplication.
+$ bc -l <<< 20%3			# Modulus i.e., 20/3 = 6 residual 2.
+$ bc -l <<< 29%30			# Modulus, how much is left over if less than 1? Compare with expr.
+$ bc -l <<< "6/2*(1+2)"		# Quoted order of operations challenge.
+$ x=2.2; bc -l <<< $x^3		# Take variable x, calculate exponent of 3; does not change $x.
+$ x=$(bc -l <<< $x^3); echo $x	# Same calculation, engage in shell substitution, changes value of $x.
+$ bc -l <<< "sqrt(46.5)"	# Square root function.
+$ bc <<< "sqrt(46.5)"		# Square root function.
+```
+
+There is also a range of increment and decrement operators, assignment operators, relational operators and logical operators. The order of increment and decrement assignments modifies outputs. Relational operators are used to compare two values. If the comparison is true, then 1 is returned 1, if not then 0 is returned. 
+
+```
+$ echo "x=5;++x" | bc		# The variable x is set to five, incremented, then echoed.
+$ echo "x=5;x++" | bc		# The variable x is set to five, echoed, and then incremented.
+$ echo "x=5;--x" | bc		# The variable x is set to five, decremented, then echoed.
+$ echo "x=5;x--" | bc		# The variable x is set to five, echoed, and then decremented.
+```
+
+It is common to use this format of shell echo and pipe for bc in shell scripts. e.g., `result=$(echo "scale=2; 100/9" | bc); echo $result`
+
+```
+$ x=10; y=5; bc <<< "$x < $y"	# Test true (1) if x is less than y, false (0) otherwise.
+$ x=10; y=5; bc <<< "$x <= $y"	# Test true (1) if x is less than or equal to y, false (0) otherwise.
+$ x=10; y=5; bc <<< "$x > $y"	# Test true (1) if x is greater than y, false (0) otherwise.
+$ x=10; y=5; bc <<< "$x >= $y"	# Test true (1) if x is greater or equal to y, false (0) otherwise.
+$ x=10; y=5; bc <<< "$x == $y"	# Test true (1) if x is equal to y, false (0) otherwise.
+$ x=10; y=5; bc <<< "$x != $y"	# Test true (1) if x is not equal to y, false (0) otherwise.
+```
+
+Invoking the math library with `bc` also gives additional functions
+
+```
+$ bc -l <<< "s (1.571)"		# The sine of 1.571 in radians. 
+$ bc -l <<< "c (1.571)"		# The cosine of 1.571 in radians. Ditto.
+$ bc -l <<< "a (1.571)"		# The arctangent of 1.571 in radians.
+$ bc -l <<< "l (0)"		# The natural logarithm of 0.
+$ bc -l <<< "e (0)"		# The natural exponential function of raising e to the value 1.
+```
+
+Logical operators are also mostly used in conditional statements and branching, and will alo provide a result of true (return value 1) or false (return value 0). The general format is `if (condition) { statements} else {statements}`. There is also for and while loop for iterations. The syntax of for and while loop are shown below:
+
+```
+$ bc <<< 'if(1 == 2) print "true" else print "false\n"'	# Note use of strong quoting and newline.
+$ bc <<< "for(i=1;i<=10;i++) {i;}"
+$ bc <<< "i=1; while(i<=10) { i; i+=1}"
+```
+
+Finally, there are functions which are a code block, a defined set of statements, and a return value to the caller and takes the following general form, where zero or more parameters are numbers and arrays, and where auto is an optional list of local variables that are initialised to zero and used throughout the execution of the function:
+
+```
+define function-name ( comma-seperated-parameters ) {
+                  auto varname, ... ;   
+                  statement_list }
+```
+A simple example (from the file, `func_example.bc`) would be:
+
+```
+define sum(x,y) {
+return x+y
+}
+```
+
+As mentioned, variables can also be expressed as arrays. Indexing starts at zero. Array values have to be (regrettably) defined individually, i.e., one cannot do `my_array = [1, 2, 3]` but rather, `my_array[0]=1; my_array[1]=2; my_array[2]=3`. Likewise array values have to called individually as well; the only option for printing values in an automated fashion is via a looping structure.
+
+With the combination of comments, variables, arrays, mathematical calculation, logical operations, conditional statements, branching, and functions, bc is a programming language from which scripts can be written. Here is an example, `calculator.bc`. The small application can be invoked with `bc -l calculator.bc` or `bc -lq calculator.bc`. The latter will initiate the program "quietly", that is, without copyright and version notifications. The script can have the directive `#!/bin/bc -lq` as the first line and made executable.
+
+```
+scale=2
+print "\nA Simple Arithmetic Calculator using bc\n"
+print "  Enter x and y value then select an operation.\n\n"
+
+  print "x=? "; x = read()
+  print "y=? "; y = read()
+  print "Choose an operation: addition (1), subtraction (2), multiplication (3), division (4), "; op = read()
+
+  if (op == 1) print "Addition: ", x, "+", y, "=", x+y;
+  if (op == 2) print "Subtraction: ", x, "-", y, "=", x-y;
+  if (op == 3) print "Multiplication: ", x, "*", y, "=", x*y;
+  if (op == 4) print "Division: ", x, "/", y, "=", x/y;
+
+print "\n\n"
+quit
+```
+
+Take the opportunity to extend this program further and give it additional functionality (e.g., test conditions to quit, more mathematical functions). The functions in `funcs.bc` and`extensions.bc` by Steffen Brinkmann in the github repository serve as examples.
+
+### 1.3 GNU Datamash
+
+GNU Datamash advertises itself as a tool that performs numeric and string operations from standard input. It is rather underselling itself in such a description, as it performans extensive operations on files, numerical and textual groups, and statistical data. It is also well-integrated with existing Linux/POSIX tools and is undergoing significant development and elaboration. 
+
+As this book refers to a series from the Victorian Partnership for Advanced Computing and specifically the supercomputers managed by that organisation particular conventions are in place. Whilst Datamash is often pre-installed as a standard package with the operating system, if this is not the case and a sourcecode version is preferred (such is common in HPC environments), this is kept in the `/usr/local/src/` directory and a configuration file is used to manage installations. In the case of Datamash, the following script can be used:
+
+```
+#!/bin/bash
+cd /usr/local/src/Datmash
+wget https://ftp.gnu.org/gnu/datamash/datamash-1.0.7.tar.gz
+tar xvf datamash-1.0.7.tar.gz
+cd datamash-1.0.7
+install=$(basename $(pwd) | sed 's%-%/%')
+./configure --prefix=/usr/local/$install-gcc
+make
+make check
+make install
+```
+
+The general expression for datamash is `datamash [OPTION] op [col] [op col ...]`, where "op" is the operation to be performed and "col" is in the input field or column to be used. This field can be a number (e.g., 1 = first field), or a name if using the `-H` (header-in and header-out) or `--header-in` options. The default field separator is a tab, although this can be modified with the `-t` or `--field-separator=` options. "Not a Number" or "NA" values can be skipped with `--narm`. Files can have varying fields with the --no-strict option and empty elements can be filled with the `--filer=` option.
+
+Several other file operations exist. This includes the `-g` or `--group=--group=X[,Y,Z]`. There is also the `-s` or `--sort` option which sorts the input before grouping, removing the need to manualy pipe throught the sort command. 
+
+```
+$ cat scores.txt
+Name        Subject          Score
+Bryan       Arts             68
+Isaiah      Arts             80
+Gabriel     Health-Medicine  100
+Tysza       Business         92
+Zackery     Engineering      54
+...
+```
+
+Examples: 
+
+Given a file with three fields (name, subject, score) from the sample file, scores.txt One can fine the minimum and maximum values, recognising that the subject is column 2 and the score is column 3.
+
+```
+$ datamash -g 2 min 3 max 3 < scores.txt
+Arts	46	88
+Business	79	94
+Health-Medicine	72	100
+Social-Sciences	27	90
+Life-Sciences	14	91
+Engineering	39	99
+```
+
+Or the mean average score, the standard-deviation in each subject:
+
+```
+$ datamash -g 2 mean 3 sstdev 3 < scores.txt
+Arts	68.947368421053	10.421525182741
+Business	87.363636363636	5.1821371512674
+Health-Medicine	90.615384615385	9.2244102028121
+Social-Sciences	60.266666666667	17.227331551374
+Life-Sciences	55.333333333333	20.605971479308
+Engineering	66.538461538462	19.881378995664
+```
+
+For numerical groupings, datamash provides `sum`, `min`, `max``absmin` (minimum of the absolute values), `absmax` (maximum of the absolute values) and `range` (max-min). The following are examples, taken from datafiles for total tax revenue as a percentage of GDP, the income Gini co-efficient for OECD countries.
+
+```
+$ datamash sum 1 min 1 max 1 range 1 < tax
+$ datamash sum 1 min 1 max 1 range 1 < gini
+$ seq 10 | datamash sum 1			# Sum 1-10. Compare with: (seq 10 | tr '\n' '+' ; echo '0' ) | bc
+$ seq -5 1 7 | datamash min 1			# Minimum in sequence. Compare with: seq -5 1 7 | awk 'NR==1 {min=$1} NR>1 && $1<min { min=$1 } END {print min}'
+```
+
+In addition to these numeric groupings there are grouping that can apply to text or numbers. These include `count` (count number of elements in the group), `first`, `last` (first and last values of a group), `rand` (a random value from a group), `unique` (comma-separated sorted list of unique values), `collapse` (comma-separated list of all input values), and `countunique` (number of unique values).
+
+```
+$ datamash count 1 first 1 last 1 max 1 < gini
+$ seq 100 | datamash rand 1			# Compare with echo $((RANDOM%100+1))
+```
+
+For statistical operations, datamash can provide the `mean`, `median`, `mode`, `antimode` (least common value), `q1` (first quartile value), `q3` (third quartile value), `pstdev` (population standard deviation), `sstddev` (sample standard deviation). `mad` (medium absolute deviation, scaled by constant 1.4826 for normal distributions), `madraw` (median absolute deviation, unscaled) and more. 
+
+```
+$ datamash median 1 mean 1 svar 1 sstdev 1 < tax
+$ datamash median 1 mean 1 svar 1 sstdev 1 < gini
+$ paste gini tax > combined
+$ datamash pcov 1:2 < combined
+$ datamash ppearson 1:2 < combined
+```
+
+Datamash is very good for bioinformatics. The `genes.txt` file contains a small subset of the Human Genome genes. As the gene identifiers are in column 13 and the transcript identifiers are in column 2 to count how many isoforms each gene has group by column 13, and for each group, count the values in column 2, using -s to automatically sort the input file.
+
+```
+$ datamash -s -g 13 count 2 < genes.txt
+ABCC1	1
+ABCC10	2
+ABCC11	3
+ABCC12	1
+ABCC13	2
+...
+```
+With the `collapse` operation, datamash can print all the isoforms for each gene.
+
+```
+$ datamash -s -g 13 count 2 collapse 2 < genes.txt
+ABCC1	1	NM_004996
+ABCC10	2	NM_001198934,NM_033450
+ABCC11	3	NM_033151,NM_145186,NM_032583
+ABCC12	1	NM_033226
+ABCC13	2	NR_003088,NR_003087
+ABCC3	2	NM_003786,NM_001144070
+ABHD3	1	NM_138340
+...
+```
+
+Files can also be have `transpose` or `reverse` operations performed on them. The former will transpose rows, columns of the input file, whereas the latter will reverse the field order in each line.
+
+
+# 2.0 Statistical Computing with R
+
+## 2.1 The Relationship between Mathematics and Statistics
+
+There is a lot of discussion on whether it is appropriate to put a statistical application in a book that is stated as "Mathematical Applications and Programming", and one must be sensitive to those concerns. It is typical to put "mathematics and statistics" together, although their reasoning is significantly different. Mathematics, in a pure sense, and sometimes this is referred to "pure mathematics", will effectively use deductive reasoning whereas statistics will use the tools of mathematics and apply them, hence "applied mathematics", but will often effectively use inductive reasoning. For what it's worth, even proof by "mathematical induction" is, despite the name, using deductive reasoning. 
+
+Proof in pure mathematics follows a consistent structure; definition of axioms, development of the statement, application of inferential arguments to establish proof. Whilst statistics will use these tools as well, especially in the field of statistical mathematics, it also includes a great deal of judgement. For example, whether to accept particular data points are outliers or not, and whether the should or shouldn't be included in an analysis. Or what degree of a p-value can be considered statistically significant. This is even aside from the murky waters of empirical data collection. 
+
+Consideration of these issues should be applied to the two main branches of statistics, descriptive and inferential. Descriptive statistics involves the organisation and presentation of data. Inferential statistics involves the theory and methods for drawing probable conclusions beyond the available data. Data itself may be discrete, and obtained by counting or continuous, obtained by measurement. Data may be univariate if it consists of one observation per unit (e.g., height), bivariate if two (height, weight) and, by extension, multivariate (height, weight, depth, age, sex, income, wealth etc). Presentation of data, whether by line graphs, bar graphs, charts etc, should avoid conveying misleading impressions, itself a major judgement call. 
+
+Pure mathematics is a highly abstract and highly deontological approach which, in a deterministic manner, generates certainty. Fortunately, because our world seems to follow equivalent logical rules ("quasi-empirical"), pure mathematics can be used for both pure logic and for prediction. Statistics, on the other hand, deals with uncertainty, randonmness, and contextually-bound data from which it tries to make probable predictions. It is perhaps fortunate that the word "proof" is from the Latin verb "probabre" (to test), from which one can also include "probe", "probabtion", "probability", and "probity". Mathematics aims to provide a set of simple, clear statements where a proven statement is correct 100% of the time, and achieves a particular elegance when extrapolated to universal physical processes. Statistics, on the other hand, will give a non-certain probability of proof (say, 95% certain) and is less effective at extrapolating outside the context of the data.
+
+"..the statistician knows...that in nature there never was a normal distribution, there never was a straight line, yet with normal and linear assumptions, known to be false, he can often derive results which match, to a useful approximation, those found in the real world."
+-- George Box (JASA, 1976, Vol. 71, 791-799)
+
+Perhaps an equivalent sort of comparison can be made between moral priniciples and situational ethics. Moral principles are deontological statements which are considered axiomatically true. These deontological statements, when applied to the real world, find themselves challenged by the contextual situation, as numerous memes about the "trolley problem" make clear. In the trolley problem a number of ethical dilemmas are posed on whether it is ethical to save the life of one person or many. The principle of "all life should be saved" is suddenly challenged by the context of the situation and judgement calls based on the people involved.
+
+"Statistics is a body of methods for making wise decisions in the face of uncertainty"
+-- W. Allen Willis and Harry V. Roberts. Statistics: A New Approach, 1956
+
+This introduction serves not just to engage in some sort of philosophical and taxonomic exploration, but rather for a very practical purpose. This book describes different types of mathematical programming languages and one must choose which one is the most appropriate for the problem that one is engaging in. The R programming language is one that provides statistical computing, the application of computer science to statistics and computational statistics, the design of algorithms for implementing statistical methods on computers. As with so many computational problems the researcher must first decide what sort of problem are they confronting. Distinguishing between pure mathematics and the applied mathematics of statistics can help in this process. If the problem is, indeed, a matter of statistics, then one can proceed to use the R programming language as a tool of choice.
+
+## 2.2 About R and Setup
+
+R originated as an open-source implementaion of the S language mainly for statistical compution with an initial point release in 1997, and version 1.0 in 2000. It was originally developed by Ross Ihaka and Robert Gentleman of the University of Auckland in New Zealand and is free and open source software, licensed under the GPL.  R is world's most widely used statistics programming language with its own journal, _The R Journal_ (`https://journal.r-project.org/`), an online, open-access, refereed journal published by The R Foundation since 2009. In addition to the base environment, R is extended by numerous packages produced my members of a particularly enthusiastic community. Documentation and packages is available at `http://cran.r-project.org`. "CRAN" stands for "Comprehensive R Archive Network". 
+
+To install R on a local Linux machine either use a prefereed package manager or download a source code version from a local respository (e.g., `http://cran.ms.unimelb.edu.au/`). Be aware that for source-code installations may require additional optimisations but are also computationally faster when these optimisations are put into place. Again, this book follows the conventions used at VPAC.
+
+```
+#!/bin/bash
 cd /usr/local/src/R
 wget http://cran.r-project.org/src/base/R-3/R-3.0.2.tar.gz
 tar xvf R-3.0.2.tar.gz
 cd R-3.0.2
-./configure
+module load java/1.8.0_45
+install=$(basename $(pwd) | sed 's%-%/%')
+./configure --prefix=/usr/local/$install-gcc --with-lapack --with-blas --enable-R-shlib --with-x=no
 make
 make install
 ```
 
-A very small sample simple dataset that is used throughout this chapter is `auspop.txt`. Whilst it is part of the github repository that the latest version of this book is stored in, it is also replicated here. It is 
-
-It shows the population of Australia, including states and major territories, measured in thousands of people every ten years - a fairly simple table.
+There are multiple methods to install R packages, or extensions. A method that was used in HPC environments was to install the packages system-wide. Once a new version of R is installed, an administrator would login to the cluster, load the latest version of R using the environment modules utility (`module load r/3.02`, in this case), initiate an R session (`R`, from the shell), select an appropriate CRAN mirror, install the packages, then quit. The installation command within the R session is as follows.
 
 ```
-Year NSW Vic. Qld SA WA Tas. NT ACT Aust.
-1917 1904 1409 683 440 306 193 5 3 4941
-1927 2402 1727 873 565 392 211 4 8 6182
-1937 2693 1853 993 589 457 233 6 11 6836
-1947 2985 2055 1106 646 502 257 11 17 7579
-1957 3625 2656 1413 873 688 326 21 38 9640
-1967 4295 3274 1700 1110 879 375 62 103 11799
-1977 5002 3837 2130 1286 1204 415 104 214 14192
-1987 5617 4210 2675 1393 1496 449 158 265 16264
-1997 6274 4605 3401 1480 1798 474 187 310 18532
-2007 6927 5246 4228 1592 2131 496 218 341 21181 
+install.packages(c("abind", "acepack", "AER", "akima", "anchors", "aplpack", "ash", "base", "biglm", "bitops", "boot", "car", "caTools", "chron", "class", "cluster", "coda", "codetools", "coin", "colorspace", "cubature", "DAAG", "datasets", "DBI", "degreenet", "Design", "dynlm", "e1071", "effects", "ellipse", "ergm", "fBasics", "fCalendar", "fEcofin", "flexmix", "foreach", "forecast", "foreign", "Formula", "fracdiff", "fSeries", "fts", "ftsa", "fUtilities", "gdata", "gee", "gplots", "graphics", "grDevices", "grid", "gtools", "hdrcde", "hexbin", "Hmisc", "HSAUR", "ineq", "ipred", "iterators", "its", "kernlab", "KernSmooth", "kinship", "ks", "latentnet", "lattice", "leaps", "lme4", "lmtest", "locfit", "logspline", "MASS", "Matrix", "maxLik", "mboost", "mclust", "MCMCpack", "MEMSS", "methods", "mgcv", "mice", "mitools", "mix", "mlbench", "mlmRev", "mlogit", "modeltools", "multcomp", "multicore", "mvtnorm", "network", "nlme", "nnet", "numDeriv", "nws", "oz", "party", "pcaPP", "plm", "pscl", "quadprog", "quantreg", "rainbow", "randomForest", "Rcmdr", "RColorBrewer", "R.css", "relimp", "rgenoud", "rgl", "Rglpk", "rlecuyer", "rmeta", "robustbase", "ROCR", "rpart", "RSQLite", "RUnit", "sampleSelection", "sandwich", "scatterplot3d", "sem", "sgeostat", "shapes", "slam", "sna", "snow", "SparseM", "spatial", "splines", "statmod", "statnet", "stats", "stats4", "strucchange", "subselect", "survey", "survival", "systemfit", "tcltk", "tcltk2", "TeachingDemos", "timeDate", "timeSeries", "tis", "tkrplot", "tools", "tree", "tripack", "tseries", "tweedie", "urca", "utils", "vcd", "VGAM", "xtable", "xts", "Zelig", "zoo"))
 ```
 
-## 1.2 Invoking, Help, and Quitting
+This method will work for most packages. Some however will require additional configuration. The Rmpi library is a particularly important case, especially for HPC systems. In this case the library also calls a specific version of MPI, which must be specified. For example, from the bash shell:
 
-To start R on the cluster bring the environment module to your path. A local and unique installation will do this autonomatically. If the system has multiple versions of the same software application installed they environment paths will probably be invoked by a modules system (setting them by hand each time is painful, setting them as part of a .bash_profile or similar is less painful, using modules is easiest). The following example is from the Trifid high performance computing system at the Victorian Partnership for Advanced Computing. An interactive job is launched, placing the user, `train12` on to a compute node for 12 hours, to minimise resource utilisation on the login node.
+```
+module load openmpi/1.8.6-gcc
+R CMD INSTALL Rmpi_0.6-1.tar.gz --configure-args="--with-Rmpi-include=/usr/local/openmpi/1.8.6-gcc/include --with-Rmpi-libpath=/usr/local/openmpi/1.8.6-gcc/lib --with-Rmpi-type=OPENMPI"
+```
+
+A similar issue can be found with other packages, such as NetCDF, the data formats for array-orientated data.
+
+```
+module load netcdf/3.6.2-gcc
+R CMD INSTALL --configure-args="-with-netcdf_incdir=/usr/local/netcdf/3.6.2-gcc/include -with-netcdf_libdir=/usr/local/netcdf/3.6.2-gcc/lib" ncdf_1.6.3.tar.gz
+```
+
+A further option is for individuals to install their own packages and versions in a directory specified for such purposes.
+
+```
+mkdir ~/R_libs
+module load R/3.0.2
+R
+install.packages("snow", repos="http://cran.r-project.org", lib="~/R_libs/")
+..
+> q();
+echo 'R_LIBS_USER="~/R_libs"' >  $HOME/.Renviron
+ls ~/R_libs/
+R
+> .libPaths();
+```
+
+## 2.3 An Overview of R
+
+To start R on a HPC bring the environment module to your path. A local and unique installation will do this autonomatically. If the system has multiple versions of the same software application installed they environment paths will probably be invoked by a modules system (setting them by hand each time is painful, setting them as part of a .bash_profile or similar is less painful, using modules is easiest). The following example is from the Trifid high performance computing system at the Victorian Partnership for Advanced Computing. An interactive job is launched, placing the user, `train12` on to a compute node for 12 hours, to minimise resource utilisation on the login node.
 
 Once R is loaded into the user's PATH it is a simple of case of invoking the command-line enviroment, by simply typing "R". The prompt indicates that R is waiting for input.  For example, imagine that one has reached the certainty that the great philosophers of mathematics, Betrand Russell and Alfred North Whitehead, did in their Principia Mathmatica... "From this proposition it will follow, when arithmetical addition has been defined, that 1+1=2." (Volume I, 1st edition, page 379)
 
@@ -173,68 +527,7 @@ Platform: x86_64-unknown-linux-gnu (64-bit)
 >
 ```
 
-The result is 2, the bracketed [1] meaning the first requested element. The command line now eagerly awaits new commands, all of which shall be explored in detail.  In Volume Two, p86, when discussing cardinal arithmetic, Russell and Whitehead noted that "The above proposition is occasionally useful". It is hoped that R too, can be occasionally useful. 
-
-R commands or expressions are typed following this prompt. There is also a continuation prompt, "+". Anything that follows a # on the command line is taken as comment and ignored by R. Commands are separated either by a semi-colon or by a newline. Commands can be grouped together into by braces e.g., {commands}. The vertical arrow keys on the keyboard can be used to scroll forward and backward through a command history. 
-
-To get help type:
-
-`> help("command")`
-
-The search function help.search() can be a huge help in finding what one wants. Examples of their use are:
-
-`> help.search("correlation")`
-
-This will often include the helpful information:
-
-`Type 'vignette("FOO", package="PKG")' to inspect entries 'PKG::FOO'.`
-
-Often HPC systems are deliberately designed not have a pre-installed x-windows environment, for a number of resource and security reasons. To view binary documents they should be copied to a local machines (e.g., by using scp, Filezilla etc) for viewing.
-
-```
-> vignette("sandwich", package="sandwich")
-> /usr/bin/xdg-open: line 402: htmlview: command not found
-/usr/bin/xdg-open: line 402: firefox: command not found
-/usr/bin/xdg-open: line 402: mozilla: command not found
-/usr/bin/xdg-open: line 402: netscape: command not found
-/usr/bin/xdg-open: line 402: links: command not found
-/usr/bin/xdg-open: line 402: lynx: command not found 
-xdg-open: no method available for opening '/usr/local/R/3.0.0-gcc/lib64/R/library/sandwich/doc/sandwich.pdf'
-```
-
-e.g.,
-```
-bash-4.2$ scp train12@trifid.vpac.org:/usr/local/R/3.0.0-gcc/lib64/R/library/sandwich/doc/sandwich.pdf .
-sandwich.pdf                                    100%  206KB 206.4KB/s   00:00`    
-bash-4.2$ evince sandwich.pdf` 
-```
-
-There are also a number of variations to the help sequence of which the following are examples. The `help(start)` is a web-based introduction which is best run a local machine.
-
-```
-> help.start() 
-starting httpd help server ... done 
-If the browser launched by '/usr/bin/firefox' is already running, it is
-    *not* restarted, and you must switch to its window.
-Otherwise, be patient ... 
-> help(sqrt) # Launches help for the function in man page format.
-> example(sqrt) # Run locally; works best with graphics.
-> help.search("sqrt")
-```
-
-These help requests are an example of a function in R. All R functions are invoked by calling the name of the function followed by parentheses which may include arguments. One of the most used functions is the c(), or combine function which takes the arguments into a vector.
-
-To quit R enter the exit function without arguments. It will ask the user if they wish to save your workspace image, which means any user-defined objects (vectors, matricies, data frames, lists, functions, etc) created in the session. If the user answers in the affirmative these will be automatically loaded next time they enter the R environment on the same system.
-
-`> q()`
-
-Typing q on its own, without the parentheses, will display the text of the function.
-
-All R entities, including functions and data structures, exist as objects and can be viewed with an `ls()` or `objects()` function call.
-
-## 1.3 Calculations and Assignment
-
-A number of simple calculator functions are built in with R.  The application will evaluate and print the result of expressions typed on the R command line with the result on subsequent lines. The basic arithmetic syntax for addition, subtraction, multiplication, division, powers, and brackets is familiar enough. The order of operations is  brackets, powers, division, multiplication, subtraction, addition, conducted left-to-right.
+The result is 2, the bracketed [1] meaning the first requested element. The command line now eagerly awaits new commands, all of which shall be explored in detail.  In Volume Two, p86, when discussing cardinal arithmetic, Russell and Whitehead noted that "The above proposition is occasionally useful". It is hoped that R too, can be occasionally useful. As can be expected basic arithmetic syntax for addition, subtraction, multiplication, division, powers, and brackets etc is as expected with a usual order of operations (brackets, powers, division, multiplication, subtraction, addition, conducted left-to-right). Pay additional attention to the last example.
 
 ```
 > 1+1 
@@ -306,15 +599,14 @@ In sqrt(-17) : NaNs produced
 > sqrt(-17+0i) 
 [1] 0+4.123106i
 ```
-Values can be assigned to variables in R with a "<-"  or a "->" combination of characters, depending on the redirection of the data to the variable. Assignment can also be made with the assign() function and, in most cases, the equals sign, but only on as a left-hand assignment. If a command is not assigned to a variable, the result is printed without being saved.
 
-R commands and variables are case sensitive, like most things in the *nix world. Variable names are best with alphanumerics, and can be combined with fullstops and underscores, along as the character following a fullstop is an alphanumeric. 
+Values can be assigned to variables in R with a "<-"  or a "->" combination of characters, depending on the redirection of the data to the variable. Assignment can also be made with the assign() function and, in most cases, the equals sign, but only on as a left-hand assignment. If a command is not assigned to a variable, the result is printed without being saved. R commands and variables are case sensitive, like most things in the *nix world. Variable names are best with alphanumerics, and can be combined with fullstops and underscores, along as the character following a fullstop is an alphanumeric. 
 
 Variables can be combined with functions. The variables can then be manipulated as expected.
 
 ```
 > maxlog07<-log(max(6927,5246,4228,1592,2131,496,218,341)) 
-> maxlog 07
+> maxlog07
 [1] 8.843182 
 > assign("maxlog07)", log(max(6927,5246,4228,1592,2131,496,218,341)) )
 > maxlog07 # The same result.
@@ -358,338 +650,189 @@ It is also possible to save individual objects, or collections of objects into a
 > save(celsius, fahrenheit, file="tempscales.RData")
 ```
 
-## 1.4 Data Types
+It should be clear from this that R is an intepreted language that provides immediate feedback. R can also be scripted, and examples will be provided later in this chapter. To a large degree the programming features of R are derived from Scheme, a minimal dialect of Lisp. Variables in R are lexically scoped, dynamically typed, and case-sensitive; the object `Votes` is different to `votes`. Comments are prefixed with `#` and anything that follows a commend is ignored by R. 
 
-As implied in the previous section, R has a number of different data types, or mode in R-speak, which are commonly used, including numeric, integer, complex, logical, and character. Variable types can be determined by use of the class() function.
+There is also a continuation prompt, "+" and multiple commands can be separated with `;` or a newline. Commands can be grouped together into by braces e.g., {commands}. The vertical arrow keys on the keyboard can be used to scroll forward and backward through a command history. Function arguments are passed by value, and a evaluated when they are used, rather than when the function is called.
 
-The numeric datatype is effectively the set of real numbers expressed in decimal notation and is the default computational type. Unless specified an integer with the as.integer() function, for example, a variable will be assigned to the datatype numeric. The same function can be used to truncate real numbers to integers, although this will not work for character strings etc, that cannot be converted.
- 
-``` 
-> realpop17 <- (4816.9) 
-> realpop17
-[1] 4816.9
-> class(realpop17)
-[1] "numeric"
-> realpop17 <- (4940.9)
-> realpop17
-[1] 4940.9
-> class(realpop17)
-[1] "numeric"
-> intpop17(4941)
-Error: could not find function "intpop17"
-> intpop17 <- 4941
-> intpop17
-[1] 4941
-> class(intpop17)
-[1] "numeric"
-> is.integer(intpop17)
-[1] FALSE
-> intpop17 <- as.integer(4941)
-> intpop17
-[1] 4941
-> is.integer(intpop17)
-[1] TRUE
-> as.integer(4816.9)
-[1] 4816
-> as.inter("Auspop17")
-Error: could not find function "as.inter"
-> as.interger("Auspop17")
-Error: could not find function "as.interger"
-> as.integer("Auspop17")
-[1] NA
-Warning message:
-NAs introduced by coercion 
-```
+To get help type:
 
-Complex data types in R are defined via the imaginary number i. Unless assigned correctly, attempts to invoke imaginary numbers will create a NaN error. Or, a value can be converted into an imaginary type.
+`> help("command")`
+
+The search function help.search() can be a huge help in finding what one wants. Examples of their use are:
+
+`> help.search("correlation")`
+
+This will often include the helpful information:
+
+`Type 'vignette("FOO", package="PKG")' to inspect entries 'PKG::FOO'.`
+
+Often HPC systems are typically deliberately designed not have a pre-installed x-windows environment, for a number of resource and security reasons. To view binary documents in these circumstances they should be copied to a local machines (e.g., by using scp, Filezilla etc) for viewing. e.g.,
 
 ```
-> sqrt(-1)
-[1] NaN
-Warning message:
-In sqrt(-1) : NaNs produced
-> sqrt(-1+0i)
-[1] 0+1i
-> sqrt(as.complex(-1)) 
-[1] 0+1i
+> vignette("sandwich", package="sandwich")
+> /usr/bin/xdg-open: line 402: htmlview: command not found
+..
+xdg-open: no method available for opening '/usr/local/R/3.0.0-gcc/lib64/R/library/sandwich/doc/sandwich.pdf'
+> q()
+..
+bash-4.2$ scp train12@trifid.vpac.org:/usr/local/R/3.0.0-gcc/lib64/R/library/sandwich/doc/sandwich.pdf .
+sandwich.pdf                                    100%  206KB 206.4KB/s   00:00`    
+bash-4.2$ evince sandwich.pdf` 
 ```
-
-Standard logical operations - and (&), or (|), not (!), and xor - are available in R and are often used for comparisons. 
-
-```
-> sapop87 <- (1393)
-> wapop87 <- (1496)
-> compare87 <- sapop87 < wapop87
-> compare87
-[1] TRUE
-> class(compare87)
-[1] "logical"
-```
-
-String values make use of the character datatype. Other values can be converted into character values with the as.character() function, and can be concatenated with the paste() function. Further, the sprintf() function makes use of a C-language syntax.
+There are also a number of variations to the help sequence of which the following are examples. The `help(start)` is a web-based introduction which is best run a local machine.
 
 ```
-> pie <- as.character(3.141593)
-> class(pie)
-[1] "character"
-> prenom <- "Lev" ; surnom <- "Lafayette"
-> jemappele <- paste(prenom,surnom)
-> jemappele
-[1] "Lev Lafayette"
-> sprintf("In 2007 %s had a population of %d thousand people", "NSW", 6927) 
-[1] "In 2007 NSW had a population of 6927 thousand people"
+> help.start() 
+starting httpd help server ... done 
+If the browser launched by '/usr/bin/firefox' is already running, it is
+    *not* restarted, and you must switch to its window.
+Otherwise, be patient ... 
+> help(sqrt) # Launches help for the function in man page format.
+> example(sqrt) # Run locally; works best with graphics.
+> help.search("sqrt")
 ```
 
-Parts of a character string can be extracted by the substr() function with start and stop arguments. A search and replace can be performed with the sub function.
+These help requests are an example of a function in R. All R functions are invoked by calling the name of the function followed by parentheses which may include arguments. One of the most used functions is the c(), or combine function which takes the arguments into a vector.
+
+To quit R enter the exit function without arguments. It will ask the user if they wish to save your workspace image, which means any user-defined objects (vectors, matricies, data frames, lists, functions, etc) created in the session. If the user answers in the affirmative these will be automatically loaded next time they enter the R environment on the same system.
+
+`> q()`
+
+Contents of current workspace can be examined with the function `print(ls())`, which can operate on patterns as well (e.g., `print(ls(pattern="Votes"))`. All R entities, including functions and data structures, exist as objects and can be viewed with an `ls()` or `objects()` function call. Indeed, R is a functional language, meaning whilst it makes use of standard expressions of algebriac notations and arithmetic representation most computation is carried out by functions. The language includes input and output, loops, conditionals, recursive functions, data handling, operators for arrays, lists, vectors, and matrices. Often functions can be performed on objects (vectors, arrays, lists etc) removing the need for explicit loops. Functions can be manipulated in the same way as data objects, facilitating meta-programming.
+
+A major aim of statistics is to understand patterns of variation in data. Patterns may not so obvious as raw data but can become more obvious if presented in a form of frequency distribution, arranging the data in classes or categories. The selected classes depend on the data, but must be mutually exclusive and exhaustive, that is, each item must go into one and only one class. A "category" represents a more qualitative class (e.g., a class of political parties, a frequency of total candidates). A simple frequency is a single value assigned to a class (e.g., number of candidates, frequency of seats) whereas a grouped frequency distribution will depend on range (e.g., range of votes, frequency of candidates). In R, all of this can be achieved in the simplist manner by vectors.
+
+The assignment directive in R is `<-`, `->` or `=`, so that `KewVotes2010 <- c(7750,19878,4879,576,NA)` will concatenate the values into a vector and store the results into the object "KewVotes2010" and `RichmondVotes2010 <- c(13328,10174,8154,5017,NA)` into the Object "RichmondVotes2010". Variable names for objects must start with a dot or a letter, and can only contain letters, numbers, underscore characters, and dots. Those that start with a dot must not be immediately followed by a number. Keywords (break, if, FALSE, for, repeat, TRUE etc) cannot be used for object names. The value NA represents "not available" and "NaN" is "Not a Number".
+
+Older versions of R use the underscore (_) as an assignment operator; as a result the period (.) was used extensively in variable names having multiple words. Current versions of R support underscore as a valid identifier but it is better practice to use period as word separators or use CamelCase.
+
+Entering the name of the object will print the contents e.g., `mean(KewVotes2010)`, `sum(KewVotes2010)`. Values from a vector Object can be recalled with the vector index e.g., `RichmondVotes2010 [3]`. Arithematic functions can be performed on vectors, e.g., round(KewVotes2010[1]/RichmondVotes2010[1], 2). Object variables that start with a dot are hidden, but can be exposed with `print(ls(all.names = TRUE))`. Variables can be deleted by using the rm($Objectname).
+
+## 2.4 File Management
+
+
+When dealing with datasets of any size beyond the trivial, it is almost certain that these will exist as external files. These can be typically read in as a data frame by using the read.table() function which, as the name indicates, reads data in a table format. The external file will normally have a name for each variable in the data frame and each additional line of the file has as its first item a row label and the values for each variable. If the header is already in the data file, it can be optionally omitted.
 
 ```
-> substr("The quick brown fox jumps over the lazy dog", start=10, stop=19) 
-[1] " brown fox"
-sub ("fox", "wolf". "The quick brown fox")
+> read.table("~/mathsprog/R/austpop.txt")
+> austpop <- read.table("~/mathsprog/R/austpop.txt")
+> austpop
+(snip)
+> austpop <- read.table("~/mathsprog/R/austpop.txt", header=TRUE)
+> austpop
+(snip)
 ```
 
-## 1.5 Numerical Vectors
-
-R operates on data structures, of which the most simple are vectors, a single entity of an ordered collection and a consistent data type, or mode. Examples thus far have been a vector of a single element. 
-
-Consider the vector population2007, using the concatenation function to generate an vector from end-to-end. This vector can be subject to a variety of arithmetic modifications as well as special R functions.
+An alternative is the very flexible scan() function, which can also read data from input streams (e.g., entered data or a file), and can be used to read almost any data type and in fixed or free file format. As part of scan() the 'what' option to specify the field type; with what=character() or what=" " then all the fields will be read as strings. If the data is a mix of numeric, string or complex data then a list can be used.  The default separator for the scan function is any white space (single space, tab, or new line), although this can be changed with the sep option. Unlike the read.table function which returns a data frame, the scan function returns a list or a vector. 
 
 ```
-> population2007 <- c(6927,5246,4228,1592,2131,496,218,341) 
-> population2007 
-[1] 6927 5246 4228 1592 2131  496  218  341
-> growth=population2007*1.03 
-> growth 
-[1] 7134.81 5403.38 4354.84 1639.76 2194.93  510.88  224.54  351.23
-> mean(population2007)
-[1] 2647.375 
-> sum(population2007) 
-[1] 21179 
+> scanpop <- scan("~/mathsprog/R/austpop.txt", skip=1)
+Read 100 items
+> scanpop
+(snip)
+> scanpop <- scan("~/mathsprog/R/austpop.txt", skip=1, what= list("","","","","","","","","",""))
+Read 10 records
+> scanpop
+(snip)
 ```
 
-A simple vector sequences can also generated by R with arithematic priority assigned to the colon separator.  A more general function is seq(), which takes arguments for the beginning ("from") and end ("to") of the sequence and, optionally, the increment ("by") or the desired length ("length") of the sequence. The order may be varied by making use of the parameter names, but length must be named.
+In addition to these methods of reading data, there are also datasets built into the R, through the dataset package, and in some other packages. These can be listed with the data() function and can either be called directly by name or by the data(package) call.
 
 ```
-> 1:30 # c(1,2 .. 30). 
- [1]  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 
-[26] 26 27 28 29 30 
-> 2*1:30. 
- [1]  2  4  6  8 10 12 14 16 18 20 22 24 26 28 30 32 34 36 38 40 42 44 46 48 50 
-[26] 52 54 56 58 60 	
-> 2*30:1 
- [1] 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10  9  8  7  6 
-[26]  5  4  3  2  1 
-> seq(1,30,2) 
- [1]  1  3  5  7  9 11 13 15 17 19 21 23 25 27 29 
-> seq(from=1,to=30,by=2.125) 
- [1]  1.000  3.125  5.250  7.375  9.500 11.625 13.750 15.875 18.000 20.125 
-[11] 22.250 24.375 26.500 28.625 
-> seq(0, 30, length=8) 
-[1]  0.000000  4.285714  8.571429 12.857143 17.142857 21.428571 25.714286 
-[8] 30.000000 
-> seq(from=1,to=30,by=pi) 
- [1]  1.000000  4.141593  7.283185 10.424778 13.566371 16.707963 19.849556 
- [8] 22.991149 26.132741 29.274334 
+> data()
+..
+austres                 Quarterly Time Series of the Number of
+                        Australian Residents
+(snip)
+> austres
+(snip)
 ```
 
-## 1.6 Logical Vectors
-
-In addition to numerical values, R also allows for logical vectors which can have the values TRUE, FALSE, or NA (not available). Logical vectors are created by establishing conditional statements where values in the vector are true or false depending on the statement. Logical operators include  <, <=, >, >=, == for exact equality and != for inequality. The which() function can be used to determine the vector elements that are true, useful if the vector is large.
+To access data from a particular package, use the package argument. To determine which packages are already installed, use the library() command. 
 
 ```
-> pop77 <- c(5002,3837,2130,1286,1204,415,104,214)
-> pop87 <- c(5617,4210,2675,1393,1496,449,158,265)
-> pop77 > 1250
-[1]  TRUE  TRUE  TRUE  TRUE FALSE FALSE FALSE FALSE
-> pop87 > 1250
-[1]  TRUE  TRUE  TRUE  TRUE  TRUE FALSE FALSE FALSE
-> which(pop77 > 1250)
-[1] 1 2 3 4
-> which(pop87 > 1250)
-[1] 1 2 3 4 5
+> library()
+(snip)
+rpart                   Recursive Partitioning
+> data(package="rpart")
+> car90
+(snip)
 ```
 
-In addition the intersection of logical vectors is expressed with the "and" character, (& or &&), and the union with the "or" character, (| or ||), along with exclusive or (xor), not (!)but only if c1 and c2 are logical expressions.
+When called on a data frame or matrix, the edit() function brings an spreadsheet-like environment for data modification. It is common to call 'save' changes under a different name which can be done by reassignment. If the user wishes to modify original file then the fix() function can be used or assignment can be done itself. Note that this must be conducted on a local machine with the X-windows capabilities; not on the cluster.
+
+`> auspopnew <- edit(auspop)`
+
+Reading and writing data to external files is a common requirement in R. The following simple commands give the most common examples of loading a file into an R program or interactive session and deriving information from such files.
+
+Read CSV into DataFrame
+`read_csv = read.csv('/PATH/TO/file.csv')`
+
+Write to CSV file
+write_csv(df, "/PATH/TO/new_file.csv")
+
+Write with UTF-8 Encoding
+write.csv(df,file='/PATH/TO/new_file.csv',fileEncoding = "UTF-8")
+
+Read with custom delimiter
+`read_csv = read.csv('/PATH/TO/file.csv',sep=' ')`
+
+Read without header
+`read_csv = read.csv('/PATH/TO/file.csv',header=FALSE)`
+
+Set Column Names
+`colnames(read_csv) = c('id','name','dob','sex', 'gender')`
+`str(read_csv)`
+
+Replaces all -1 and empty string as <NA>. This is a handy action when you have unexpected data values due to the way that different data sources handle unexpected or empty values. It's effectively a "search and replace" to a standard empty value (NA).
+`read_csv = read.csv('/PATH/TO/file.csv',na.strings=c(-1,''))`
+
+Keep String as Character. This is used to ensure that column with character strings are kept as string data rather than converted to factor types. If they are converted, string operations cannot be performed on them.
+read_csv = read.csv('/Users/admin/file_noheader.csv', stringsAsFactors='FALSE')
+
+Use UTF-8 encoding
+read_csv = read.csv('/Users/admin/file_noheader.csv', encoding='utf-8')
+
+Export to CSV without header
+write.table(df,file='/PATH/TO/new_file.csv',col.names=FALSE)
+
+Export to CSV without row names
+write.csv(df,file='/PATH/TO/new_file.csv', row.names=FALSE)
+
+Export to CSV with blank for NA
+write.csv(df,file='/PATH/TO/new_file.csv',na='')
+
+Export to CSV without quotes
+write.csv(df,file='/PATH/TO/new_file.csv',quote=FALSE)
+
+Write to CSV file
+fwrite(df, "/PATH/TO/new_file.csv")
+
+These commands be tested with a DataFrame, one of the most commonly used structures to incorporate multiple datatypes into a single collection. For example, consider the following, abbreviated, patient dataframe.
 
 ```
-> pop77 & pop87 # All statements count as "true"
-[1] TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE
-> pop77 | pop87 # Ditto
-[1] TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE
-> x <- c(TRUE,FALSE,TRUE,FALSE,TRUE)
-> y <- c(FALSE,TRUE,FALSE,TRUE,TRUE)
-> x & y
-[1] FALSE FALSE FALSE FALSE  TRUE
-> x && y
-[1] FALSE
-> x | y
-[1] TRUE TRUE TRUE TRUE TRUE
-> x || y
-[1] TRUE
-> xor(x,y)
-[1]  TRUE  TRUE  TRUE  TRUE FALSE
-> x && !y
-[1] TRUE
+# Create DataFrame
+df <- data.frame(
+  id = c(1,1,2,3),
+  name = c('John Smith','Jean Jacobin','Eliza Bucket','Emily Esme'),
+  sex = c('M','M','F','F'),
+  gender = ('M','F',F,'F'),
+  dob = as.Date(c('1990-10-02','1983-7-14','1987-1-26','1990-12-16')),
+  state = c('Vic','NSW','SA',NA)
+)
 ```
 
-Logical vectors may sometimes be used in ordinary arithmetic, in which case they are converted into numeric vectors (1 for TRUE, 0 for FALSE). If the value of a vector is not available, a placeholder may be reserved with the value NA. Operations typically performed on a NA value become a NA. This is different to the numerical vector NaN.
+The command `df` will display the contents and the command `write.csv()` will export the DataFrame to a CSV file. By default, the exported CSV file contains headers, row index, missing data as NA values, and columns separated by comma delimiter. The following is the syntax of the write.csv()
 
 ```
-> z <- c(1:3,NA);  ind <- is.na(z)
-> z
-[1]  1  2  3 NA
-> ind
-[1] FALSE FALSE FALSE  TRUE
+# Syntax of write.csv()
+write.csv(input_dataframe,file=path, row.names = FALSE, ...)
+input_dataframe:  The dataframe for export.
+file: The path to write the file.
+row.names: Set value to FALSE to ignore and TRUE to include; the default is set to TRUE.
 ```
 
-## 1.7 Character and Index Vectors
-
-Character elements and vectors are also available in R, typically used for plotting labels. These are entered as single or double-quoted strings, with C-style escape sequences (e.g., \n, \t etc). Character vectors may be concatenated into a vector by the c() function. The paste() function takes an arbitrary number of arguments and concatenates them one by one into character strings. The arguments are by default separated in the result by a single blank character, but this can be changed by the named parameter, sep=string
-
-```
-> labs <- paste(c("X","Y"), 1:10, sep="")
-> labs
- [1] "X1"  "Y2"  "X3"  "Y4"  "X5"  "Y6"  "X7"  "Y8"  "X9"  "Y10"
-```
-
-Subsets of elements of a vector may be selected. With logical vectors the index vector must be of the same length as the vector from which elements are to be selected. The negative calls for all elements except that specified. An out-of-range creates an NA.
-
-```
-> pop77[c(1,2,3,4,5)]
-[1] 5002 3837 2130 1286 1204
-If the value of a vector is not available, a placeholder may be reserved with the value NA. Operations typically performed on a NA value become a NA. This is different to the numerical vector NaN.
-> z <- c(1:3,NA);  ind <- is.na(z)
-> z
-[1]  1  2  3 NA
-> ind
-[1] FALSE FALSE FALSE  TRUE
-```
-
-Vectors can also be named and retrived by their name.
-
-```
-> names(pop77) <- c("NSW","Vic","Qld","SA","WA","Tas","NT","ACT")
-> pop77[c("NSW","Vic","Tas","ACT")]
- NSW  Vic  Tas  ACT 
-5002 3837  415  214
-```
-
-Subsets of elements of a vector may be selected. With logical vectors the index vector must be of the same length as the vector from which elements are to be selected. The negative calls for all elements except that specified. An out-of-range creates an NA.
-
-```
-> pop77[c(1,2,3,4,5)]
-[1] 500
-> pop77[c(1:8)] 
-[1] 5002 3837 2130 1286 1204  415  104  2142 3837 2130 1286 1204
-> pop77[c(5,3,5,1) ] 
-[1] 1204 2130 1204 5002 
-> pop77[c(-3)]
-[1] 5002 3837 1286 1204  415  104  214
-> pop77[c(9)]
-[1] NA
-```
-
-## 1.8 Objects, Modes, and Class
-
-The vector examples provided are a type of object in R. All elements in a vector must have the same data type, or mode - although NA may seem as an exception there are, in a sense, different types of NA. In comparison to vectors, R can also have operations performed on objects called lists, which are of their own mode (list). Lists can have objects included in their sequence which individually can be of any mode. Because they are an object that includes objects they are known as a recursive object in R as opposed to an atomic object. Other recursive structures are those of mode function and expression.  Expressions as objects form an advanced part of R which will not be discussed in this guide, except indirectly when we discuss formulae used with modeling in R.
-
-The mode of an object is one of its fundamental properties. Others include the length(object) and others still can be determined by the attributes() function and the function attr(object, name) can be used to select a specific attribute. An object may have new elements may be added by indexing a value outside its existing range, although missing elements will be extended with NA, or truncated by re-assigning the element range. 
-
-R objects have a class, indicated by the function class(), of which the datatype is typical for simple vectors, but can also be "list", "matrix", "array", "factor", "data.frame". The class of an object can allow for object-orientated programming.
-
-```
-> mode(wapop87)
-[1] "numeric"
-> length(wapop87)
-[1] 1
-> wapop87[3] <- 1497
-> wapop87
-[1] 1496   NA 1497
-> wapop87 <- wapop87[1]
-> wapop87
-[1] 1496
-> length(wapop87) <- 3
-> wapop87
-[1] 1496   NA
-> length(wapop87) <- 1
-> wapop87
-[1] 1496
-> class(wapop87)
-[1] "numeric"
-```
-
-The function attributes(object) lists the non-intrinsic attributes defined for the object. The function attr(object, name) can be used to select a specific attribute. By assignment a new attribute with object or a change an existing one can be introduced. For example, a vector could be turned into a matrix.
-
-```
-> attr(wapop87, "dim") <- c(1,1) 
-> wapop87 
-     [,1] 
-[1,] 1496 
->  wapop87 <- wapop87[1] 
-> wapop87 
-[1] 1496 
-```
-
-## 1.9 Factors
-
-Factors can be understood as variables which take on a limited number of different values, referred to as "categorical variables". They are analogous to enumerated types in other programming languages. Factors in R are stored as a vector of integer values with a corresponding set of character values to use when the factor is displayed. When using the factor function on the vector of values which will be returned as a vector of factor values both numeric and character variables can be used, although the factor's levels will always be character values.  To change the order in which the levels will be displayed from their default sorted order, the levels= argument can be used. If the ordering should also be used when performing comparisons, use the optional ordered=TRUE argument, creating an ordered factor.
-
-Factors are a efficient way to store character values, because each unique character value is stored only once, and the data itself is stored as a vector of integers. Because of this, read.table will automatically convert character variables to factors unless the as.is= argument is specified.
-
-To take an Australian demographic example for the R manual, suppose a sample of 30 tax accountants the states and territories of Australia1 with their state of origin identified by a character vecto as follows:
-
-```
-> state <- c("tas", "sa",  "qld", "nsw", "nsw", "nt",  "wa",  "wa", "qld", "vic", "nsw", "vic", "qld", "qld", "sa",  "tas", "sa",  "nt",  "wa",  "vic", "qld", "nsw", "nsw", "wa", "sa",  "act", "nsw", "vic", "vic", "act")
-```
-
-A factor created using the factor() function:
-
-```
-> statef <- factor(state)
-> statef
-```
-
-To find out the levels of a factor the function levels() can be used.
-
-```
-> levels(statef)
-[1] "act" "nsw" "nt"  "qld" "sa"  "tas" "vic" "wa"
-```
-
-The levels of factors are stored in alphabetical order, or in the order they were specified to factor if they were specified explicitly. Levels may have a natural ordering desired by the user; the ordered() function creates such ordered factors but is otherwise identical to factor.
-
-Also suppose the incomes of the same tax accountants in another vector, measured in thousands of dollars. These are obviously recent graduates.
-
-```
-> incomes <- c(60, 49, 40, 61, 64, 60, 59, 54, 62, 69, 70, 42, 56, 61, 61, 61, 58, 51, 48, 65, 49, 49, 41, 48, 52, 46,
-59, 46, 58, 43)
-```
-
-The mean income can now be calculated using tapply():
-
-```
-> incmeans <- tapply(incomes, statef, mean)
-> incmeans
-     act      nsw       nt      qld       sa      tas      vic       wa 
-44.50000 57.33333 55.50000 53.60000 55.00000 60.50000 56.00000 52.25000 
-> 
-```
-
-The function tapply() is used to apply a function, here mean(), to each group of components of the first argument, here incomes, defined by the levels of the second component, here statef, as if they were separate vector structures. Likewise the standard errors of the state income means can also be calculated, using the builtin function var() to calculate the sample variance:
-
-`> stderr <- function(x) sqrt(var(x)/length(x))`
-
-(Actually R also has a builtin function sd(), but it serves for illustration). The standard errors are calculated by
-
-```
-> incster <- tapply(incomes, statef, stderr)
-> incster
-     act      nsw       nt      qld       sa      tas      vic       wa 
-1.500000 4.310195 4.500000 4.106093 2.738613 0.500000 5.244044 2.657536 
-> incster <- tapply(incomes, statef, stderr)
-```
-
-## 1.10 Simple Arrays and Matrices
+## 2.5 Arrays and Matrices
 
 A vector has been defined as single entity of an ordered collection and a consistent data type, or mode. This compares to an array, which consists of collection of subscripted data entries, of which a matrix is one type - an array of two-dimensions. A vector can be used as an array if it has the attribute dim(), and an array can be one-dimenional, in which case it is treated like a vector. Array ordering is according to column order. For example, an array a of dimensions 3,4,2 would be ordered with the individual elements a[1,1,1], a[2,1,1], .... a[2,4,2], a[3,4,2]. The notation a[,,] stands for the entire array, which is the same as omitting the subscripts entirely and just using a. For any array,the dimension vector may be referenced explicitly as dim(a) on either side of an assignment.
 
@@ -810,7 +953,414 @@ The outer product may be calculated on numeric arrays with the dimension vectors
 (snip)
 ```
 
-## 1.11 Linear Equations, Eigenvalues, and Decomposition
+
+Data Frames are the most pervasive type of object in R. Most datasets includes in R packages are provided as Data Frames. Data 
+Frames provide a collection of vectors of equal length. Data Frames are created using the data.frame() function. An example:
+
+```
+ElectionResults2010 <- data.frame (
+        Parties = c('ALP','LIB','GRN','OTH','NAT'),
+        Kew = c(7750,19878,4879,576,NA),        
+        Richmond = c(13328,10174,8154,5017,NA),
+        Hawthorn = c(7218,21036,5883,409,NA),
+        Melbourne = c(13116,10281,11735,1635,NA)
+        );
+print(ElectionResults2010)
+```
+
+A list in R list is an object consisting of an ordered collection of components. These components can be of different modes or types. For example, a list could consist of a numeric vector, a logical value, a matrix, a complex vector, a character array, a function, and so on. Here is a simple example of how to make a list:
+
+`> WAlist <- list(name="WA", capital="Perth", no.mhr=15, no.senate=12)`
+
+Components are always numbered and may always be referred to as such. Thus if WAlist is the name of a list with four components, these may be individually referred to as WAlist[[1]], WAlist[[2]], etc. The function length(WAlist) gives the number of (top level) components it has.
+
+Components of lists may also be named, and in this case the component may be referred to either by giving the component name as a character string in place of the number in double square brackets, or by the component name. The names of components may be abbreviated down to the minimum number of letters needed to identify them uniquely (e.g.,  List$coefficients may be minimally specified as List$coe).
+
+```
+> WAlist[[1]]
+> WAlist$name
+```
+
+The names of the list components in double square brackets, i.e., `WAlist[["name"]]` is the same as WAlist$name. This can be useful when the name of the component to be extracted is stored in another variable. The vector of names is in fact simply an attribute of the list like any other and may be handled as such. Other structures besides lists may, of course, similarly be given a names attribute also.
+
+`> x <- "name"; Lst[[x]]`
+
+New lists may be formed from existing objects by the function list() (e.g., Newlist `<- list(name_1=object_1, ... name_n=object_n))`. If these names are omitted, the components are numbered.  Lists, like any subscripted object, can be extended by specifying additional components. For example;
+
+`> List[5] <- list(matrix=Mat)`
+
+When the concatenation function c() is given list arguments, the result is an object of mode list also, whose components are those of the argument lists joined together in sequence.
+
+`> list.ABC <- c(list.A, list.B, list.C)`
+
+A data frame is a list with the class "data.frame". A data frame may be regarded as a matrix with columns possibly of differing modes and attributes. It may be displayed in matrix form, and its rows and columns extracted using matrix indexing conventions. Objects satisfying the restrictions placed on the columns (components) of a data frame may be used to form one using the function data.frame. Referring back to our Australian accountants:
+
+`> accountants <- data.frame(home=statef, loot=incomes, shot=incomef)`
+
+A list may be coerced into a data frame using the function as.data.frame(). However, the simplest way to construct a data frame from scratch is to use the read.table() function to read an entire data frame from an external file (discussed further on).
+
+Image files can be attached, thus making objects in the file available on request. The attach() function makes the components of a list or data frame temporarily visible as variables under their component name, without the need to quote the list name explicitly each time. After being attached, assignments do not actually replace the components of the data frame, unless explicitly stated through the $ notation. To detach a data frame, use the function detach().
+
+```
+> attach(accountants)
+> newloot <- loot * 1.5 # will not actually change the value in accountants but will create a new assignment.
+> accountants$loot <- loot * 1.5 # will actually change the value in accountants
+> detach(accountants)
+> newloot
+(snip)
+> accountants
+(snip)
+```
+Data frames are considered very useful if one is working with different problems in the same working directory as they allow for many temporary modifications.
+
+
+**Numerical Vectors**
+
+R operates on data structures, of which the most simple are vectors, a single entity of an ordered collection and a consistent data type, or mode. Examples thus far have been a vector of a single element. Consider the vector population2007, using the concatenation function to generate an vector from end-to-end. This vector can be subject to a variety of arithmetic modifications as well as special R functions.
+
+```
+> population2007 <- c(6927,5246,4228,1592,2131,496,218,341) 
+> population2007 
+[1] 6927 5246 4228 1592 2131  496  218  341
+> growth=population2007*1.03 
+> growth 
+[1] 7134.81 5403.38 4354.84 1639.76 2194.93  510.88  224.54  351.23
+> mean(population2007)
+[1] 2647.375 
+> sum(population2007) 
+[1] 21179 
+```
+
+A simple vector sequences can also generated by R with arithematic priority assigned to the colon separator.  A more general function is seq(), which takes arguments for the beginning ("from") and end ("to") of the sequence and, optionally, the increment ("by") or the desired length ("length") of the sequence. The order may be varied by making use of the parameter names, but length must be named.
+
+```
+> 1:30 # c(1,2 .. 30). 
+ [1]  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 
+[26] 26 27 28 29 30 
+> 2*1:30. 
+ [1]  2  4  6  8 10 12 14 16 18 20 22 24 26 28 30 32 34 36 38 40 42 44 46 48 50 
+[26] 52 54 56 58 60 	
+> 2*30:1 
+ [1] 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10  9  8  7  6 
+[26]  5  4  3  2  1 
+> seq(1,30,2) 
+ [1]  1  3  5  7  9 11 13 15 17 19 21 23 25 27 29 
+> seq(from=1,to=30,by=2.125) 
+ [1]  1.000  3.125  5.250  7.375  9.500 11.625 13.750 15.875 18.000 20.125 
+[11] 22.250 24.375 26.500 28.625 
+> seq(0, 30, length=8) 
+[1]  0.000000  4.285714  8.571429 12.857143 17.142857 21.428571 25.714286 
+[8] 30.000000 
+> seq(from=1,to=30,by=pi) 
+ [1]  1.000000  4.141593  7.283185 10.424778 13.566371 16.707963 19.849556 
+ [8] 22.991149 26.132741 29.274334 
+```
+
+**Logical Vectors**
+
+In addition to numerical values, R also allows for logical vectors which can have the values TRUE, FALSE, or NA (not available). Logical vectors are created by establishing conditional statements where values in the vector are true or false depending on the statement. Logical operators include  <, <=, >, >=, == for exact equality and != for inequality. The which() function can be used to determine the vector elements that are true, useful if the vector is large.
+
+```
+> pop77 <- c(5002,3837,2130,1286,1204,415,104,214)
+> pop87 <- c(5617,4210,2675,1393,1496,449,158,265)
+> pop77 > 1250
+[1]  TRUE  TRUE  TRUE  TRUE FALSE FALSE FALSE FALSE
+> pop87 > 1250
+[1]  TRUE  TRUE  TRUE  TRUE  TRUE FALSE FALSE FALSE
+> which(pop77 > 1250)
+[1] 1 2 3 4
+> which(pop87 > 1250)
+[1] 1 2 3 4 5
+```
+
+In addition the intersection of logical vectors is expressed with the "and" character, (& or &&), and the union with the "or" character, (| or ||), along with exclusive or (xor), not (!)but only if c1 and c2 are logical expressions.
+
+```
+> pop77 & pop87 # All statements count as "true"
+[1] TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE
+> pop77 | pop87 # Ditto
+[1] TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE
+> x <- c(TRUE,FALSE,TRUE,FALSE,TRUE)
+> y <- c(FALSE,TRUE,FALSE,TRUE,TRUE)
+> x & y
+[1] FALSE FALSE FALSE FALSE  TRUE
+> x && y
+[1] FALSE
+> x | y
+[1] TRUE TRUE TRUE TRUE TRUE
+> x || y
+[1] TRUE
+> xor(x,y)
+[1]  TRUE  TRUE  TRUE  TRUE FALSE
+> x && !y
+[1] TRUE
+```
+
+Logical vectors may sometimes be used in ordinary arithmetic, in which case they are converted into numeric vectors (1 for TRUE, 0 for FALSE). If the value of a vector is not available, a placeholder may be reserved with the value NA. Operations typically performed on a NA value become a NA. This is different to the numerical vector NaN.
+
+```
+> z <- c(1:3,NA);  ind <- is.na(z)
+> z
+[1]  1  2  3 NA
+> ind
+[1] FALSE FALSE FALSE  TRUE
+```
+
+**Character and Index Vectors**
+
+Character elements and vectors are also available in R, typically used for plotting labels. These are entered as single or double-quoted strings, with C-style escape sequences (e.g., \n, \t etc). Character vectors may be concatenated into a vector by the c() function. The paste() function takes an arbitrary number of arguments and concatenates them one by one into character strings. The arguments are by default separated in the result by a single blank character, but this can be changed by the named parameter, sep=string
+
+```
+> labs <- paste(c("X","Y"), 1:10, sep="")
+> labs
+ [1] "X1"  "Y2"  "X3"  "Y4"  "X5"  "Y6"  "X7"  "Y8"  "X9"  "Y10"
+```
+
+Subsets of elements of a vector may be selected. With logical vectors the index vector must be of the same length as the vector from which elements are to be selected. The negative calls for all elements except that specified. An out-of-range creates an NA.
+
+```
+> pop77[c(1,2,3,4,5)]
+[1] 5002 3837 2130 1286 1204
+If the value of a vector is not available, a placeholder may be reserved with the value NA. Operations typically performed on a NA value become a NA. This is different to the numerical vector NaN.
+> z <- c(1:3,NA);  ind <- is.na(z)
+> z
+[1]  1  2  3 NA
+> ind
+[1] FALSE FALSE FALSE  TRUE
+```
+
+Vectors can also be named and retrived by their name.
+
+```
+> names(pop77) <- c("NSW","Vic","Qld","SA","WA","Tas","NT","ACT")
+> pop77[c("NSW","Vic","Tas","ACT")]
+ NSW  Vic  Tas  ACT 
+5002 3837  415  214
+```
+
+Subsets of elements of a vector may be selected. With logical vectors the index vector must be of the same length as the vector from which elements are to be selected. The negative calls for all elements except that specified. An out-of-range creates an NA.
+
+```
+> pop77[c(1,2,3,4,5)]
+[1] 500
+> pop77[c(1:8)] 
+[1] 5002 3837 2130 1286 1204  415  104  2142 3837 2130 1286 1204
+> pop77[c(5,3,5,1) ] 
+[1] 1204 2130 1204 5002 
+> pop77[c(-3)]
+[1] 5002 3837 1286 1204  415  104  214
+> pop77[c(9)]
+[1] NA
+```
+
+**Objects, Modes, and Class**
+
+The vector examples provided are a type of object in R. All elements in a vector must have the same data type, or mode - although NA may seem as an exception there are, in a sense, different types of NA. In comparison to vectors, R can also have operations performed on objects called lists, which are of their own mode (list). Lists can have objects included in their sequence which individually can be of any mode. Because they are an object that includes objects they are known as a recursive object in R as opposed to an atomic object. Other recursive structures are those of mode function and expression.  Expressions as objects form an advanced part of R which will not be discussed in this guide, except indirectly when we discuss formulae used with modeling in R.
+
+The mode of an object is one of its fundamental properties. Others include the length(object) and others still can be determined by the attributes() function and the function attr(object, name) can be used to select a specific attribute. An object may have new elements may be added by indexing a value outside its existing range, although missing elements will be extended with NA, or truncated by re-assigning the element range. 
+
+R objects have a class, indicated by the function class(), of which the datatype is typical for simple vectors, but can also be "list", "matrix", "array", "factor", "data.frame". The class of an object can allow for object-orientated programming.
+
+```
+> mode(wapop87)
+[1] "numeric"
+> length(wapop87)
+[1] 1
+> wapop87[3] <- 1497
+> wapop87
+[1] 1496   NA 1497
+> wapop87 <- wapop87[1]
+> wapop87
+[1] 1496
+> length(wapop87) <- 3
+> wapop87
+[1] 1496   NA
+> length(wapop87) <- 1
+> wapop87
+[1] 1496
+> class(wapop87)
+[1] "numeric"
+```
+
+The function attributes(object) lists the non-intrinsic attributes defined for the object. The function attr(object, name) can be used to select a specific attribute. By assignment a new attribute with object or a change an existing one can be introduced. For example, a vector could be turned into a matrix.
+
+```
+> attr(wapop87, "dim") <- c(1,1) 
+> wapop87 
+     [,1] 
+[1,] 1496 
+>  wapop87 <- wapop87[1] 
+> wapop87 
+[1] 1496 
+```
+
+
+```
+jet.colors <- colorRampPalette(c("red", "blue", "#007FFF", "cyan", "#7FFF7F","yellow", "#FF7F00", "red", "#7F0000"))
+dx <- 1500                    # define width
+dy <- 1400                    # define height
+C  <- complex(real = rep(seq(-2.2, 1.0, length.out = dx), each = dy),
+              imag = rep(seq(-1.2, 1.2, length.out = dy), dx))
+C <- matrix(C, dy, dx)       # reshape as square matrix of complex numbers
+Z <- 0                       # initialize Z to zero
+X <- array(0, c(dy, dx, 20)) # initialize output 3D array
+for (k in 1:20) {            # loop with 20 iterations
+  Z <- Z^2 + C               # the central difference equation
+  X[, , k] <- exp(-abs(Z))   # capture results
+}
+write.gif(X, "Mandelbrot.gif", col = jet.colors, delay = 100)
+```
+
+## 2.6 Datatypes, Objects, and Factors
+
+**Datatypes**
+
+R has a number of different data types, or modes in R-speak, which are commonly used, including numeric, integer, complex, logical, and character. Variable types can be determined by use of the class() function. 
+
+The numeric datatype is effectively the set of real numbers expressed in decimal notation and is the default computational type. Unless specified an integer with the as.integer() function, for example, a variable will be assigned to the datatype numeric. The same function can be used to truncate real numbers to integers, although this will not work for character strings etc, that cannot be converted.
+ 
+``` 
+> realpop17 <- (4816.9) 
+> realpop17
+[1] 4816.9
+> class(realpop17)
+[1] "numeric"
+> realpop17 <- (4940.9)
+> realpop17
+[1] 4940.9
+> class(realpop17)
+[1] "numeric"
+> intpop17(4941)
+Error: could not find function "intpop17"
+> intpop17 <- 4941
+> intpop17
+[1] 4941
+> class(intpop17)
+[1] "numeric"
+> is.integer(intpop17)
+[1] FALSE
+> intpop17 <- as.integer(4941)
+> intpop17
+[1] 4941
+> is.integer(intpop17)
+[1] TRUE
+> as.integer(4816.9)
+[1] 4816
+> as.inter("Auspop17")
+Error: could not find function "as.inter"
+> as.interger("Auspop17")
+Error: could not find function "as.interger"
+> as.integer("Auspop17")
+[1] NA
+Warning message:
+NAs introduced by coercion 
+```
+
+Complex data types in R are defined via the imaginary number i. Unless assigned correctly, attempts to invoke imaginary numbers will create a NaN error. Or, a value can be converted into an imaginary type.
+
+```
+> sqrt(-1)
+[1] NaN
+Warning message:
+In sqrt(-1) : NaNs produced
+> sqrt(-1+0i)
+[1] 0+1i
+> sqrt(as.complex(-1)) 
+[1] 0+1i
+```
+
+Standard logical operations - and (&), or (|), not (!), and xor - are available in R and are often used for comparisons. 
+
+```
+> sapop87 <- (1393)
+> wapop87 <- (1496)
+> compare87 <- sapop87 < wapop87
+> compare87
+[1] TRUE
+> class(compare87)
+[1] "logical"
+```
+
+String values make use of the character datatype. Other values can be converted into character values with the as.character() function, and can be concatenated with the paste() function. Further, the sprintf() function makes use of a C-language syntax.
+
+```
+> pie <- as.character(3.141593)
+> class(pie)
+[1] "character"
+> sprintf("In 2007 %s had a population of %d thousand people", "NSW", 6927) 
+[1] "In 2007 NSW had a population of 6927 thousand people"
+```
+
+Parts of a character string can be extracted by the substr() function with start and stop arguments. A search and replace can be performed with the sub function.
+
+```
+> substr("The quick brown fox jumps over the lazy dog", start=10, stop=19) 
+[1] " brown fox"
+sub ("fox", "wolf". "The quick brown fox")
+```
+
+The datatype "Logical" for truth values (TRUE, FALSE); "Numeric" for real and integer values (e.g., 7750, 1.49), "Integer" with values suffixed with L (e.g., 19878L), "Complex" for those which combine numerics with imaginary numbers (e.g., 2 + 3i), "Character"  for expressions represented in quoates (e.g., "7750", 'TRUE', "Hello World"), and "Raw", which holds raw byes. The value of a datatype can be determined with the class(($object)) function. e.g., `Value <- TRUE; print(class(Value))`, `Value <- "TRUE"; print(class(Value))`.
+
+Unlike most programming languages variables are not declared as some datatype. The variables are assigned to Objects, which can include multiple elements of the different datatypes. The datatype of the object can be determined by `print(class($Object))`. Object variables in R are dynamically typed; a variable's datatype can change within a program.
+
+A basic object is the vector, previously illustrated. The list Object can contain different element datatypes like a vector, but also include vectors, functions and even other lists inside it. e.g., `votelist <- list(c(19878,7750,4879,576),1.49,mean); print(votelist)`. 
+
+Factors are Objects that are created using a vector, storing the the distinct values of the elements in the vector as label, of datatype character, regardless irrespective of their type in the the input vector. 
+
+Factors can be understood as variables which take on a limited number of different values, referred to as "categorical variables". They are analogous to enumerated types in other programming languages. Factors in R are stored as a vector of integer values with a corresponding set of character values to use when the factor is displayed. When using the factor function on the vector of values which will be returned as a vector of factor values both numeric and character variables can be used, although the factor's levels will always be character values.  To change the order in which the levels will be displayed from their default sorted order, the levels= argument can be used. If the ordering should also be used when performing comparisons, use the optional ordered=TRUE argument, creating an ordered factor. Factors are a efficient way to store character values, because each unique character value is stored only once, and the data itself is stored as a vector of integers. Because of this, read.table will automatically convert character variables to factors unless the as.is= argument is specified.
+
+Factors are created using the factor() function. The n-levels functions gives the count of levels. e.g., Create a vector, `Parties = c('ALP','LIB','GRN','OTH','NAT')`. Create a factor object `factor_Parties2010 <- factor(Parties)`. Print the factor `print(factor_Parties2010); print(nlevels(factor_Parties2010))`.
+
+A matrix is a two-dimenional dataset that can be created from a vector input. e.g., `KewRichmond2010 = matrix (c(7750,19878,4879,576,NA,13328,10174,8154,5017,NA), nrow= 2, ncol = 5, byrow = TRUE); print(KewRichmond2010)`. Arrays are used to create a dataset of any number of dimensions using the dim attribute (e.g., `Parties <- array(c('ALP','LIB'),dim = c(3,3,2)); print(Parties)`). Class boundaries and widths can be established in such a manner. For example using the vector `boundaries = seq(0, 100, by=5)` a relative frequency boundary of 5% increments can be established as vector that can be added into a matrix.
+
+## 2.7 Operators, Conditionals, Loops
+
+The R compiler understands a rich variety of arithmetic, relational, logical, assignment operators and more. Arithmetic Operators  are performed on each element of a vector. For example, vector addition, vector subtraction, vector multiplication, vector division, vector modulus (remainder from division), vector quotient (integer division), and exponent. 
+
+Relational operators generate truth values when comparing between values; less than, greater than, less than or equal to, greater than or equal to, equal to, not equal to. Logical operators follow a relatively standard notation (`!` for NOT, `&` for AND, `|` for OR) against all elements in a vector, but note that there are special operators for the first element only (`&&`, AND, `||`, OR). Also, zero is considered FALSE and all non-zero numbers are taken as TRUE. As previously mentioned, assignment operators are either leftward (`<-`, `<--`, `=`) or rightward (`->`, `-->`).
+
+In addition there is the range operator, creates the series of numbers in sequence for a vector (e.g., `v <- 11:19`), the 'in' operator (`%in%`) used to identify whether an element is in a vector, and the transpose multiplier (`%*%`) which will multiple a matrix with its transpose. For example, using results from the Victorian State election:
+
+```
+KewVotes2010 <- c(7750,19878,4879,576,NA)
+RichmondVotes2010 <- c(13328,10174,8154,5017,NA)
+print(KewVotes2010+RichmondVotes2010)
+print(KewVotes2010-RichmondVotes2010)
+print(KewVotes2010*RichmondVotes2010)
+print(KewVotes2010/RichmondVotes2010)
+print(KewVotes2010%%RichmondVotes2010)
+print(KewVotes2010%/%RichmondVotes2010)
+DividedResult <- (KewVotes2010/RichmondVotes2010)
+print(KewVotes2010^DividedResult)
+print(KewVotes2010<RichmondVotes2010)
+print(KewVotes2010>RichmondVotes2010)
+print(KewVotes2010<=RichmondVotes2010)
+print(KewVotes2010>=RichmondVotes2010)
+print(KewVotes2010==RichmondVotes2010)
+print(KewVotes2010!=RichmondVotes2010)
+```
+
+Operator precedence is; exponent (`^`), unary minus, unary plus (`-x`, `+x`), modulus (`%%`), multiplication, division (`*/`), addition, subtraction (`+-`), comparisions (`<`,`>`,`<=`,`>=`,`==`,`!=`), logical not (`!`), and (`&`, `&&`), or (`|`, `||`), rightward assignment (`->`, `-->`), leftward asssignment (`<-`, `<--`), leftward assignment (`=`).
+
+R offers branching through conditional `if-else` statements, the `ifelse()` function, and a `switch()` function. With if-else statements and the `ifelse()` function a conditional branch is established. With the `switch()` function an expression is tested against elements of a list. If the value evaluated from the expression matches item from the list, the corresponding value is returned.
+
+```
+if (KewVotes2010[1] <= RichmondVotes2010[1]) print("ALP received more votes in Richmond than Kew")
+if  ((KewVotes2010[1]<=RichmondVotes2010[1])) print("ALP received more votes in Richmond than Kew") else print("ALP received less votes in Richmond than Kew")
+ifelse(KewVotes2010 > 5000, "major party", "minor party")
+switch(2,"ALP","LIB","GRN","OTH","NAT")
+```
+
+R has looping mechanism through `for`, `while`, `repeat` loops with `break` and `next`, and `repeat` options.  A `for` loop will iterate over values in sequence, perform a statement and exit at the end of the sequence. A `while` loop will iterate the loop statement as long as a conditional statement is true. A `repeat` loop will iterate over a block of code. A condition must be placed inside the body of the loop using the `break` statement to exit. A `break` or `next` statement in a loop invokes a condition to break out a loop, or to skip an iteration in favour of the next in the sequence.
+
+```
+TotalVotes <- 0; for(Votes in KewVotes2010[(1:4)]) TotalVotes <- TotalVotes + Votes; TotalVotes
+# An easier method is: sum(KewVotes2010,na.rm=TRUE)
+CanVotes <- 0; while (CanVotes < 5) {print(KewVotes2010[(CanVotes)]); CanVotes <- CanVotes + 1}
+CanVotes <- 1 ; repeat {print(KewVotes2010[(CanVotes)]); CanVotes = CanVotes+1; if (CanVotes == 6){break}}
+```
+
+**Linear Equations, Eigenvalues, and Decomposition**
 
 The operator `%*%` is used for matrix multiplication. If A and B are square matrices of the same size (n,b), then the matrix of element products is determined by multiplication of the variables and `%*%` is the matrix product.
 
@@ -852,154 +1402,137 @@ The function lsfit() returns a list giving results of a least squares fitting pr
 
 A closely related function is qr() which generates a matrix M into a product M - QR with an orthogonal matrix R and an upper triangular matrix R. QR decomposition is often used to solve the linear least squares problem, and is the basis for a particular eigenvalue algorithm, the QR algorithm.
 
-## 1.12 Matrix Creation, Concatenation, and Frequency
+As R has variables, arrays, and assignments it is perhaps not surprising to discover that it has programming functionality as well which is only introduced here. Specifically examples are given here for loops (for, repeat, while) and condition statements (if else). Knowledge of R programming is useful for writing one's own R function. 
 
-Matrices can be created by the functions cbind() and rbind(). As the name indicates the former binds vectors according to column and the latter according to row. When calling the cbind function the arguments must be vectors (of any length, with values cyclically repeated as necessary) or matrices of the same number of rows. The returned value will be a matrix with the arguments concatenated to form the columns. The same applies for rows with rbind(). Because the result of rbind() or cbind() always has matrix status their use is the simplest ways explicitly to allow a vector to be treated as a column or row matrix. 
+The repeat loop it will execute a block of commands until (repeat-until) it reaches a conditional break 
 
 ```
-> colarg1 <- c(1, 2, 3, 4, 5, 6)
-> colarg2 <- c(7, 8, 9, 10, 11, 12)
-> colarg3 <- c(13, 14, 15, 16)
-> columned <- cbind(colarg1, colarg2, colarg3)
-> columned
-(snip)
-> rowarg1 <- c(1, 2, 3, 4, 5, 6)
-> rowarg2 <- c(7, 8, 9, 10, 11, 12)
-> rowarg3 <- c(13, 14, 15, 16)
-> rowed <- rbind(rowarg1, rowarg2, rowarg3)
-> rowed
+> for (celsius in 25:30)
++  print(c(celsius, 9/5*celsius + 32))
 (snip)
 ```
 
-Whilst the cbind() and rbind() are concatenation functions that respect dim attributes, the basic c() function does not, but rather clears numeric objects of all dim and dimnames attributes. This can also be useful at times. The preferred method of converting an array back to a vector is to use the as.vector() function.
+A while() loop will execute a block of commands (do-while) until the condition is no longer satisfied, and takes the general form of while(cond) expr. A next statement can skip part of the loop, and a break will end it. 
 
 ```
-> newveccol <- as.vector(columned)
-> newvecrow <- c(rowed)
-> newveccol
- [1]  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 13 14
-> newvecrow
- [1]  1  7 13  2  8 14  3  9 15  4 10 16  5 11 13  6 12 14
+> i <- 0 
+> while(i < 5) {i <- i+1; if (i == 3) next; print(i);} 
+(snip) 
 ```
 
-A factor defines a partition into groups. Similarly a pair of factors defines a two way cross classification, and so on. The function table() allows frequency tables to be calculated from equal length factors. If there are k factor arguments, the result is a k-way array of frequencies. Continuing the example (see 1.9) of the tax accountants distributed by state, a table of frequencies can be ordered and labelled by the levels attribute.
+The for loop of the R language is written in the form  for (i in vector) {expr1; expr2 ...}. A break statement can be used to terminate the loop abruptly. 
 
 ```
-> statefr <- table(statef)
-> statefr <- tapply(statef, statef, length)
+> vector <- c(1:10)) 
+> vector 
+ [1]  1  2  3  4  5  6  7  8  9 10 
+> for (element in vector) 
++ { 
+# +    if (element == 3) break #stop at three 
+# +    if (element %% 2 == 0) next # ignore even elements 
++    str <- paste(element,"is current element",sep=" ") 
++    print(str) 
++} 
+(snip) 
 ```
 
-Making use of the incomes, a incomef can be created as a factor giving a suitably defined income class for each entry in the data vector with the cut() function:
+The if condition has already been encountered in the loops above as conditional tests. It can be expanded into a general form as if (condition) {exp} else {exp}  and can be nested. 
 
 ```
-> factor(cut(incomes, breaks = 35+10*(0:7))) -> incomef
-> table(incomef,statef)
+>vector <- c(1:10) 
+>vector 
+ [1]  1  2  3  4  5  6  7  8  9 10 
+>for (element in vector) 
++{ 
++    if (element %% 2 != 0) next 
++    else print(element) 
++} 
+```
+
+## 2.8 Functions
+
+Functions are used to break up code into modular components. They are declared by reserved word `function`. The general syntax is: `$functionname <- function (argument) {statement}`. The formal arguments are those used within the function and the actual arguments are those used when calling the function, or the arguments can be explicitly named when called, partially or fully, or with default values in the formal arguments, which can be overwritten when called. For example:
+
+```
+pow <- function(x, y) {result <- x^y; print(paste(x,"raised to the power", y, "is", result))}
+pow(6,2);
+pow(y = 2, x = 6);
+pow(2, x = 6);
+pow <- function(x, y = 3) {result <- x^y; print(paste(x,"raised to the power", y, "is", result))}
+pow(3)
+pow(3,5)
+```
+
+Functions often carry out some processing and return the result, using the return() function. If there are no explicit return from a function, the value of the last evaluated expression is returned. Multiple returns can be returned with other Obects.
+
+``` 
+multi_return <- function() {electoratedata <- list("Party" = "LIB", "votes" = 19878, "electorate" = "Kew", "Year"=2010);
+return(electoratedata)}
+myelectorate <- multi_return()
+myelectorate$Party
+```
+
+Paying attention to environment and scope is necessary. An _environment_ can be considered as a collection of Objects (functions, variables etc) which can be shown by `ls()` function. A global environment is the default. Arguments inside a function are _not_ part of the global environment. They are part of a new environment is created inside the global environment, and another environment can be created inside that.
+
+```
+KewLibVotes2010 <- 19878
+RichmondLibVotes2010 <- 8154
+MelbourneLibVotes2010 <- 10281
+Swing <- function(z) z<- 0
+environment()
+SwingTPP <- function(TPP_x){
+SwingPr <- function(Pr_x){
+print("Inside SwingPr")
+print(environment())
+print(ls())
+}
+SwingPr(5)
+print("Inside SwingTPP")
+print(environment())
+print(ls())
+}
+SwingTPP(1.6)
+```
+
+Loops and conditions can be used in the writing of user-defined functions in R, whose general form is as follows: 
+
+```
+functionname <- function(arg1, arg2, ... ){ 
+statements 
+return(object) 
+} 
+```
+
+The following is an example of approximately converting miles to kilometers.
+
+`> miles.to.km <- function(miles)miles*8/5`
+
+The return value is the value of the final (and in this instance only) expression that appears in the function body. Use the function thus
+
+```
+> miles.to.km(175)  # Approximate distance to Sydney, in miles
+[1] 280
+```
+
+The function will do the conversion for several distances all at once. To convert a vector of the three distances 100, 200 and 300 miles to distances in kilometers, specify:
+
+```
+> miles.to.km(c(100,200,300))
+[1] 160 320 480
+```
+
+The very short but complex function below computes Fibonacci numbers recursively. 
+
+```
+> fib <- function(n) if (n>2) c(fib(n-1),sum(tail(fib(n-1),2))) else if (n>=0) rep(1,n) 
+> fib(17) 
 (snip)
 ```
 
-## 1.13 Lists and Data Frames
 
-A list in R list is an object consisting of an ordered collection of components. These components can be of different modes or types. For example, a list could consist of a numeric vector, a logical value, a matrix, a complex vector, a character array, a function, and so on. Here is a simple example of how to make a list:
+One very important function is `rm()`. This is used to delete objects from memory which will improve performance, especially of a program with large objects. It can be combined with `ls()` to delete all objects.
 
-`> WAlist <- list(name="WA", capital="Perth", no.mhr=15, no.senate=12)`
-
-Components are always numbered and may always be referred to as such. Thus if WAlist is the name of a list with four components, these may be individually referred to as WAlist[[1]], WAlist[[2]], etc. The function length(WAlist) gives the number of (top level) components it has.
-
-Components of lists may also be named, and in this case the component may be referred to either by giving the component name as a character string in place of the number in double square brackets, or by the component name. The names of components may be abbreviated down to the minimum number of letters needed to identify them uniquely (e.g.,  List$coefficients may be minimally specified as List$coe).
-
-
-```
-> WAlist[[1]]
-> WAlist$name
-```
-
-The names of the list components in double square brackets, i.e., `WAlist[["name"]]` is the same as WAlist$name. This can be useful when the name of the component to be extracted is stored in another variable. The vector of names is in fact simply an attribute of the list like any other and may be handled as such. Other structures besides lists may, of course, similarly be given a names attribute also.
-
-`> x <- "name"; Lst[[x]]`
-
-New lists may be formed from existing objects by the function list() (e.g., Newlist `<- list(name_1=object_1, ... name_n=object_n))`. If these names are omitted, the components are numbered.  Lists, like any subscripted object, can be extended by specifying additional components. For example;
-
-`> List[5] <- list(matrix=Mat)`
-
-When the concatenation function c() is given list arguments, the result is an object of mode list also, whose components are those of the argument lists joined together in sequence.
-
-`> list.ABC <- c(list.A, list.B, list.C)`
-
-A data frame is a list with the class "data.frame". A data frame may be regarded as a matrix with columns possibly of differing modes and attributes. It may be displayed in matrix form, and its rows and columns extracted using matrix indexing conventions. Objects satisfying the restrictions placed on the columns (components) of a data frame may be used to form one using the function data.frame. Referring back to our Australian accountants:
-
-`> accountants <- data.frame(home=statef, loot=incomes, shot=incomef)`
-
-A list may be coerced into a data frame using the function as.data.frame(). However, the simplest way to construct a data frame from scratch is to use the read.table() function to read an entire data frame from an external file (discussed further on).
-
-Image files can be attached, thus making objects in the file available on request. The attach() function makes the components of a list or data frame temporarily visible as variables under their component name, without the need to quote the list name explicitly each time. After being attached, assignments do not actually replace the components of the data frame, unless explicitly stated through the $ notation. To detach a data frame, use the function detach().
-
-```
-> attach(accountants)
-> newloot <- loot * 1.5 # will not actually change the value in accountants but will create a new assignment.
-> accountants$loot <- loot * 1.5 # will actually change the value in accountants
-> detach(accountants)
-> newloot
-(snip)
-> accountants
-(snip)
-```
-Data frames are considered very useful if one is working with different problems in the same working directory as they allow for many temporary modifications.
-
-## 1.14 Files, Data, and Editing
-
-When dealing with datasets of any size beyond the trivial, it is almost certain that these will exist as external files. These can be typically read in as a data frame by using the read.table() function which, as the name indicates, reads data in a table format. The external file will normally have a name for each variable in the data frame and each additional line of the file has as its first item a row label and the values for each variable. If the header is already in the data file, it can be optionally omitted.
-
-```
-> read.table("~/mathsprog/R/austpop.txt")
-> austpop <- read.table("~/mathsprog/R/austpop.txt")
-> austpop
-(snip)
-> austpop <- read.table("~/mathsprog/R/austpop.txt", header=TRUE)
-> austpop
-(snip)
-```
-
-An alternative is the very flexible scan() function, which can also read data from input streams (e.g., entered data or a file), and can be used to read almost any data type and in fixed or free file format. As part of scan() the 'what' option to specify the field type; with what=character() or what=" " then all the fields will be read as strings. If the data is a mix of numeric, string or complex data then a list can be used.  The default separator for the scan function is any white space (single space, tab, or new line), although this can be changed with the sep option. Unlike the read.table function which returns a data frame, the scan function returns a list or a vector. 
-
-```
-> scanpop <- scan("~/mathsprog/R/austpop.txt", skip=1)
-Read 100 items
-> scanpop
-(snip)
-> scanpop <- scan("~/mathsprog/R/austpop.txt", skip=1, what= list("","","","","","","","","",""))
-Read 10 records
-> scanpop
-(snip)
-```
-
-In addition to these methods of reading data, there are also datasets built into the R, through the dataset package, and in some other packages. These can be listed with the data() function and can either be called directly by name or by the data(package) call.
-
-```
-> data()
-..
-austres                 Quarterly Time Series of the Number of
-                        Australian Residents
-(snip)
-> austres
-(snip)
-```
-
-To access data from a particular package, use the package argument. To determine which packages are already installed, use the library() command. 
-
-```
-> library()
-(snip)
-rpart                   Recursive Partitioning
-> data(package="rpart")
-> car90
-(snip)
-```
-
-When called on a data frame or matrix, the edit() function brings an spreadsheet-like environment for data modification. It is common to call 'save' changes under a different name which can be done by reassignment. If the user wishes to modify original file then the fix() function can be used or assignment can be done itself. Note that this must be conducted on a local machine with the X-windows capabilities; not on the cluster.
-
-`> auspopnew <- edit(auspop)`
-
-## 1.15 Probability
+## 2.9 Probability
 
 Unsurprisingly, R contains a great number of functions for probability. Qualitative or categorical data is where values belong to known, defined, and non-overlapping classes. This are the most common collection of data samples, and can include temperature measurements in locations, grades of work, economic growth by census collection districts, and so forth.
 
@@ -1127,8 +1660,6 @@ mean of x mean of y
  80.02077  79.97875 
 ```
 
-## 1.16 Basic Statistical Models
-
 R provides a suite of functions and facilities that make statistical models relatively simple a number of which are illustrated here. Basic statistical numerical measures, such as mean, median, quartile, range, interquartile, variance, standard deviation, etc, are all built in as functions.
 
 ```
@@ -1215,93 +1746,91 @@ R also provides functions for hypothesis testing from a population. For example,
 > # Lies, damned lies, and statistics!
 ```
 
-## 1.17 Conditions, Loops, and Functions 
-
-As R has variables, arrays, and assignments it is perhaps not surprising to discover that it has programming functionality as well which is only introduced here. Specifically examples are given here for loops (for, repeat, while) and condition statements (if else). Knowledge of R programming is useful for writing one's own R function. 
-
-The repeat loop it will execute a block of commands until (repeat-until) it reaches a conditional break 
+Load the library MASS, and display the dataframe "painters". Qualitative data set is listed under schools (A, B, C etc), and can be displayed by assigning a variable "school", and applying the table function, or in column format. Relative frequency can be determined by the nrow function. The digits option can round for readability.
 
 ```
-> for (celsius in 25:30)
-+  print(c(celsius, 9/5*celsius + 32))
-(snip)
+> library(MASS)                     # load the MASS package
+> painters                  # Load the dataframe
+> help(painters)                # View what "school"means
+> school = painters$School              # The painter schools
+> school.freq = table(school)           # Apply the table function
+> school.freq                   # Display the frequency
+> cbind(school.freq)                # Apply and display as a column
+> school.relfreq = school.freq / nrow(painters)
+> school.relfreq
+> old = options(digits=1)           # Make it more readable.
+> school.relfreq
+> options(old)
 ```
 
-A while() loop will execute a block of commands (do-while) until the condition is no longer satisfied, and takes the general form of while(cond) expr. A next statement can skip part of the loop, and a break will end it. 
+To find out the mean composition score of school C in the data set painters, create a logical vector for the school. Create a child data set by taking a row slice from the dataframe. Use the mean function to determine the composition mean of group C. Use tapply function to find the mean for composition across all schools.
 
 ```
-> i <- 0 
-> while(i < 5) {i <- i+1; if (i == 3) next; print(i);} 
-(snip) 
+> c_school = school == "C"
+> c_painters = painters[c_school, ]
+> mean(c_painters$Composition)
+> tapply(painters$Composition, painters$School, mean)
 ```
 
-The for loop of the R language is written in the form  for (i in vector) {expr1; expr2 ...}. A break statement can be used to terminate the loop abruptly. 
+For quantitative data, use the built-in dataframe faithful. To build a frequency distribution, select the duration of eruptions and use the range function to determine the range of durations. Break the range into non-overlapping sub-intervals by defining a sequence of equal distance break points. Classify the eruption durations according to the half-unit-length sub-intervals with cut.
+
+Compute the frequency of eruptions in each sub-interval with the table function. The nrow function can be used to determine relative frequency. The cumulative frequency can be determined with the cumsum function, and the cumulative relative frequency distribution with the cumrelfreq and nrow.
 
 ```
-> vector <- c(1:10)) 
-> vector 
- [1]  1  2  3  4  5  6  7  8  9 10 
-> for (element in vector) 
-+ { 
-# +    if (element == 3) break #stop at three 
-# +    if (element %% 2 == 0) next # ignore even elements 
-+    str <- paste(element,"is current element",sep=" ") 
-+    print(str) 
-+} 
-(snip) 
+> head(faithful)
+> duration = faithful$eruptions
+> range(duration)
+> breaks = seq(1.5, 5.5, by=0.5)
+> duration.cut = cut(duration, breaks, right=FALSE) # Intervals are closed on the left, open on the right.
+> duration.freq = table(duration.cut)
+> duration.freq
+> duration.relfreq = duration.freq / nrow(faithful)
+> duration.cumfreq = cumsum(duration.freq)
+> duration.cumrelfreq = duration.cumfreq / nrow(faithful)
 ```
 
-The if condition has already been encountered in the loops above as conditional tests. It can be expanded into a general form as if (condition) {exp} else {exp}  and can be nested. 
+Using the same dataset, the mean, median, quartile eruption durations can be established with the appropriate functions. A percentile can be determined from with percentage ratios within the quartile function (32%, 57%, 98% in this example). The range can be determined by subtracting the minimum from the maxiumum, using the appropriate functions, and likewise the interquartile range.
+
+Variance too, has a function, as does standard deviation, as does covariance. In this dataset, one can test the covariance of eruption duration and waiting time in the data set to determine if there is a linear relationship which can be strengthened with a correlation coefficient function. A test the third central moment of eruption duration will use the moment function, skewness with that function, and the excess kurtosis to determine the shape of the tail.
 
 ```
->vector <- c(1:10) 
->vector 
- [1]  1  2  3  4  5  6  7  8  9 10 
->for (element in vector) 
-+{ 
-+    if (element %% 2 != 0) next 
-+    else print(element) 
-+} 
+> duration = faithful$eruptions
+> mean(duration)
+> median(duration)
+> quantile(duration)
+> quantile(duration, c(.32, .57, .98))
+> max(duration) − min(duration)
+> IQR(duration)
+> var(duration)
+> sd(duration)
+> waiting = faithful$waiting
+> cov(duration, waiting)
+> cor(duration, waiting)
+> moment(duration, order=3, center=TRUE)
+> skewness(duration)
+> kurtosis(duration)
 ```
 
-Loops and conditions can be used in the writing of user-defined functions in R, whose general form is as follows: 
+R has four in-built functions to generate binomial distribution; dbinom(x, size, prob), pbinom(x, size, prob), qbinom(p, size, prob) and rbinom(n, size, prob). In these descriptions, x is a vector of numbers, p a vector of probabilities, n is the number of observations, size is the number of trials and prob is the probability of success of each trial.
+
+The dbinom() gives the probability density distribution at each point, the pbinom() function gives the cumulative probability of an event. The qbinom() function takes the probability value and gives a number whose cumulative value matches the probability value, and the rbinom() This function generates required number of random values of given probability from a given sample.
 
 ```
-functionname <- function(arg1, arg2, ... ){ 
-statements 
-return(object) 
-} 
+> x <- seq(0,50,by = 1)     # Create a sample of 50 numbers which are incremented by 1.
+> y <- dbinom(x,50,0.5)     # Create the binomial distribution.
+> x <- pbinom(26,51,0.5)    # Probability of getting 26 or less heads from a 51 tosses of a coin.
+> print x
+> x <- qbinom(0.25,51,1/2)  # How many heads will have a probability of 0.25 will come out when a coin is tossed 51 times.
+> print(x)
+> x <- rbinom(8,150,.4)     # Find 8 random values from a sample of 150 with probability of 0.4.
+> print(x)
 ```
 
-The following is an example of approximately converting miles to kilometers.
+## 2.10 Graphics
 
-`> miles.to.km <- function(miles)miles*8/5`
+Most of this book has concentrated on providing the computational side to R, designed for use on the command line for desktops or a cluster environment. However there are also a number of graphical functions, some of which are described here. Some examples include the functions plot(), points(), lines(), text(), mtext(), axis(), identify() etc. form a suite that plots points, lines and text. Usually, these should be tested against a local installation, not a cluster installation due to throughput issues between the cluster and local display, however sometimes this is required. When operating graphics forwarding be aware that an X-windows clients needs to be installed on the client system (e.g., a Linux operating system, Xming for MS-Windows or X11/XQuartz on Mac OSX). Further, an interactive job should be launched to forward via a computer node with X-Windows forwarding (e.g., `qsub -l walltime=1:0:0,nodes=1:ppn=1 -I -X`).
 
-The return value is the value of the final (and in this instance only) expression that appears in the function body. Use the function thus
-
-```
-> miles.to.km(175)  # Approximate distance to Sydney, in miles
-[1] 280
-```
-
-The function will do the conversion for several distances all at once. To convert a vector of the three distances 100, 200 and 300 miles to distances in kilometers, specify:
-
-```
-> miles.to.km(c(100,200,300))
-[1] 160 320 480
-```
-
-The very short but complex function below computes Fibonacci numbers recursively. 
-
-```
-> fib <- function(n) if (n>2) c(fib(n-1),sum(tail(fib(n-1),2))) else if (n>=0) rep(1,n) 
-> fib(17) 
-(snip)
-```
-
-## 1.18 Graphics
-
-Most of this course has concentrated on providing the computational side to R, designed for use on the cluster. However there are also a number of graphical functions, some of which are described here. These should be tested against a local installed, not the cluster installation. Some examples include the functions plot(), points(), lines(), text(), mtext(), axis(), identify() etc. form a suite that plots points, lines and text. To see some of the possibilities that R offers, enter 
+To see some of the possibilities that R offers, enter 
 
 `> demo(graphics)`
 
@@ -1365,12 +1894,143 @@ The following is a complete example of how to create a PNG file, which can be do
 
 ![Image of ](https://github.com/VPAC/matappprog/blob/master/chapter01/MaungaWhau.png)
 
+## 2.11 Performance and Profiling
 
-# 2.0 Numerical Computations with Octave
+As a high-level interpreted language with dynamic typing, R has a priority of simplicity and readibility over performance. Nevertheless, there are several ways of improving the performance of R, aside from rewriting low-performance areas in C or FORTRAN. 
 
-## 2.1 About Octave and Setup
+A strong reminder is given to use the `rm()` function to clear objects from memory is mentioned here first as it should be part of every structured program. Another reminder is to make use of the combine function, `c()` if there is a vector with a consistent datatype in preference to a dataframe, which is much more flexible but computationally much more expensive. 
 
-GNU Octave is a free and open source high-level software language for linear and non-linear numerical computations that is mostly compatiable with the commercial product MATLAB. An Octave program will usually run without modification on MATLAB, although the reverse is slightly less the case, as MATLAB has a larger collection of specialised and propertairy libraries. 
+A very useful library for profiling is `microbenchmark()`, which can generate accurate timing results for an action. The function `system.time()` could also be used (and is very useful), but that will not generate consistent results for small tests. Compare the use of `microbenchmark()` for multiple ways of computing the square of a vector. By default, `microbenchmark()` runs each expression 100 times.
+
+```
+x <- runif(100)
+microbenchmark(
+  sqrt(x),
+  x ^ 0.5
+)
+microbenchmark(x ^ (1 / 2))
+microbenchmark(exp(log(x) / 2))
+```
+
+The Rprof() function can be used to profile R code with the summaryRprof() function providing an output of four elements; (i) by.self: the time spent in function alone, (ii) by.total: time spent in function (probably the most useful), (iii) sample.interval: the sampling interval, which is by default every 20 msecs, and (iv) sampling.time: total time of profiling run, including the overhead for running the profiler.
+
+A standard representation takes the following form:
+
+```
+Rprof("output.file")
+## some code to be profiled
+Rprof(NULL)
+## any code NOT to be profiled
+Rprof("output.file", append=TRUE)
+## more code to be profiled
+Rprof(NULL)
+# summarise the results
+summaryRprof("output.file")
+```
+
+An example, fourtests.r, is an updated version from content provided by Phil Spector. It involves a problem of removing rows from a data frame where any value in the row has an NA, i.e. there is any incomplete data with four different approaches. The first, creates the output data frame one row at a time, that is it adds a new row to the object res each time it finds a row that has no NAs. The second approach initialises the res object to the correct size (or roughly the correct size) and then replaces the rows one at a time as a row in the input with no NAs is found. The third version uses the is.na function to return a matrix of logicals to a given data frame and employs the apply function. The fourth version runs an "or" operation replacing the previous any function. A large test case matrix is then created and the R code profiler is called and given an output file to hold results.
+
+## 2.12 High Perfomance Computing
+
+The following is a basic template for job submission on a PBS-based HPC system. It provides an example of a single core job, which is the default use for R and invokes the --vanilla option to produce a PDF file, after processing the contents of tutorial.R, which itself reads a datasets trees91.csv and w1.dat. The trees91.csv, originally from Kelly Black's R tutorial, is a of North American pine dataset has various treatment levels, carbon dioxide exposure, leaf, stem, and root biomass, and nutrient concentrations. This standard tutorial has been elaborated by the author to include a greater variety of graphs.
+
+```
+#!/bin/bash
+# To give your job a name, replace "MyJob" with an appropriate name
+#PBS -N smoketest_r 
+
+# For R need to run on single CPU
+# PBS -l nodes=1
+
+# set your minimum acceptable walltime=hours:minutes:seconds
+#PBS -l walltime=1:00:00
+
+# Inherit the correct environment variables
+#PBS -V
+
+# Specify your email address to be notified of progress.
+# PBS -M yourname@domain
+# To receive an email:
+#       - job is aborted: 'a' 
+#       - job begins execution: 'b'
+#       - job terminates: 'e'
+#       Note: Please ensure that the PBS -M option above is set.
+#
+# PBS -m abe
+
+# Changes directory to your execution directory (Leave as is)
+cd $PBS_O_WORKDIR
+
+# Load the environment variables for R
+module load R/2.15.1-gcc
+
+# The command to actually run the job
+R --vanilla < tutorial.R 
+```
+
+Of course, one of the extremely efficint activiies in high-performance computing is the ability to run jobs in parallel as arrays or chained with depeendencies. Whilst these are disussed in greater detail in the book "Supercomputing with Linux", an example template is given here for job arrays with R, one of the most common use cases (many indepenedent datasets, one script). This particular example would reduce the processing time of the same command in a loop to 1% of the time, assuming optimal allocation of resources.
+
+```
+#!/bin/bash
+# To give your job a name, replace "MyJob" with an appropriate name
+#PBS -N array_smoketest_r 
+
+# For R need to run on single CPU
+# PBS -l nodes=1
+
+# set your minimum acceptable walltime=hours:minutes:seconds
+#PBS -l walltime=1:00:00
+
+# Inherit the correct environment variables
+#PBS -V
+
+# Specify your email address to be notified of progress.
+# PBS -M yourname@domain
+# PBS -m abe
+
+# This is the array size.
+#PBS -t 1-100
+
+# Changes directory to your execution directory (Leave as is)
+cd $PBS_O_WORKDIR
+
+# Load the environment variables for R
+module load R/2.15.1-gcc
+
+# Identify the dataset
+DATASET=${PBS_ARRAY_INDEX}-dataset.
+
+# The command to actually run the array of jobs
+Rscript analyse.R ${DATASET}
+```
+
+With the addition of other extension libraries, R can also run in parallel.
+
+```
+#!/bin/bash
+#PBS -N R-parallel
+
+#PBS -l nodes=4
+#PBS -l walltime=00:10:00
+
+#  Include the next three lines always
+if [ "x${PBS_NODEFILE}" != "x" ] ; then
+   cat $PBS_NODEFILE   # contains a list of the CPUs you were using if run with PBS
+fi
+#  Put your job commands after this line
+
+cd $PBS_O_WORKDIR
+module load openmpi-gcc
+module load R/2.15.1-gcc
+
+R CMD BATCH --vanilla xvalidate.R xvalidate.out
+```
+
+# 3.0 Numerical Computations with Octave
+
+## 3.1 About Octave and Setup
+
+GNU Octave is a free and open source high-level software language for linear and non-linear numerical computations that is mostly compatiable with the commercial product MATLAB. An Octave program will usually run without modification on MATLAB, although the reverse is slightly less the case, as MATLAB has a larger collection of specialised and proprietary libraries, along with being a little looser in its formatting.
 
 Octave provides an  interactive command line interface and may also be used as a batch-oriented language for data processing. It is written in C++ and can be used with GNU Plot or Grace for plotting.
 
@@ -1389,12 +2049,11 @@ gnuplot/4.6.1(default)
 [train12@trifid035 ~]$ module load octave gnuplot
 ```
 
-The submission of an interactive job to a cluster node is always preferred to running jobs on the login node, even low-intensity jobs such as interactive Octave.
+The submission of an interactive job to a cluster node is always preferred to running jobs on the login node, even low-intensity jobs such as interactive Octave. Launching an interactive job which will put a session on a compute node is recommended when immediate feedback is required.
 
 For each of these applications only the most recent version has been installed on the cluster and they have been set as the default for that application. As a result the environment paths can be added without defining their version numbers.
 
-Once loaded Ocatave can be started by simply typing 'octave', which awaits commands for interpretation. To see the range of options on launch use 'octave --help' or just 'octave -h'. To interrupt Octave, Cntrl-C will return the user to the Octave prompt. To exit Octave use ''quit' or 
-'exit' at the prompt. If an optional integer status is provided, that value is passed to the operating system as Octave’s exit status.
+Once loaded Ocatave can be started by simply typing 'octave', which awaits commands for interpretation. To see the range of options on launch use 'octave --help' or just 'octave -h'. To interrupt Octave, Cntrl-C will return the user to the Octave prompt. To exit Octave use ''quit' or 'exit' at the prompt. If an optional integer status is provided, that value is passed to the operating system as Octave’s exit status.
 
 ```
 [train12@trifid035 ~]$ octave
@@ -1404,7 +2063,33 @@ warning: X11 DISPLAY environment variable not set
 octave:1>
 ```
 
-## 2.2 Help, Editing, and Errors
+Octave Forge is a community project for collaborative development of Octave extensions, known as packages. 
+
+To install a package from the Octave Forge into your environment, at the Octave prompt type pkg install -forge package_name.
+
+If you use a very old Octave version (< 3.4.0), the package will have to be downloaded and then installed with `pkg install package_file_name.tar.gz`.
+
+
+```
+$ sinteractive --partition=physical
+$ module load octave/4.2.1
+$ wget -O statistics-1.4.2.tar.gz https://octave.sourceforge.io/download.php?package=statistics-1.4.2.tar.gz
+$ wget -O io-2.6.3.tar.gz  https://octave.sourceforge.io/download.php?package=io-2.6.3.tar.gz
+```
+
+```
+$ octave
+octave:1> pkg install io-2.6.3.tar.gz
+octave:2> pkg install 
+octave:3> pkg list
+Package Name  | Version | Installation directory
+--------------+---------+-----------------------
+          io  |   2.6.3 | /home/lev/octave/io-2.6.3
+  statistics  |   1.4.2 | /home/lev/octave/statistics-1.4.2
+octave:4> pkg describe -verbose io
+```
+
+## 3.2 Help, Editing, and Errors
 
 The command "doc" in Octave will provide an extensive manual.  If this is not installed it can be accessed through the URL: `http://www.gnu.org/software/octave/doc/interpreter/Getting-Help.html`. If the documentation is installed, the command `doc` followed by the function name will provide information concenrning that function, whereas `lookfor` followed by the function name will conduct a search for the the term.
 
@@ -1456,7 +2141,9 @@ Octave will respond with
 
 This error message has several parts, and gives you quite a bit of information to help the user locate the source of the error. The messages are generated from the point of the innermost error, and provide a traceback of enclosing expressions and function calls. 
 
-## 2.3 Data and Argumentation Types
+## 3.3 Data and Argumentation Types
+
+Octave primaily operates on scalars, vectors, and matrices. An scalar is a number with magnitude (e.g., [10]), a vector is magnitude and direction ([10, 20, 30]) and a matrix is an array ([10, 20, 30; 1, 2, 3)]. Note that a vector can be expressed as row or field (e.g., [10, 20, 30] or [10;20;30], and a matrix can have one or more rows, or one or more fields. A vector can be considered to be a matrix with an array of 1, and a scalar can be considered as an array with one element. Thus scalars, vectors, and matricies are all matrices (of a sort). Matricies are either entered as an explicit list, generated by functions, created in .m files, or loaded from external files.
 
 Octave includes a number of built-in data types, including real and complex scalars and matrices, character strings, a data structure type, and an array that can contain all data types. A numeric constant may be a scalar, a vector, or a matrix, and it may contain complex values. A scalar is a single number that can be an integer, a decimal fraction, a number in scientific notation, or a complex number. By default numeric constants are represented within Octave in double-precision floating point format. A string constant consists of a sequence of characters, of any length, enclosed in either double-quote or single-quote marks. However, as the single quotation mark is also used as the transpose operator most Ocatve users consider the double quotation marks to be preferable.
 
@@ -1484,7 +2171,7 @@ octave:9> b = [a{1:4}]
 (snip)
 ```
 
-## 2.4 Numerical Data Types
+## 3.4 Numerical Data Types
 
 Numerical data types in Octave may be a scalar, vector, or matrix, and may contain complex values. By default numeric constants are in double-precision floating-point format, with complex constants as pairs of double-precision floating point values. Various functions can conduct conversions between numeric data types, such as double(x) which will convert x to a double precision type. Likewise the function single(x) will convert x to a single precision type. Most of the functions in Octave accept single precision values and return single precision answers. 
 
@@ -1532,7 +2219,7 @@ octave:17> [ a 'var' ]
 ans = var
 ```
 
-## 2.5 Strings
+## 3.5 Strings
 
 A string in Octave is an array of characters. Internally the string "ddddd" is actually a row vector of length 5 containing the value 100 in all places (because 100 is the ASCII code of "d"). Using a matrix of characters, it is possible to represent a collection of same-length strings in one variable. The convention used in Octave is that each row in a character matrix is a separate string, but letting each column represent a string is equally possible.
 
@@ -1572,8 +2259,10 @@ If a character matrix is created from strings of different length (as in the abo
                  
 Since a string is a character array, comparisons between strings work element by element. The strcmp(s1,s2) function will compare complete strings with case sensitivity. In comparison strncmp(s1,s2,N) compares only the first N characters. Case-insentive functions which are equivalent are strcmpi and strncmpi. As a search function, of sorts, validatestring(str,strarray) will validate the existence of a case insenstive string with the strotest match. 
                  
-```octave:24> validatestring ("RED", {"redrum","red", "green", "blue", "black", "reddish"})
-ans = red```
+```
+octave:24> validatestring ("RED", {"redrum","red", "green", "blue", "black", "reddish"})
+ans = red
+```
            
 There is a variety of functions for string manipulation and conversions. Because a string is just a matrix standard operators can be used for a variety of changes.
 
@@ -1588,7 +2277,7 @@ quote = The_quick_brown_fox_jumps_over_the_lazy_dog
 
 Other functions like deblank(s) removes trailing whitespaces s, strtrim(s) removes leading and trailing whitespace, strtrunc (s, n) will truncate the string s to length n. Useful conversion functions include bin2dec(s), which will convert binary to decimal or dec2bin(s) which conducts the reverse. A more elaborate version is dec2base(s,base) which will convert a string of digits in a variable base to a decimal integer, and  dec2base(d,base) which will do the reverse. The function str2double(s) will convert a string to a real or complex number.
 
-## 2.6 Simple Matrix Mathematics
+## 3.6 Simple Matrix Mathematics
  
 Like the text "MATLAB 7 Getting Started Guide" (Mathworks, 2008), this guide will illustrate the features Octave using Albrecht Dürer's magic square found in detail of the print Melencolia I. This print itself has been subject to more interpetation than almost any other uin history (indeed a two-volume study was written on it). The order-4 magic square itself was noted in other cultures, but is believed to be the first time illustrated in Europen art.
 
@@ -1597,31 +2286,25 @@ To enter Dürer into Octave as a variable and matrix simply enter the following 
 In this case however Octave helpfully responds with the entries as a matrix. To prevent this behaviour and just store the variable add a semicolon at the end.
 
 ```
-octave:1> A = [16 3 2 13; 5 10 11 8; 9 6 7 12; 4 15 14 1]
+octave:1> A = [16, 3, 2, 13; 5, 10, 11, 8; 9, 6, 7, 12; 4, 15, 14, 1]
 A =
    16    3    2   13
     5   10   11    8
     9    6    7   12
     4   15   14    1
-octave:2> A = [16 3 2 13; 5 10 11 8; 9 6 7 12; 4 15 14 1];
 ```
 
 As with other magic squares in recreational mathematics, Dürer's has a number of features which are useful for illustrating some of the core features iof Octave. The function sum(A) for example with give the results of the sum of the columns. The column vector of the row sums can be achieved by transposing the the matrix. The apostrophe operator (e.g., A') conducts a conjugate transposition (A.' would just transpose), changing the row vectors in to column vectors, thus sum(A') producing the sum of the transpositions, and sum(A')' producing a column vector of the row sums, and sum(diag(A)) providing the sum of the main diagonal (top-left to bottom-right). The sum the bottom-left to top-right can be calculated by flipping the matrix left to right, i.e., sum(diag)(flip(A)).
 
 ```
-octave:3> sum(A)
-(snip)
-octave:4> sum(A')
-(snip)
-octave:5> sum(A')'
-(snip)
-octave:6> sum(diag(A))
-(snip)
-octave:7> sum(diag(fliplr(A)))
-(snip)
+octave:2> sum(A)
+octave:3> sum(A')
+octave:4> sum(A')'
+octave:5> sum(diag(A))
+octave:6> sum(diag(fliplr(A)))
 ```
 
-## 2.7 Variables and Operations
+## 3.7 Variables and Operations
 
 Octave can store data in variables. Sometimes these can be very simple, like a one-by-one matrix. Variables must begin with a letter or a underscore and can be followed by letters, numbers, or underscores. However, variables that begin and end with two underscores are reserved for internal use by Octave; as a result it is usually best just to start with a letter. Variables are also case-sensitive. The maximum length for a variable can be determined by invoking the function namelengthmax (63 on trifid.vpac.org), although why one would want a variable that long is moot. Note that the built-in variable ans will always contain the result of the last computation.
 
@@ -1661,8 +2344,10 @@ The dot divide (./) operator is used perform element by element division. There 
 
 Various constants are also pre-defined: pi, e (Euler's number), i and j (for the imaginary number sqrt(-1)), inf (Infinity), NaN (Not a Number - resulting from undefined operations, such as Inf/Inf). e.g.,
 
-```octave:14> e^(i*pi)
-ans = -1.0000e+00 + 1.2246e-16i```
+```
+octave:14> e^(i*pi)
+ans = -1.0000e+00 + 1.2246e-16i
+```
 
 Octave also includes standard comparison operations, less than (<), less than or equal (<=), equal (==), equal or greater than (>=), greater than (>), and not equal (~=, !=). Boolean operator are also in use for "or" (|), and (&), and not (!). These can be applied on an element-by-element listing as well. 
 
@@ -1695,31 +2380,28 @@ Given two simple matricies, union, intersection, can be illustrated as follows:
 ```
 octave:19> Aset=[1 2 3]
 ..
-octave:19> Bset=[3 4 5]
+octave:20> Bset=[3 4 5]
 ..
-octave:19> union(Aset,Bset)  
+octave:21> union(Aset,Bset)  
 ans =
    1   2   3   4   5
-octave:26> intersect(Aset,Bset)
+octave:22> intersect(Aset,Bset)
 ans =  3
 ```
 
 The difference operation, also called as the a-b operation, returns those element of a that are not in b.
 
-```octave:27> setdiff(Aset,Bset)
-(snip)```
+`octave:27> setdiff(Aset,Bset)`
 
 The Octave function ismember compared and the those elements that are present in the second set are marked as true rest are marked as false.
 
-```octave:28> ismember(Aset,Bset)
-(snip)```
+`octave:28> ismember(Aset,Bset)`
 
 Finally, the function setxor returns the elements exclusive to the sets listed in ascending order.
 
-```octave:29> setxor(Aset,Bset)
-(snip)```
+`octave:29> setxor(Aset,Bset)`
 
-## 2.8 Manipulating Matrices
+## 3.8 Manipulating Matrices
 
 Matrix mathematics is the foundation of Octave. Unsurprisingly there are several ways that a matrix can be created. The function zeroes(a,b) will created matrix with zeroes assigned to all elements in cells across a,b rows and colums, the function ones(a,b) will do the same except with the value 1 assigned to the elements, rand(a,b) will do the same with uniformally distributed elements, randn(a,b) with normally distributed random elements. The range of random numbers can also have the fractional component truncuated leaving an integer. When added to a multiplier this provides a range. Martrices can, and typically are, assigned to a variable. For example to generate ten numbers from between 1 and 100;
 
@@ -1754,7 +2436,7 @@ The following is a list of some of the common functions for matrix manipulation 
 | randperm(n)	| Returns a row vector containing a random permutation of the numbers 1, 2, \ldots, n.	|
 | diag(x) or diag(A).	| For a vector, x, this returns a square matrix with the elements of x on the diagonal and 0s everywhere else. For a matrix, A, this returns a vector containing the diagonal elements of A.	|
 
-## 2.9 Indexing Matrices
+## 3.9 Indexing Matrices
 
 Index expressions in Octave permit the referencing or extracting selected elements of a matrix or vector. Indices can be scalars, vectors, ranges, or the special operator ‘:’, which can be used to select entire rows or columns, or elements in order of row then column. For example, given a simple matrix, the following basic selections can be easily established.
 
@@ -1787,18 +2469,15 @@ Rows and columns can be deleted from an Octave matrix using square brackets [] t
 
 ```
 octave:32> X=A
-(snip)
 octave:33> X(:,3)=[]
-(snip)
 octave:34> X(1,:)=[]
-(snip)
 ```
 
 A single element cannot be deleted from a matrix (e.g., X(1,2)=[]), because that would mean it is no longer a matrix! 
 
 Finally, there is the keyword `end` that can be used when indexing into a matrix or vector. It refers to the last element in the row or column (e.g., x(end-2:end)).
 
-## 2.10 Polynomials
+## 3.10 Polynomials
 
 A polynomial expressions in Octave is represented by its coefficients in descending order. Consider the vector expression p:
 
@@ -1847,7 +2526,7 @@ q = polyint(p), which returns the coefficients of the integral of the polynomial
 
 p = polyfit(x, y, n), which returns the coefficients of a polynomial p(x) of degree n that best fits the data (x_i, y_i) in the least squares sense. 
 		
-### Linear Algebra and Eigenvalues
+## 3.11 Linear Algebra and Eigenvalues
 
 The simple arithematic, set theories, and polynominals explored so far serves as an introduction to more serious mathematics concerning vector spaces in linear algebra. Octave has a number of functions which aid this research which can be elaborated. For example;
 
@@ -1870,18 +2549,13 @@ octave:48> A1 = V*lambda*inv(V)
 (snip)
 ```
 
-In linear algebra an n-by-n (square) matrix A is called invertible (nonsingular or nondegenerate) if there exists an n-by-n matrix B such that AB = BA = In  
-
-Where In denotes the n-by-n identity matrix and the multiplication used is ordinary matrix multiplication. If this is the case, then the matrix B is uniquely determined by A and is called the inverse of A, denoted by A−1. 
+In linear algebra an n-by-n (square) matrix A is called invertible (nonsingular or nondegenerate) if there exists an n-by-n matrix B such that AB = BA = In denotes the n-by-n identity matrix and the multiplication used is ordinary matrix multiplication. If this is the case, then the matrix B is uniquely determined by A and is called the inverse of A, denoted by A−1. 
 
 A square matrix that is not invertible is called singular or degenerate. A square matrix is singular if and only if its determinant is 0. Octave will give an error if inversion is attemopted on a non-square matrix. Matrix inversion is the process of finding the matrix B that satisfies the prior equation for a given invertible matrix A.    
 
 Note that in theory A*inv(A) should return the identity matrix, but in practice, there may be some round off errors so the result may not be exact.
 
-```
-octave:49> inv(A)
-(snip)
-```
+`octave:49> inv(A)`
   
 In this example, rcond stands for reciprocal condition estimate. The rank of a matrix is a measure of the "nondegenerateness" of the system of linear equations and linear transformation encoded by that matrix. The command rank(A) will compute the rank of A using singular value decomposition. The rank is taken to be the number of singular values of A that are greater than the specified tolerance TOL.  If the second argument is omitted, it is taken to be tol = max (size (A)) * sigma(1) * eps, where eps is machine precision and sigma(1) is the largest singular value of A.
 
@@ -1892,29 +2566,21 @@ ans =  3
 
 The eigenvalues of A produce the following:
 
-```
-octave:51> e=eig(A)
-(snip)
-```
+`octave:51> e=eig(A)`
 
 Note that calculating the inverse is often 'not' necessary. See the next two operators as examples. Note that in theory A*inv(A) should return the identity matrix, but in practice, there may be some round off errors so the result may not be exact.
 
 The largest eigenvalue is 34, the vector of all ones is an eigenvector.
 
-```octave:52> v = ones(4,1)
-(snip)```
+`octave:52> v = ones(4,1)`
 
 Unsurprisingly;
 
-```
-octave:53> A*v
-(snip)
-```
+`octave:53> A*v`
  
 The length of a vector x = (x1, x2, ... xn) in the n-dimensional real vector space R^n is usually calculated in Euclidean distance. This is famously inappropriate for taxi drivers in Manhattan, who calculate distance according the orthogonal or parallel lines. The class of p-norms is calculated as follows:   
 
-```
-octave:54> norm(A)
+```octave:54> norm(A)
 ans =  34.000
 ```
 
@@ -1942,10 +2608,9 @@ There is a small mountain of other built-in functions that Octave has available 
 | syl		| solves the Sylvester equation		|
 | trace(A)	| computes the trace (sum of the diagonal elements) of A	|
 
+## 3.12 Functions
 
-## 2.11 Functions
-
-The simple structure of a function in Octave is simply a function declation, name, body, and end of function declaration. The name of the function follows the same rules as a variable. The body will define what the function actually does. Normally, this will require an argument message to be parsed to the function after the name which is invoked from the function. If information is wanted from the function, as it is from most cases, the ret-var (return variable) is added. Multiple return values take the form of a bracketed list. There are also special parameters for variable length input argments (varargin) and return lists (varargout). As with other programming languages it is often considered good practise to assign default values to some input arguments.
+The simple structure of a function in Octave is simply a function declation, name, body, and end of function declaration. The name of the function follows the same rules as a variable. The body will define what the function actually does. Normally, this will require an argument message to be passed to the function after the name which is invoked from the function. If information is wanted from the function, as it is from most cases, the ret-var (return variable) is added. Multiple return values take the form of a bracketed list. There are also special parameters for variable length input argments (varargin) and return lists (varargout). As with other programming languages it is often considered good practise to assign default values to some input arguments.
 
 function [ret-list] = name(arg1= val1, arg2 = val2 ...)
 	body
@@ -2021,7 +2686,7 @@ It is useful to be able to save Octave commands and rerun them later on.  These 
 octave56>myscript;``
 
 
-## 2.12 Global Variables, Conditions, and Loops
+## 3.13 Global Variables, Conditions, and Loops
 
 A variable may be declared and initialised as global, meaning that it can be accessed from within a function body without having to pass it as a formal parameter. It is, however, necessary declare a variable as global within a function body in order to access it.
 
@@ -2142,7 +2807,7 @@ for x = vec
 endfor
 ```
 
-## 2.13 Graphics
+## 3.14 Graphics
 
 Octave provides plotting capability through GNUplot or OpenGL, with the latter being a newer addition. The function call graphics_toolkit ("fltk") selects the FLTK/OpenGL system, and graphics_toolkit ("gnuplot") selects the gnuplot system. For the following graphics examples the local machine should be used for testing purposes rather than the cluster.
 
@@ -2178,12 +2843,11 @@ plot3 (z, exp (2i*pi*z), ";complex sinusoid;");
 
 Finally, the print() function allows the computational side of Octave to run, but the graphics exported to a file. The examples of mandelbrot.m and sierpinski.m in the Octave directory should be reviewed, run, and the output file copied to a local directory for visualisation. 
 
-
-## 2.14 Octave and MATLAB(R)
+## 3.15 Octave and MATLAB(R)
 
 Much of the syntax and behaviour of Octave is similar to MATLAB(R). The core principles - such as the use of matrices as a basic data type, support for complex numbers, extension via functions - are common to both. Nevertheless, whilst Octave is very similar to MATLAB(R) it is not quite the same.
 
-To begin with, the GNU Octave parser is more advanced than that of MATLAB's. Octave supports single and double quotes, whereas MATLAB only supposrts single. Octave supports C-style autoincrement and assignment operators such as i++; ++i; i+=1, whereas MATLAB does not. Unlike Octave, MATLAB does not extend character strings of different lengths in a matrix, instead it will produce and error. Matlab doesn't support `printf` as a command for printing to the standard output. MATLAB always requires "..." for line continuation whereas Octave will support a carriage return or backslash. MATLAB always requires the ~= syntax to represent the logical operator NOT, whereas Octave will accept both ~= and !=, the latter more familiar from those from other programming languages. 
+To begin with, the GNU Octave parser is more advanced than that of MATLAB's. Octave supports single and double quotes, whereas MATLAB only supports single. Octave supports C-style autoincrement and assignment operators such as i++; ++i; i+=1, whereas MATLAB does not. Unlike Octave, MATLAB does not extend character strings of different lengths in a matrix, instead it will produce and error. Matlab doesn't support `printf` as a command for printing to the standard output. MATLAB always requires "..." for line continuation whereas Octave will support a carriage return or backslash. MATLAB always requires the ~= syntax to represent the logical operator NOT, whereas Octave will accept both ~= and !=, the latter more familiar from those from other programming languages. 
 
 MATLAB will execute a startup.m in the directory it was called from; Octave does not, but it does execute a .octaverc - which can include a startup.m file. Octave's version of the nargin() function (number of function input arguments) behaves differently in terms of assignment, and MATLAB's product of array elements function, prod() is only supported for floating point input. MATLAB lets you load empty files, whereas does not.
 
@@ -2215,9 +2879,9 @@ This are just some of the examples of the differences; when transferring files b
 ```
 
 
-# 3.0 Symbolic Computation with Maxima
+# 4.0 Symbolic Computation with Maxima
 
-## 3.1 About Maxima and Installation
+## 4.1 About Maxima and Installation
 
 Maxima is a computer algebra system (CAS) originally based on Macsyma that is particularly useful for symbolic operations, but can also be used numerical operations. Macsyma's core design was established in 1968, and coding began in 1969. In 1982, the project was split with a commercial arm which continued in development until 1999. 
 
@@ -2292,7 +2956,7 @@ Finally, a  brief description of the application in the .desc file which associa
 Maxima is a system for the manipulation of symbolic and numerical expressions, including differentiation, integration, Taylor series, Laplace transforms, ordinary differential equations, systems of linear equations, polynomials, and sets, lists, vectors, matrices, and tensors.
 ```
 
-## 3.2 Help, Editing, and Errors
+## 4.2 Help, Editing, and Errors
 
 Once installed Maxima can be invoked on the command line which will put the user in a lisp-based intrepretative shell. Commands are terminated with a semicolon with notation to differentiate between user input and program output. Help is not invoked with the `help` command but rather with `describe(topic)`, `example(topic)` or `? topic`, for each function. The command `apropos` will search flags and functions with a particular string. A demonstration of functions can be invoked by the `demonstrate (topic)` command. To quit an interactive session use the `quit()` function.
 
@@ -2427,7 +3091,7 @@ The `playback()` function displays input, output, and intermediate expressions, 
 (%o10) quit();
 ```
 
-## 3.3 Operators and Expressions 
+## 4.3 Operators and Expressions 
 
 Whilst Maxima is primarily designed for symbolic computation it can also do numeric computations with arbitrary precision and size determined by the computers hardware. The usual operations can be conducted with `+` (addition), `\` (division), `*` (multiplication), `^` (exponent), and `!` (factorials). Maxima uses the standard order of operations, with primacy given to equations in parantheses. 
 
@@ -2488,7 +3152,7 @@ The percentage (%) symbol represents the most recent result. The expand function
 
 The following are reserved words in Maxima and cannot be used as variable names;
 
-```and at diff do else  elseif for from if in integrate limit next or product step sum then thru unless while```
+`and at diff do else  elseif for from if in integrate limit next or product step sum then thru unless while`
 
 Some common constants and functions in Maxima include the following, with the usual Hellenic letters used by name for some constants. A complex expression is specified by adding the real part of the expression to %i times the imaginary part. 
 
@@ -2531,7 +3195,7 @@ Maxima only offers the natural logarithm function log. log10 is not available by
 
 As mentioned, the function float is to get floating-point solutions. This conversts all integraters, rational numbers, and bigfloats to floating point. The function bfloat() will convert numbers in an expression to bigfloat numbers, with the number of significant digits specified by the global variable `fpprec`. A conversion from floats to bigfloats can be carried out with the `float2bf()` function.
 
-The `rationlise()` function will convert all double floats and big floats in an expresion to their rational equivalents. These values are exact, and as a result can lead to some surprising results. Note how in the following, the value 0.1 does not equal 1/10, as the latter real has a repeating (not terminating) binary representation to the precision of the system. 
+The `rationlize()` function will convert all double floats and big floats in an expresion to their rational equivalents. These values are exact, and as a result can lead to some surprising results. Note how in the following, the value 0.1 does not equal 1/10, as the latter real has a repeating (not terminating) binary representation to the precision of the system. 
 
 ```
 (%i22) rationalize (sin (0.1*x + 5.6));
@@ -2541,11 +3205,11 @@ The `rationlise()` function will convert all double floats and big floats in an 
 ```
 
 
-## 3.4 Datatypes
+## 4.4 Datatypes
 
 Maxima draws a distinction between its numerical, symbolic, and string data types. Strings are represented as double-quoted character sequences, and can include any characters (including tabs, newlines, carriage returns etc), with the backslash as an escape metacharacter to display values such as the literal double-quote. Note that there is a no type 'character' in Maxima - this would be a string of one-character length.
 
-The concat() function concatanes arguements and evaluates to atomic components. The return value is a symbol if the first argument is a symbol and a string otherwise. The single quote prevents evaluation. 
+The concat() function concatanes arguments and evaluates to atomic components. The return value is a symbol if the first argument is a symbol and a string otherwise. The single quote prevents evaluation. 
 
 A symbol constructed by concat may be assigned a value and appear in expressions. The :: (double colon) assignment operator evaluates its left-hand side. Whilst operations may occur on values prior to evaluation, their output is in fact a string, even if they look like a number.
 
@@ -2644,7 +3308,7 @@ factors_of_order), vortoj(unu, du, tri, kvar, kvin)]
 (%i50) quit();
 ```
 
-## 3.5 Plots and Files
+## 4.5 Plots and Files
 	
 A highly pleasing feature of Maxima is its strong integration with gnuplot and thus the inclusion of X11 libraries. This means, unlike a lot of applications, it is simple and secure to forward graphical output from an standard Linux HPC system. Usually an HPC system strongly recommends that visualisation is conducted via local machines whilst computation is conducted on the HPC system. One of the main issues that X11 by itself does not isolate applications from each other, and that the drivers are usually run as the root user (so they can access the hardware). Combined this introduces an interesting security risk which naturally enough makes HPC sysadmins justifiably nervous.
 
@@ -2723,7 +3387,7 @@ The roots of x^4 + x -1 are  [x = (- 1.204387239234341
 (%i10)
 ```
 
-## 3.6 Polynominals
+## 4.6 Polynominals
 
 Polynomials are stored in Maxima in two ways; either as General Form or as Canonical Rational Expressions (CRE). The latter represents is particularly suitable for expanded polynominials and rational functions. As always, this is only a small selection of the specialist functions available in Maxima for polynominals, but it does include the most common cases. 
 
@@ -2861,11 +3525,13 @@ Finally, the `dontfactor` identifier is set to a list of variables in a block in
                            36 (y + 1)
 ```
 
-## 3.7 Special and Elliptic Functions
+## 4.7 Special and Elliptic Functions
 
 There are a number of function groups that Maxima defines as "special". This includes four Bessel functions and several exponential integral functions. A number of related functions (e.g., Hankel functions) are not elaborated at this point. In addition, Maxima provides support for the manipulation and numerical evaluation of Jacobian elliptic functions for complete and incomplete integrals.
 
-Bessel functions provide solutions of a differential equation for complex numbers. Bessel's equation finds separable solutions to Laplace's equation and the Helmholt equation in cylindrical or spherical coordinates and are therefore  especially important for many problems of wave propagation and static potentials. The four Bessel functions in Maxima are `bessel_j (index, expr)`, `bessel_y (index, expr)`, `bessel_i (index, expr)`, and `bessel_k (index, expr)`. 
+Bessel functions provide solutions of a differential equation for complex numbers. Bessel's equation finds separable solutions to Laplace's equation and the Helmholt equation in cylindrical or spherical coordinates and are therefore  especially important for many problems of wave propagation and static potentials. The four Bessel functions in Maxima are:  
+
+`bessel_j (index, expr)`, `bessel_y (index, expr)`, `bessel_i (index, expr)`, and `bessel_k (index, expr)`. 
 
 The function `bessel_j()` takes the first kind of order `index` (v) and applies the argument `expr` (z) as parameters in the following:
 
@@ -3022,7 +3688,7 @@ Some examples of elliptic integrals:
                                       2 (1 - m)
 ```
 
-## 3.8 Differentiation, Integration, and Differential Equations
+## 4.8 Differentiation, Integration, and Differential Equations
 
 Differentiation is the procedure for finding a derivative. A derivative measures the sensitivity to change of a quantity (known as the function value or dependent variable), determined by another quantity (known as the independent variable). As the process of finding a direvative is differentiation, the reverse process is antidifferentiation. The fundamental theorem of calculus states that antidifferentiation is the same as integration.
 
@@ -3319,39 +3985,552 @@ Conditional evaluations are carried out with the special operator `if`, which ta
 
 
 
-# 4.0 Econometris with Gretl
+# 4.0 Other Languages and Applications
 
 ## 4.1 About gretl and Installation
 
-The Gnu Regression, Econometrics and Time-series Library (gretl, or sometimes Gretl for ease) is an free and open-source econometrics package written in C with a shared library that cna be accessed either through a command-line client (gretlcli) or a graphic-user interfacte (gretl_x11). It was originally derived from the program ESL ("Econometrics Software Library"), by Professor Ramu Ramanathan of the University of California, San Diego. It was initially released in January 2000 and is in very active development. Gretl has its own simple, intrepreted, scripting language, called hansl, yes "hasl and gretl"), which is a recursive acronym "Hanl's A Neat Scripting Language". There are a variety of extension to gretl, typicall written in hansl, known function packages.
+This introduction is largely derived from "A Hansl Primer", Allin Cottrell, Wake State University, Nov 2020
 
-Documentation and source code is available on Sourceforge.
+## 4.2 Hansl and Gretl
 
-`https://sourceforge.net/projects/gretl/`
+Gretl is a cross-platform statistical package for econometric analysis. Hansl is a recursive acronym: it stands for "Hansl's A Neat Scripting Language".
 
-To install R on a local Linux machine either use a prefereed package manager (e.g., apt, yum, rpm) or download a source code version. As with other applications, source-code installations are necessary for development, are typically computationally faster, but may require additional work.
+Start an intereactive job (change parameters as desired), source the old build system and load the gretl module. View the file `first_ex.inp` from the Resources directory and execute. The interactive gretl command-line is invoked with `gretcli`.
 
-```
-cd /usr/local/src/Gretl
+Hash symbols, #, in Hansl are comments for a single line or /* and */ for multiline comments. Newlines are implicit terminators to statements with the backslash (\) as a continuing line. Escape sequences (eg., "\n") are not recognised and will be interpreted literally. Variable assignment is marked with a datatype, name, and equals symbol for assignment. Variable identifiers are limited to 31 characters and can contain only only letters, numbers and the underscore character. Variables are case-sensitive and can be of 
+the type scalar, series, matrix, list, string, bundle or array. The string delimiter is a double-quote, e.g., "string". Scalar variables have no delimiter, and there is no distinction between integers, reals, etc. All scalars are double-precision floating point numbers. All variables are strongly typed, and cannot be re-assigned; instead they must be deleted then re-assigned. The eval command is used to provide the result of an expression without assigning it to a variable.
 
-
-```
-
-A very small sample simple dataset that is used throughout this chapter is `auspop.txt`. Whilst it is part of the github repository that the latest version of this book is stored in, it is also replicated here. It is 
-
-It shows the population of Australia, including states and major territories, measured in thousands of people every ten years - a fairly simple table.
 
 ```
-Year NSW Vic. Qld SA WA Tas. NT ACT Aust.
-1917 1904 1409 683 440 306 193 5 3 4941
-1927 2402 1727 873 565 392 211 4 8 6182
-1937 2693 1853 993 589 457 233 6 11 6836
-1947 2985 2055 1106 646 502 257 11 17 7579
-1957 3625 2656 1413 873 688 326 21 38 9640
-1967 4295 3274 1700 1110 879 375 62 103 11799
-1977 5002 3837 2130 1286 1204 415 104 214 14192
-1987 5617 4210 2675 1393 1496 449 158 265 16264
-1997 6274 4605 3401 1480 1798 474 187 310 18532
-2007 6927 5246 4228 1592 2131 496 218 341 21181 
+qsub -l nodes=1:ppn=2,walltime=0:10:00 -X -I
+$ mkdir gretl; cd gretl
+$ cat first_ex.inp
+$ gretlcli -b first_ex.inp
+$ gretlcli
+...
 ```
+
+## 4.3 Scalars 
+
+Algebraic operations have the usual rules for precedence. The caret (^) is used for exponentiation. There is a wide range of 
+algebriac functions including:
+
+abs (absolute value)
+corr (correlation coefficient)
+cov (covariance)
+exp (exponential)
+log (natural logarithm)
+log10 (base 10 logarithm)
+mean (returns scalar mean, skips missing observations)
+median (returns median)
+sd (sample standard deviation) 
+sum (return sum of elements)
+sqrt (square root) 
+
+A full list is available at the following URL:
+
+http://gretl.sourceforge.net/gretl-help/funcref.html
+
+There are a number of built-in identifiers that are prefixed with a $-symbol (e.g., $pi). 
+
+Whilst there is no specific Boolean type, scalars can be used for holding true/false values. Logical operators and (&&), or (||), 
+and not (!) can be used. e.g.,
+
+`a = 1 b = 0 c = !(a && b)`	# c will equal 1, as (a && b) is false.
+
+Post-incrementation is available (b = a++), but not pre-incrementation (no b = ++a). Inflected assignments are available (e.g., a += 
+b, the equivalent of a = a + b). There is no value of NaN ("not a number"); the closest equivalent is is the missing value, i.e., 
+NA. One cannot test for equality (==) with NA.
+
+## 4.4 Strings
+
+Strings can be manipulated by operators and functions. Functions (see proir reference for list) include such options as:
+
+strlen (string length)
+strncmp (compare two string arguments)
+strsplit (split a string on whitespace)
+strstr (search a string for a string)
+strstrp (remove leading and trailing whitespace)
+strsub (find and replace in a string)
+substr (return a part of a string) 
+
+The ~ operator can be used to join strings:
+
+string s1 = "sweet"
+string s2 = "Home , " ~ s1 ~ " home."
+s2
+
+Note that strings may be arbitrarily long and can contain special characters such as line breaks and tabs. Thus many command-line 
+functions can be performed in Gretl.
+
+# 4.5 Matricies
+
+Matrices are one- or two-dimensional arrays of double-precision floating-point numbers. Matrix elements have a [r,c] syntax, where 
+indexing starts at 1. For example, X[3,4] indicates the element of X on the third row, fourth column. If the only one row (column), 
+the column (row) specification can be omitted, as in x[3]. Including the comma but omitting the row or column specification means 
+"take them all", as in x[4,] (fourth row, all columns). For square matrices, the special syntax x[diag] can be used to access the 
+diagonal. Consecutive rows or columns can be specified via the colon (:) character, as in x[,2:4] (columns 2 to 4). A vector to hold 
+indices to a matrix. E.g. if e = [2, 3, 6], then X[,e] contains the second, third and sixth columns of X. Moreover, matrices can be 
+empty (zero rows and columns).
+
+A matrix is defined by rows; the elements on each row are separated by commas and rows are separated by semicolons. The whole 
+expression must be wrapped in braces. Spaces within the braces are not significant.
+
+Matrix sum, difference and product are obtained via +, - and *, respectively. The prime operator (') can act as a unary operator, in 
+which case it transposes the preceding matrix, or as a binary operator, in which case it acts as in ordinary matrix algebra, 
+multiplying the transpose of the first matrix into the second one.
+
+Other matrix operators include ˆ (matrix power), ** (Kronecker product), and the concatenation operators, ~ (horizontal) and | (vertical).
+
+Hansl also supports matrix left- and right-"division", via the \ and / operators, respectively. The expression A\b solves Ax = b for 
+the unknown x.
+
+```
+matrix a = {11, 22 ; 33, 44}			# a is square 2 x 2
+matrix b = {1,2,3; 3,2,1}			# b is 2 x 3
+matrix c = a'
+matrix d = a*b # c is the transpose of a	# d is a 2x3 matrix equal to a times b
+matrix gina = b'd				# valid: gina is 3x3
+matrix lina = d + b 				# valid: lina is 2x3
+matrix A = {2,1;0,1}
+matrix B = {1,1;1,0}
+matrix KP = A ** B
+matrix PWR = A^3
+matrix HC = A ~ B
+matrix VC = A | B
+print A B KP PWR HC VC
+```
+
+There is also a wide variety of matrix functions. Most scalar functions, such as abs(), log() etc., will operate on a matrix 
+element-by-element.
+
+e.g.,
+rows(X), cols(X)		return the number of rows and columns of X, respectively
+zeros(r,c), ones(r,c) 		produce matrices with r rows and c columns, filled with zeros and ones, respectively
+mshape(X,r,c) 			rearrange the elements of X into a matrix with r rows and c columns
+seq(a,b) 			generate a row vector containing integers from a to b
+inv(A)				invert, if possible, the matrix A
+maxc(A), minc(A), meanc(A) 	return a row vector with the max, min, means of each column of A, respectively
+maxr(A), minr(A), meanr(A) 	return a column vector with the max, min, means of each row of A, respectively
+mnormal(r,c), muniform(r,c) 	generate r ×c matrices filled with standard Gaussian and uniform pseudo-random numbers, respectively
+
+Example code:
+
+```
+$ gretlcli -b second_ex.inp
+```
+
+## 4.6 Structured Data Types
+
+Hansl possesses two kinds of "structured data type": associative arrays, called "bundles" and arrays of the same data type.
+
+To use a bundle you first either declare it, as in `bundle foo` or define an empty bundle using the null keyword: `bundle foo = null`.
+
+The difference is that the second variant may be reused — if a bundle named foo already exists the effect is to empty it—while the 
+first may only be used once in a given gretl session; it is an error to declare a variable that already exists.
+
+To add an object to a bundle you assign to a compound left-hand value: the name of the bundle followed by the key. The most common 
+way to do this is to join the key to the bundle name with a dot, as in foo.matrix1 = m
+
+An alternative way to achieve the same effect is to give the key as a quoted string literal enclosed in square brackets, as in 
+foo["matrix1"] = m
+
+To get an item out of a bundle, again use the name of the bundle followed by the key, as in
+
+matrix bm = foo.matrix1
+# or using the long-hand notation
+matrix m = foo["matrix1"]
+
+The key identifying an object within a given bundle is necessarily unique.
+
+A quicker way, introduced in gretl 2017b, is to use the defbundle function, as in `bundle b = defbundle("s", "Sample string", "m", I(3))`
+
+Note that when you add an object to a bundle, what in fact happens is that the bundle acquires a copy of the object. The external 
+object retains its own identity and is unaffected if the bundled object is replaced by another.
+
+```
+bundle foo
+matrix m = I(3)
+foo.mykey = m
+scalar x = 20
+foo.mykey = x
+```
+
+To delete an object from a bundle use the delete command, with the bundle/key combination, as in
+
+```
+delete foo.mykey
+delete foo["quoted key"]
+```
+
+If b is a bundle and you say print b, you get a listing of the bundle’s keys along with the types of
+the corresponding objects, as in
+
+```
+? print b
+bundle b:
+x (scalar)
+mat (matrix)
+inside (bundle)
+```
+
+See example, third_ex.inp
+
+The bundle so obtained is a container that can be used for all sort of purposes.
+
+For example, the next code snippet illustrates how to use a bundle with the same structure as the one created above to perform an 
+out-of sample forecast. Imagine that k = 4 and the value of x for which we want to forecast y is x 0 = [10 1 − 3 0.5], where CI is 
+the (approximate) 95 percent confidence interval.
+
+```
+x = { 10, 1, -3, 0.5 }
+scalar ypred	= x * my_model.betahat
+scalar varpred	= my_model.s2 + qform(x, my_model.vcv)
+scalar sepred	= sqrt(varpred)
+matrix CI_95	= ypred + {-1, 1} .* (1.96*sepred)
+print ypred CI_95
+```
+
+A gretl array is a container which can hold zero or more objects of a certain type, indexed by consecutive integers starting at 1. 
+It is one-dimensional. This type is implemented by a quite “generic” back-end. The types of object that can be put into arrays are 
+strings, matrices, bundles and lists; a given array can hold only one of these types.
+
+```
+strings S1 = array(3)
+matrices M = array(4)
+strings S2 = defarray("fish", "chips")
+S1[1] = ":)"
+S1[3] = ":("
+M[2] = mnormal(2,2)
+print S1
+eval inv(M[2])
+S = S1 + S2
+print S
+```
+
+The array() takes an integer argument for the array size; the defarray() function takes a variable number of arguments (one or 
+more), each of which may be the name of a variable of the given type or an expression which evaluates to an object of that type.
+
+In order to find the number of elements in an array, you can use the nelem() function.
+
+
+## 4.7 Numerical Methods
+
+We use for illustration here a classic function from the numerical optimization literature, namely the Himmelblau function, which 
+has four different minima; f (x, y) = (x^2 + y − 11)^2 + (x + y^2 − 7)^2 .
+
+```
+function scalar Himmelblau(matrix x)
+/* extrema:
+f(3.0, 2.0) = 0.0,
+f(-2.805118, 3.131312) = 0.0,
+f(-3.779310, -3.283186) = 0.0
+f(3.584428, -1.848126) = 0.0
+*/
+scalar ret = (x[1]^2 + x[2] - 11)^2
+return -(ret + (x[1] + x[2]^2 - 7)^2)
+end function
+# ----------------------------------------------------------------------
+set max_verbose 1
+
+matrix theta1 = { 0, 0 }
+y1 = BFGSmax(theta1, "Himmelblau(theta1)")
+matrix theta2 = { 0, -1 }
+y2 = NRmax(theta2, "Himmelblau(theta2)")
+print y1 y2 theta1 theta2
+```
+
+For numerical differentiation we have fdjac.
+
+```
+set echo off
+set messages off
+
+function scalar beta(scalar x, scalar a, scalar b)
+	return x^(a-1) * (1-x)^(b-1)
+end function
+
+function scalar ad_beta(scalar x, scalar a, scalar b)
+	scalar g = beta(x, a-1, b-1)
+	f1 = (a-1) * (1-x)
+	f2 = (b-1) * x
+	return (f1 - f2) * g
+end function
+
+function scalar nd_beta(scalar x, scalar a, scalar b)
+	matrix mx = {x}
+	return fdjac(mx, beta(mx, a, b))
+end function
+
+a = 3.5
+b = 2.5
+
+loop for (x=0; x<=1; x+=0.1)
+	printf "x = %3.1f; beta(x) = %7.5f, ", x, beta(x, a, b)
+	A = ad_beta(x, a, b)
+	N = nd_beta(x, a, b)
+	printf "analytical der. = %8.5f, numerical der. = %8.5f\n", A, N
+endloop
+```
+
+## 4.8 Control Flow
+
+The primary means for controlling the flow of execution in a hansl script are the if statement (conditional execution), the loop 
+statement (repeated execution), the catch modifier (which enables the trapping of errors that would otherwise halt execution), and 
+the quit command (which forces termination).
+
+Conditional execution in hansl uses the if keyword. Its fullest usage is as follows
+if <condition>
+...
+elif <condition>
+...
+else
+...
+endif
+
+The <condition> can be any expression that evaluates to a scalar: 0 is interpreted as “false”,
+non-zero is interpreted as “true”; NA generates an error.
+• Following if, “then” is implicit; there is no then keyword as found in, e.g., Pascal or Basic.
+• The elif and else clauses are optional: the minimal form is just if . . . endif.
+• Conditional blocks of this sort can be nested up to a maximum of depth of 1024.
+
+The ternary query operator
+
+Besides use of if, the ternary query operator, ?:, can be used to perform conditional assignment. This has the form
+
+result = <condition> ? <true-value> : <false-value>
+
+If <condition> evaluates as true (non-zero) then <true-value> is assigned to result, otherwise result will contain <false-value>. 1 
+This is obviously more compact than if . . . else . . . endif. 
+
+The following example replicates the abs function by hand: 
+
+`scalar ax = x>=0 ? x : -x`
+
+Which is the equivalent of `ax = abs(x)`
+
+Consider, however, the following case, which exploits the fact that the ternary operator can be nested: 
+
+`scalar days = (m==2) ? 28 : maxr(m.={4,6,9,11}) ? 30 : 31`
+
+
+The basic hansl command for looping is loop, and takes the form
+
+loop <control-expression> <options>
+...
+endloop
+
+In other words, the pair of statements loop and endloop enclose the statements to repeat. Of course, loops can be nested. Several 
+variants of the <control-expression> for a loop are supported, as follows:
+
+1. unconditional loop
+2. while loop
+3. index loop
+4. foreach loop
+5. for loop
+
+
+The unconditional loop is used quite rarely, as in most cases it is useful to have a counter variable (count in the previous 
+example). This is easily accomplished via the index loop, whose syntax is loop <counter>=<min>..<max> ... endloop
+
+The while loop has
+
+loop while <condition>
+...
+endloop
+
+loop foreach <counter> <catalogue>
+...
+endloop
+
+... where <catalogue> can be either a collection of space-separated strings, or a variable of type list
+
+The final form of loop control emulates the for statement in the C programming language. The syntax is loop for, followed by three 
+component expressions, separated by semicolons and surrounded by parentheses, that is 
+
+loop for (<init>; <cont>; <modifier>) 
+	... 
+endloop
+
+## 4.1 Julia Basics
+
+Julia's promise is substantial. With recent developments in just-in-time compilers, Julia offers a programming language that is dynamic and relatively easy to code in (like Python, R, Octave, Maxima etc) but has the performance of programs written in languages like C or Fortran. This belies it's origin in high performance computing. Whilst Julia itself is relatively new, and doesn't have an the sort of extensions available that languages such as R or Python, it does have interfaces to those languages which allow access. 
+
+There are essentially three different ways to run Julia. The first is through an interactive mode, which is excellent for testing, exploration, debugging, and other times when immediate feedback is required. A second method is through script files; Julia files end a .jl and are executed with `julia script_name.jl`. A third method is like a UNIX-style script with the path to the executable as the initial line, often `#/usr/bin/julia`. In a high-performance computing enviroment, the most common method, at least in job numbers, is to invoke a module for a version and compiler of Julia and include the execution of a script as part of the job submission.
+
+Like any programming languages there are specific quirks with Julia. Comments begin with `#`, wheras multi-line comments begin with a `#=` and end with a `=#`. When running interactively, a `;` after a command suppresses output. Indentation doesn't matter, but empty spaces sometimes do. For example, functions must have the parenthesis with the inputs strictly attached to them, e.g.: `println(x)` rather than `println (x)`. As an important note, Julia's arrays and other data structures start their indicies at 1, rather than 0.
+
+## 4.2 Julia Variables, Values, and Types
+
+## 4.3 Julia Commands
+
+## 4.4 Julia Arrays
+
+## 4.5 Julia Programming Structures
+
+## 4.6 Julia Data Structures
+
+## 4.10 Stata
+
+Stata is a general-purpose statistical software application and language developed by StataCorp. It was initially developed by Computing Resource Center in California and the first version was released in 1985. Whilst a proprietary program (and, as such, will receive limited attention here), there is a parallel build, Stata/MP, that allows for built-in parallel processing of certain commands, and as such has relevance in a HPC environment. In addition, there is the peer-reviewed Stata Journal, a quarterly publication containing descriptions of community-contributed commands. 
+
+The following examples are derived from Germán Rodríguez's Stata Tutorial, and Oscar Torres-Reyna's data preparation and Stata tutorials. 
+
+Whist commonly used with a GUI, in an HPC environment Stata is often used with the command-line and in batch mode. Assuming an environmental modules systems, load stata and one can operate interactively with the CLI environment with a limited range of Linux commands. For example:
+
+```
+. pwd
+/home/lev/
+. cd ~/Stata
+/home/lev/Stata
+
+. cat lexp.do
+* Example do file
+* Life Exptectancy and GNPPC
+set more off
+capture log close
+sysuse lifeexp, clear
+desc
+summarize lexp gnppc
+list country gnppc if missing(gnppc)
+graph twoway scatter lexp gnppc
+graph export scatter.png, width(550) replace
+gen loggnppc = log(gnppc)
+regress lexp loggnppc
+predict plexp
+graph twoway (scatter lexp loggnppc) (lfit lexp loggnppc)
+graph export fit.png, width(550) replace
+list country lexp plexp if lexp < 55, clean
+list gnppc loggnppc lexp plexp if country == "United States", clean
+exit
+
+. wc lexp.do
+command wc is unrecognized
+r(199);
+```
+
+Stata can have a log file of commands, which stores in plain-text.
+
+```
+. log using logfile.log
+-----------------------------------------------------------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  /home/lev/Stata/logfile.log
+  log type:  text
+```
+
+A log file can be closed with `log close`, appended with `log using logfile.log, append` and replaced with `log using logfile.log, replace`.
+
+To leave the interactive mode, simply type `exit`.
+
+## 4.11 Stata in Batch Mode and Data Files
+
+Whilst Stata can be run in an interactive mode, it is more effective to store commands into "do-files" to be run in batch. The example above (lexp.do) a simple example. As can be seen, comments are specified by line starting with an asterisk `*`. The command
+`set more off`, important for batch mode, prevents Stata from pausing or display the more message. The default, `set more on` means that Stata will wait until a user presses a key before continuing when a more message is displayed. The command `capture log close` ensures that the log file is closed whenever Stata encounters in do-file error.
+
+The `lifeexp` file is a Stata system data file, already included with the application. The command `sysuse` will import that file to the do-file, and `clear` specifies that data can be replaced in memory, even if the current data have not been saved to disk. The 'desc' (describe) command produces a summary of the dataset in memory or of the data stored in a Stata-format dataset. The command `summarize lexp gnppc` will provide the selected variables, observations, mean, standard deviation, minimum and maximum values. The command `list country gnppc if missing(gnppc)` has a conditional test ("if missing") and will ist those countries for which there is no gnpcc data. The two graph commands will produce a scatter diagrams (scatter and scatter with fitted values) of a particular size, with a file name 'scatter.png' and 'fit2.png', replacing them if they already exist. A log variable is created for a simple linear regression that is used for the the fitted values, along with a life expectancy predicted from our regression equation. Finally selected observations are made for countries where the life expectancy is less than 55, and at variance to the predicted value. The `exit` command leaves the program without saving.
+
+Stata datafiles with extension *.dta can be loaded to memory for processing with the command: `use $datafile`. To dave the file, use `save, replace` or `save $datafile`. If the dataset is new or just imported from other format use `save $datafile`. Stata can import and export to common formats as well. The following commands load the auto Stata data file (1978 Automobile Data), which is then exported as a csv file, the directory checked, the memory cleared, then the file is imported as a csv, described to check the successful import, and saved as a Stata file locally.
+
+```
+sysuse auto
+export delimited auto.csv
+ls
+clear
+describe
+save myauto
+```
+
+## 4.12 Stata in Parallel Mode and HPC Job Submission
+
+* stata_parallel.do
+version 18
+set processors 16
+
+* Example task: bootstrap regression on a dataset
+sysuse auto, clear
+expand 10000
+bootstrap: logistic foreign price gear_ratio
+
+
+
+Parallelisation advantages in Stata are best realised in batch mode. 
+
+## 4.13 Grace for Plotting
+
+When it comes to visual plotting, Grace is a simple, time-tested, tool for UNIX-like operating systems (but also ported to MS-Windows), specifically use of the X Window system and Motif for the graphical user interface. Once upon a time it was known as Xmgr, and that still appears in commands. Today, it is known as "GRaphing Advanced Computation and Exploration of data". 'Grace' is a much nicer abbreviation. Like many tested applications, Grace comes with a long lineage; it's origins are with the ACE/gr plotting tool, also known as Xvgr, from OpenWindows which would lead to Xmgr. Xmgr development of Xmgr was frozen at version 4.1.2 in 1998 and the Grace project was started as a fork, released under the GPL. The first version of Grace was numbered 5.0.0 and the latest stable version, 5.1.25 was released February 2015.
+
+Whilst old, Grace is a stable tool to make two-dimensional plots of numerical data. It combines the convenience of a graphical user interface with the power of a scripting language which enables it to do sophisticated calculations or perform automated tasks. Grace has two modes of operation; a GUI-version (xmgrace), a batch version (gracebat). When invoking the GUI from an HPC system, X-windows forwarding needs to be part of the SSH connection. For example;
+
+```
+bash-4.2$ ssh -X lev@trifid.vpac.org   
+[lev@trifid ~]$ qsub -l nodes=1:ppn=2,walltime=1:00:00 -X -I   
+..
+[lev@trifid ~]$ module load grace
+[lev@trifid ~]$ xmgrace
+```
+
+This will bring up a simple X-Y graphic plot and menu system. Data can be loaded from the Data menu (ASCII or NetCDF) and exported as ASCII. Imported ASCII data can be "Single Set" for two-column, or "Block Data" for multi-column. The Data-Transformations menu item is particularly powerful; it can be used for basic expressions, Fourier transforms, integration, interpolation, regression, correlation, covariance, and much more. The Plot menu items include options for colours, font, character size, titles, legend, axis properties and labels, scales, lines, symbols, etc. Files can be saved in *.agr format or printed directly (if a line-printer printer is attached, not common on a HPC system!). 
+
+## 4.14 Grace in Batch Mode
+
+In batch mode it can be run as a Slurm job.
+
+[spartan-login1]$ sbatch 2022Grace-test.slurm
+
+The plot1 file is slightly more complex and annotated.
+
+The documentation for Grace is available at the following URL
+https://plasma-gate.weizmann.ac.il/Grace/doc/UsersGuide.html
+
+
+$ cat /apps/examples/Grace/data.txt 
+0 0
+1 2
+2 3
+3 5
+4 4
+
+$ cat /apps/examples/Grace/2022Grace-test.slurm 
+#!/bin/bash
+#SBATCH --job-name="Grace-test"
+
+# Load modules
+module purge
+module load foss/2022a
+module load Grace/5.1.25
+
+# Run the command
+gracebat -nosafe -batch plot.grace
+
+https://homepages.see.leeds.ac.uk/~lecrrb/UsersGuide.html
+
+1. Direct Batch Executable 
+The most straightforward way to run Grace in batch mode is using the dedicated gracebat executable, which is designed to process data, apply settings, and exit. 
+
+Command Template:
+gracebat [options] [filename]
+Example:
+gracebat -nosafe data.dat -batch script.bat
+-nosafe: Allows Grace to write output files (overriding default security restrictions).
+-batch: Specifies a file containing Grace commands to be executed. 
+
+2. Using xmgrace with Batch Flags
+If gracebat is not available, you can use the standard xmgrace command with flags that suppress the GUI. 
+
+Standard Batch Command:
+xmgrace -batch batch.bfile -nosafe -hardcopy
+-hardcopy: Immediately prints the plot to the default device and exits.
+-batch <file>: Executes the specified batch command file after startup. 
+
+
+
+
+# Bibliography and Source Material
+
+David Bloom, Benton Clarke, M183 Statistical Methods Course Notes, Murdoch University, 1985 (FP 1984)
+
+Ronald E. Walpole, Introduction to Statistics (third edition), McMillan, 1982
+
+
 
