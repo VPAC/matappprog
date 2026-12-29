@@ -25,6 +25,7 @@ All trademarks are property of their respective owners.
 1.1 Shell Arithmetic
 1.2 Basic Calculator (bc)
 1.3 Datamash
+1.4 ASCIIMath
 
 2.0 Statistical Computing with R
 2.1 The Relationship between Mathematics and Statistics
@@ -89,6 +90,7 @@ All trademarks are property of their respective owners.
 5.17 Grace for Plotting
 5.18 Grace in Batch Mode
 
+![isbn-978-0-9943373-2-0](./isbn-978-0-9943373-2-0.png)
 
 # 0.0 Introduction
 
@@ -429,6 +431,43 @@ ABHD3	1	NM_138340
 
 Files can also be have `transpose` or `reverse` operations performed on them. The former will transpose rows, columns of the input file, whereas the latter will reverse the field order in each line.
 
+## 1.4 ASCIIMath
+
+Mathematical notation, the symbols for representing operations, unspecified numbers, relations, etc, are rather notorious for their divergence from standard ASCII text, which is the foundation of symbolic representation in computing and computer programming. As a result, there is quite a large range of software for mathematical typesetting, of which LaTeX is is certainly was of the most enduring and a de facto standard of TeX, the mathematically oriented typesetting system, released in 1978 by Donald Knuth. 
+
+![MathematicalNotation](./chapter01/mathematicalnotation.png)
+
+In comparison, ASCIIMath, developed by Peter Jipsen, is a client-side mathematical markup language for displaying mathematical expressions in web browsers.  ASCIIMath uses a compact context-free grammar, typically written in Backus–Naur form, to parse ASCII plain-text math expressions (e.g., `4/3pir^3`) into MathML or Unicode.
+
+A JavaScript implementation ASCIIMathML.js parses the syntax and applies the translation in the user's browser. Widely deployed, ASCIImath enables cross-browser MathML to display in webpages. The language overlaps with LaTex and TI-83 syntax, and as a result is quite familiar to most mathematicians. ASCIIMath has also been implemented by others in PHP and C#, as well as modified to LaTeXMathML.js. Compared to LaTex, ASCIIMath is highly readable and compact, although LaTex is superior for its range of mathematical expressions and complex equations and, with the benefit of years, LATEX is more recognised as a notation standard.
+
+For example, the following example of ASCIIMath are quite intuitive:
+
+```
+a^2 + b^2 = c^2
+sqrt(x^2 + y^2)
+(a+b)/c
+sum_(i=1)^n i
+int_0^1 x^2 dx
+alpha + beta = gamma
+x = (-b +- sqrt(b^2 - 4ac))/(2a)
+```
+
+The Python extension py_asciimath allow for easy conversion between ASCIIMath, MathML, and LaTex.
+
+Converting between the Mathematical programming languages used in this book does require some knowledge of each language and some regular expression skills. For example
+
+`sum_(i=1)^n i^2`
+
+This could be translated into:
+R: `sum((1:n)^2)`
+Octave: `sum((1:n).^2)`
+Maxima: `sum(i^2, i, 1, n)`
+
+Of course, all the example languages provided in this text also use plain-ASCII-text.
+
+There is more about ASCIIMath at  Dr. Peter Jipsen's page at Chapman University,
+`https://www1.chapman.edu/~jipsen/mathml/asciimath.html`
 
 # 2.0 Statistical Computing with R
 
@@ -4916,5 +4955,7 @@ David Bloom, Benton Clarke, M183 Statistical Methods Course Notes, Murdoch Unive
 
 Ronald E. Walpole, Introduction to Statistics (third edition), McMillan, 1982
 
+Freya Holmér, Mathematical Notation Image from Twitter.
+`https://x.com/FreyaHolmer/status/1436696408506212353/`
 
 
