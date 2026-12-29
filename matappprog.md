@@ -1935,7 +1935,7 @@ The following is a complete example of how to create a PNG file, which can be do
 > dev.off()
 ```
 
-![Image of ](https://github.com/VPAC/matappprog/blob/master/chapter01/MaungaWhau.png)
+![Image of ](https://github.com/VPAC/matappprog/blob/master/chapter02/MaungaWhau.png)
 
 ## 2.11 Performance and Profiling
 
