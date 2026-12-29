@@ -1,0 +1,6 @@
+These are example job submission scripts for Spartan from 2015 to 2023, when we performed a major point release of the operating system, changing from RHEL7.x to RHEL9.x. 
+
+It is still possible to access the RHEL7 applications and modules through a container (see /apps/examples/RHEL7) but not the job submission system from within that container.
+
+The various shell commands within the job submission scripts are will still work, however the Slurm job scripts themselves will not and are here for reference and archival purposes.
+

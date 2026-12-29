@@ -1,0 +1,18 @@
+Octave can run with MPI!
+
+$ sinteractive --nodes=1 --ntasks-per-node=4
+$ module load foss/2020b
+$ module load octave/6.2.0
+$ wget https://github.com/carlodefalco/octave-mpi/releases/download/v3.1.0/mpi-3.1.0.tar.gzxit
+$ octave
+> pkg install mpi-3.1.0.tar.gz
+> system ("mpirun -np 4 octave -q --eval 'pkg load mpi; helloworld ()'");
+We are at rank 0 that is master etc..
+Message received from source 1
+aaaaGreetings from process: 1!
+We are at rank 0 that is master etc..
+Message received from source 2
+aaaaGreetings from process: 2!
+We are at rank 0 that is master etc..
+Message received from source 3
+aaaaGreetings from process: 3!

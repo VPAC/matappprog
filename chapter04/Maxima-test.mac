@@ -1,0 +1,35 @@
+/* Produces a multiplication table. Just like primary school! */
+
+for y:1 thru 12 do
+(s:"",
+for x:1 thru 12 do
+s:sconcat(s,printf(false,"~4d",x*y)),
+print(s));
+
+/* Lists can be treated as explicit vectors. */
+/* Operations can be performed on lists in association with other lists. */
+
+vectorsym: [a, b, c, d];
+vectornum: [1, 2, 3, 4];
+vectorsym + vectornum;
+vectorsym - vectornum;
+vectorsym * vectornum;
+vectorsym / vectornum;
+
+/* Produces a pretty sine wave */
+/* Change directory output to something you use */
+
+plot2d (sin(x), [x, 0, 10], [png_file, "~/Maxima/mysinplot.png"]);
+
+/* Produce a fractal Sierpinksi triangle. */
+/* Change directory output to something you use */
+
+load(fractals)$
+n: 10000$
+plot2d ([discrete,sierpinskiale(n)], [style,dots], [png_file, "~/Maxima/triangle.png"]);
+
+/* Note that 0.1 does not equal 1/10th */
+/* The latter real has a repeating binary representation to the precision of the system. */
+/* This is what happens when you put pure mathematics into a physical system! */
+
+rationalize (sin (0.1*x + 5.6));

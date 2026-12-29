@@ -1,0 +1,20 @@
+Grace is an old but stable tool to make two-dimensional plots of numerical data. It combines the convenience of a graphical user interface with the power of a scripting language which enables it to do sophisticated calculations or perform automated tasks. Grace has two modes of operation; a GUI-version (xmgrace), a batch version (gracebat). When invoking the GUI from an HPC system, X-windows forwarding needs to be part of the SSH connection. 
+
+The GUI version can be run through an interactive job as follows:
+
+[localhost]$ ssh <username>@spartan.hpc.unimelb.edu.au -X
+..
+[spartan-login1]$ sinteractive --x11=first
+[spartan-bm-130]$ module load foss/2022a
+[spartan-bm-130]$ module load Grace/5.1.25
+[spartan-bm-130]$ xmgrace
+
+
+In batch mode it can be run as a Slurm job.
+
+[spartan-login1]$ sbatch 2022Grace-test.slurm
+
+The plot1 file is slightly more complex and annotated.
+
+The documentation for Grace is available at the following URL
+https://plasma-gate.weizmann.ac.il/Grace/doc/UsersGuide.html

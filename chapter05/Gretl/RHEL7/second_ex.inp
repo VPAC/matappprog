@@ -1,0 +1,25 @@
+# example: OLS using matrices
+# fix the sample size
+scalar T = 256
+
+# construct vector of coefficients by direct imputation
+
+matrix beta = {1.5, 2.5, -0.5} # note: row vector
+# construct the matrix of independent variables
+
+matrix Z = mnormal(T, cols(beta)) # built-in functions
+
+# now construct the dependent variable: note the
+# usage of the "dot" and transpose operators
+
+matrix y = {1.2} .+ Z*beta’ + mnormal(T, 1)
+
+# now do estimation
+
+matrix X = 1 ~ Z # concatenation operator
+
+matrix beta_hat1 = inv(X’X) * (X’y) 	# OLS by hand
+matrix beta_hat2 = mols(y, X)		# via the built-in function
+matrix beta_hat3 = X\y			# via matrix division
+
+print beta_hat1 beta_hat2 beta_hat3

@@ -1,0 +1,18 @@
+/* assume y and X are given T x 1 and T x k matrices */
+
+bundle my_model = null 			# initialization
+
+my_model.T = rows(X)			# sample size	
+my_model.k = cols(X)			# number of regressors
+matrix e				# will hold the residuals
+b = mols(y, X, &e)			# perform OLS via native function
+s2 = meanc(e.^2)			# compute variance estimator
+matrix V = s2 .* invpd(X’X)		# compute covariance matrix
+
+/* now store estimated quantities into the bundle */
+my_model.betahat = b
+my_model.s2 = s2
+my_model.vcv = V
+my_model.stderr = sqrt(diag(V))
+
+

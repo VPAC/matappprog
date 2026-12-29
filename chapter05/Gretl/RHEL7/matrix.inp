@@ -1,0 +1,16 @@
+/* Basic Matrix operations with Gretl */
+
+matrix a = {11, 22 ; 33, 44}                    # a is square 2 x 2
+matrix b = {1,2,3; 3,2,1}                       # b is 2 x 3
+matrix c = a'
+matrix d = a*b # c is the transpose of a        # d is a 2x3 matrix equal to a times b
+matrix gina = b'd                               # valid: gina is 3x3
+matrix lina = d + b                             # valid: lina is 2x3
+matrix A = {2,1;0,1}
+matrix B = {1,1;1,0}
+matrix KP = A ** B
+matrix PWR = A^3
+matrix HC = A ~ B
+matrix VC = A | B
+print A B KP PWR HC VC
+

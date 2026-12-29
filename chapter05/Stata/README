@@ -1,0 +1,96 @@
+## Stata
+
+Stata is a general-purpose statistical software application and language developed by StataCorp. It was initially developed 
+by Computing Resource Center in California and the first version was released in 1985. Whilst a proprietary program (and, as 
+such, will receive limited attention here), there is a parallel build, Stata/MP, that allows for built-in parallel 
+processing of certain commands, and as such has relevance in a HPC environment. In addition, there is the peer-reviewed 
+Stata Journal, a quarterly publication containing descriptions of community-contributed commands.
+
+The following examples are derived from Germán Rodríguez's Stata Tutorial, and Oscar Torres-Reyna's data preparation and 
+Stata tutorials.
+
+Whist commonly used with a GUI, in an HPC environment Stata is often used with the command-line and in batch mode. Assuming 
+an environmental modules systems, load stata and one can operate interactively with the CLI environment with a limited range 
+of Linux commands. For example:
+
+```
+. pwd
+/home/lev/
+. cd ~/Stata
+/home/lev/Stata
+
+. cat lexp.do
+* Example do file
+* Life Exptectancy and GNPPC
+set more off
+capture log close
+sysuse lifeexp, clear
+desc
+summarize lexp gnppc
+list country gnppc if missing(gnppc)
+graph twoway scatter lexp gnppc
+graph export scatter.png, width(550) replace
+gen loggnppc = log(gnppc)
+regress lexp loggnppc
+predict plexp
+graph twoway (scatter lexp loggnppc) (lfit lexp loggnppc)
+graph export fit.png, width(550) replace
+list country lexp plexp if lexp < 55, clean
+list gnppc loggnppc lexp plexp if country == "United States", clean
+exit
+
+
+. wc lexp.do
+command wc is unrecognized
+r(199);
+```
+
+Stata can have a log file of commands, which stores in plain-text.
+
+```
+. log using logfile.log
+-----------------------------------------------------------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  /home/lev/Stata/logfile.log
+  log type:  text
+```
+
+A log file can be closed with `log close`, appended with `log using logfile.log, append` and replaced with `log using 
+logfile.log, replace`.
+
+To leave the interactive mode, simply type `exit`.
+
+## Stata in Batch Mode and Data Files
+
+Whilst Stata can be run in an interactive mode, it is more effective to store commands into "do-files" to be run in batch. 
+The example above (lexp.do) a simple example. As can be seen, comments are specified by line starting with an asterisk `*`. 
+The command `set more off`, important for batch mode, prevents Stata from pausing or display the more message. The default, 
+`set more on` means that Stata will wait until a user presses a key before continuing when a more message is displayed. The 
+command `capture log close` ensures that the log file is closed whenever Stata encounters in do-file error.
+
+The `lifeexp` file is a Stata system data file, already included with the application. The command `sysuse` will import that 
+file to the do-file, and `clear` specifies that data can be replaced in memory, even if the current data have not been saved 
+to disk. The 'desc' (describe) command produces a summary of the dataset in memory or of the data stored in a Stata-format 
+dataset. The command `summarize lexp gnppc` will provide the selected variables, observations, mean, standard deviation, 
+minimum and maximum values. The command `list country gnppc if missing(gnppc)` has a conditional test ("if missing") and 
+will ist those countries for which there is no gnpcc data. The two graph commands will produce a scatter diagrams (scatter 
+and scatter with fitted values) of a particular size, with a file name 'scatter.png' and 'fit2.png', replacing them if they 
+already exist. A log variable is created for a simple linear regression that is used for the the fitted values, along with a 
+life expectancy predicted from our regression equation. Finally selected observations are made for countries where the life 
+expectancy is less than 55, and at variance to the predicted value. The `exit` command leaves the program without saving.
+
+Stata datafiles with extension *.dta can be loaded to memory for processing with the command: `use $datafile`. To dave the 
+file, use `save, replace` or `save $datafile`. If the dataset is new or just imported from other format use `save 
+$datafile`. Stata can import and export to common formats as well. The following commands load the auto Stata data file 
+(1978 Automobile Data), which is then exported as a csv file, the directory checked, the memory cleared, then the file is 
+imported as a csv, described to check the successful import, and saved as a Stata file locally.
+
+
+```
+sysuse auto
+export delimited auto.csv
+ls
+clear
+describe
+save myauto
+```

@@ -1,0 +1,38 @@
+Like similar software, Octave has a lot of community generated extensions (sometimes called "libraries" in R, or packages in Python, 
+or modules in Perl etc).
+
+These can be viewed at the following URL
+
+https://octave.sourceforge.io/packages.php
+
+To install a package in your home directory, please follow these steps.
+
+First, start an interactive job, load the appropriate modues, and copy the desired packages to your prefered directory. Note the use 
+of the -O option in wget so you don't end up with a horrible filename like `download.php?package=statistics-1.4.2.tar.gz`.
+
+```
+$ sinteractive --partition=physical
+$ module load octave/4.2.1
+$ wget -O statistics-1.4.2.tar.gz https://octave.sourceforge.io/download.php?package=statistics-1.4.2.tar.gz
+$ wget -O io-2.6.3.tar.gz  https://octave.sourceforge.io/download.php?package=io-2.6.3.tar.gz
+```
+
+Then load octave, and from the octave CLI install the packages. This particular example is chosen as it includes a popular package 
+(statistics) and a dependency (io). The `pkg describe` command command will show a description of the package and dependencies.
+
+```
+$ octave
+octave:1> pkg install io-2.6.3.tar.gz
+octave:2> pkg install 
+octave:3> pkg list
+Package Name  | Version | Installation directory
+--------------+---------+-----------------------
+          io  |   2.6.3 | /home/lev/octave/io-2.6.3
+  statistics  |   1.4.2 | /home/lev/octave/statistics-1.4.2
+octave:4> pkg describe -verbose io
+```
+
+
+See more options for installing packages at the following URL:
+
+https://octave.org/doc/v4.4.0/Installing-and-Removing-Packages.html
