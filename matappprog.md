@@ -1973,7 +1973,7 @@ summaryRprof("output.file")
 
 An example, fourtests.r, is an updated version from content provided by Phil Spector. It involves a problem of removing rows from a data frame where any value in the row has an NA, i.e. there is any incomplete data with four different approaches. The first, creates the output data frame one row at a time, that is it adds a new row to the object res each time it finds a row that has no NAs. The second approach initialises the res object to the correct size (or roughly the correct size) and then replaces the rows one at a time as a row in the input with no NAs is found. The third version uses the is.na function to return a matrix of logicals to a given data frame and employs the apply function. The fourth version runs an "or" operation replacing the previous any function. A large test case matrix is then created and the R code profiler is called and given an output file to hold results.
 
-## 2.12 High Perfomance Computing
+## 2.12 High Performance Computing
 
 The following is a basic template for job submission on a PBS-based HPC system. It provides an example of a single core job, which is the default use for R and invokes the --vanilla option to produce a PDF file, after processing the contents of tutorial.R, which itself reads a datasets trees91.csv and w1.dat. The trees91.csv, originally from Kelly Black's R tutorial, is a of North American pine dataset has various treatment levels, carbon dioxide exposure, leaf, stem, and root biomass, and nutrient concentrations. This standard tutorial has been elaborated by the author to include a greater variety of graphs.
 
