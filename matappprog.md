@@ -4954,6 +4954,8 @@ xmgrace -batch batch.bfile -nosafe -hardcopy
 
 The R Core Team, "R: A Language and Environment for Statistical Computing", 2016
 
+J.H. Maindonald, "The R System - An Introduction and Overview", 2009
+
 John W. Eaton, David Bateman, Søren Hauberg, and Rik Wehbring. "GNU Octave: Free Your Numbers", 2015
 
 Mathworks, "MATLAB 7 Getting Started Guide", 2008
