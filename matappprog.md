@@ -21,7 +21,7 @@ All trademarks are property of their respective owners.
 0.0 Introduction
 0.1 Preface
 
-1.0 Linux Shell Tools, bc, Datamash
+1.0 Linux Shell Tools
 1.1 Shell Arithmetic
 1.2 Basic Calculator (bc)
 1.3 Datamash
@@ -437,7 +437,7 @@ Mathematical notation, the symbols for representing operations, unspecified numb
 
 ![MathematicalNotation](./chapter01/mathematicalnotation.png)
 
-In comparison, ASCIIMath, developed by Peter Jipsen, is a client-side mathematical markup language for displaying mathematical expressions in web browsers.  ASCIIMath uses a compact context-free grammar, typically written in Backus–Naur form, to parse ASCII plain-text math expressions (e.g., `4/3pir^3`) into MathML or Unicode.
+In comparison, ASCIIMath, developed by Peter Jipsen, is a client-side mathematical markup language for displaying mathematical expressions in web browsers.  ASCIIMath uses a compact context-free grammar, typically written in Backus–Naur form, to parse ASCII plain-text math expressions (e.g., `4/3pir^3`) into MathML or Unicode. Whilst strictly not a shell tool, it is very useful if one is writing in a shell environment.
 
 A JavaScript implementation ASCIIMathML.js parses the syntax and applies the translation in the user's browser. Widely deployed, ASCIImath enables cross-browser MathML to display in webpages. The language overlaps with LaTex and TI-83 syntax, and as a result is quite familiar to most mathematicians. ASCIIMath has also been implemented by others in PHP and C#, as well as modified to LaTeXMathML.js. Compared to LaTex, ASCIIMath is highly readable and compact, although LaTex is superior for its range of mathematical expressions and complex equations and, with the benefit of years, LATEX is more recognised as a notation standard.
 
