@@ -41,7 +41,7 @@ All trademarks are property of their respective owners.
 2.11 Profiling
 2.12 High Performance Computing
 
-3.0 Numerical Computations with Octave
+3.0 Numerical Computation with GNU Octave
 3.1 About Octave and Setup
 3.2 Help, Editing, and Errors
 3.3 Data and Argumentation Types
@@ -4947,28 +4947,4 @@ xmgrace -batch batch.bfile -nosafe -hardcopy
 -hardcopy: Immediately prints the plot to the default device and exits.
 -batch <file>: Executes the specified batch command file after startup. 
 ```
-
-# Bibliography and Source Material
-
-## Books
-
-The R Core Team, "R: A Language and Environment for Statistical Computing", 2016
-
-J.H. Maindonald, "The R System - An Introduction and Overview", 2009
-
-John W. Eaton, David Bateman, Søren Hauberg, and Rik Wehbring. "GNU Octave: Free Your Numbers", 2015
-
-Mathworks, "MATLAB 7 Getting Started Guide", 2008
-
-Richard H. Rand, "Introduction to Maxima", 2010
-
-Robert A. Muenchen and Joseph M. Hilbe, "R for Stata Users", 2010
-
-... and many others!
-
-## Images
-
-Freya Holmér, Mathematical Notation Image from Twitter.
-`https://x.com/FreyaHolmer/status/1436696408506212353/`
-
 
