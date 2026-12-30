@@ -74,7 +74,7 @@ All trademarks are property of their respective owners.
 5.1 About gretl and Installation
 5.2 Gretl Scalars 
 5.3 Gretl Strings
-5.4 Gretl Matricies
+5.4 Gretl matrices
 5.5 Gretl Structured Data Types
 5.6 Gretl Numerical Methods
 5.7 Gretl Numerical Methods
@@ -737,7 +737,7 @@ Otherwise, be patient ...
 
 These help requests are an example of a function in R. All R functions are invoked by calling the name of the function followed by parentheses which may include arguments. One of the most used functions is the c(), or combine function which takes the arguments into a vector.
 
-To quit R enter the exit function without arguments. It will ask the user if they wish to save your workspace image, which means any user-defined objects (vectors, matricies, data frames, lists, functions, etc) created in the session. If the user answers in the affirmative these will be automatically loaded next time they enter the R environment on the same system.
+To quit R enter the exit function without arguments. It will ask the user if they wish to save your workspace image, which means any user-defined objects (vectors, matrices, data frames, lists, functions, etc) created in the session. If the user answers in the affirmative these will be automatically loaded next time they enter the R environment on the same system.
 
 `> q()`
 
@@ -760,10 +760,10 @@ When dealing with datasets of any size beyond the trivial, it is almost certain 
 > read.table("~/mathsprog/R/austpop.txt")
 > austpop <- read.table("~/mathsprog/R/austpop.txt")
 > austpop
-(snip)
+
 > austpop <- read.table("~/mathsprog/R/austpop.txt", header=TRUE)
 > austpop
-(snip)
+
 ```
 
 An alternative is the very flexible scan() function, which can also read data from input streams (e.g., entered data or a file), and can be used to read almost any data type and in fixed or free file format. As part of scan() the 'what' option to specify the field type; with what=character() or what=" " then all the fields will be read as strings. If the data is a mix of numeric, string or complex data then a list can be used.  The default separator for the scan function is any white space (single space, tab, or new line), although this can be changed with the sep option. Unlike the read.table function which returns a data frame, the scan function returns a list or a vector. 
@@ -772,11 +772,11 @@ An alternative is the very flexible scan() function, which can also read data fr
 > scanpop <- scan("~/mathsprog/R/austpop.txt", skip=1)
 Read 100 items
 > scanpop
-(snip)
+
 > scanpop <- scan("~/mathsprog/R/austpop.txt", skip=1, what= list("","","","","","","","","",""))
 Read 10 records
 > scanpop
-(snip)
+
 ```
 
 In addition to these methods of reading data, there are also datasets built into the R, through the dataset package, and in some other packages. These can be listed with the data() function and can either be called directly by name or by the data(package) call.
@@ -786,20 +786,20 @@ In addition to these methods of reading data, there are also datasets built into
 ..
 austres                 Quarterly Time Series of the Number of
                         Australian Residents
-(snip)
+
 > austres
-(snip)
+
 ```
 
 To access data from a particular package, use the package argument. To determine which packages are already installed, use the library() command. 
 
 ```
 > library()
-(snip)
+
 rpart                   Recursive Partitioning
 > data(package="rpart")
 > car90
-(snip)
+
 ```
 
 When called on a data frame or matrix, the edit() function brings an spreadsheet-like environment for data modification. It is common to call 'save' changes under a different name which can be done by reassignment. If the user wishes to modify original file then the fix() function can be used or assignment can be done itself. Note that this must be conducted on a local machine with the X-windows capabilities; not on the cluster.
@@ -908,7 +908,7 @@ The function matrix creates matrices with the arguments data, nrow, ncol, by row
 > #creating a matrix of 20 numbers from a standard normal dist.
 > mat5 <- matrix(rnorm(20), 4)
 > mat5
-(snip)
+
 ```
 
 Some useful matrix functions include dim, cbind, rbind, dimnames. The dim function lists the dimensions of a matrix, whereas cbind and rbind append matrices together via column and row. The dimnames function is used to manipulates row and column names. 
@@ -918,16 +918,16 @@ Some useful matrix functions include dim, cbind, rbind, dimnames. The dim functi
 > v1 <- c(1, 1, 2, 2)
 > mat6 <- cbind(mat5, v1)
 > mat6
-(snip)
+
 > v2 <- c(1:6)
 > mat7 <- rbind(mat6, v2)
 > mat7
-(snip)
+
 > dim(mat7)
 [1] 5 6
 > dimnames(mat7) <- list(NULL, NULL)
 > mat7
-(snip)
+
 ```
 
 Matrix operations use the same symbols as the math operations.
@@ -937,17 +937,17 @@ Matrix operations use the same symbols as the math operations.
 > mat8 <- matrix(1:6, 2)
 > mat9 <- matrix(c(rep(1, 3), rep(2, 3)), 2, byrow = T)
 > mat8
-(snip)
+
 > mat9
-(snip)
+
 > mat8 - mat9
-(snip)
+
 > mat8 + mat9
-(snip)
+
 > mat8 / mat9
-(snip)
+
 > mat8 * mat9
-(snip)
+
 > #inverse
 > solve(mat8[, 2:3])
 > #transpose
@@ -959,15 +959,15 @@ A matrix may be used with a single index matrix in order to (a) assign a vector 
 ```
 > mat10 <- array(1:20, dim=c(4,5))   # Generate a 4 by 5 array.
 > mat10
-(snip)
+
 > i <- array(c(1:3,3:1), dim=c(3,2))
 > i                             # i is a 3 by 2 index array.
-(snip)
+
 > mat10 [i]                          # Extract those elements
 [1] 9 6 3
 > mat10[i] <- 0                     # Replace those elements by zeros.
 > mat10
-(snip)
+
 ```
 
 Arrays can be constructed from vectors by the array function which specify the data vector and the dimension vector as arguments. Elements in the vector will be recycled to fill up all the elements of the array. To create an array of zero values include this as the data vector. Arrays may be used in arithmetic expressions and the result is an array formed by element-by-element operations on the data vector.
@@ -976,10 +976,10 @@ Arrays can be constructed from vectors by the array function which specify the d
 > v <- c(1, 2, 3, 4, 5, 6)
 > A <- array(v, dim=c(3,4,2))
 > A
-(snip)
+
 > Z <- array(0, c(3,4,2))
 > Z
-(snip)
+
 ```
 
 The outer product may be calculated on numeric arrays with the dimension vectors concatenated and the data vector formed from  possible products of elements of the data vectors. The outer product is formed by the special operator `%o%`, or `ab <- outer(a, b, "*")`
@@ -988,12 +988,12 @@ The outer product may be calculated on numeric arrays with the dimension vectors
 > a <- array(1:20, dim=c(4,5))
 > b <- array(21:40, dim=c(4,5))
 > a
-(snip)
+
 > b
-(snip)
+
 > ab <- a %o% b
 > ab
-(snip)
+
 ```
 
 
@@ -1050,9 +1050,9 @@ Image files can be attached, thus making objects in the file available on reques
 > accountants$loot <- loot * 1.5 # will actually change the value in accountants
 > detach(accountants)
 > newloot
-(snip)
+
 > accountants
-(snip)
+
 ```
 Data frames are considered very useful if one is working with different problems in the same working directory as they allow for many temporary modifications.
 
@@ -1410,12 +1410,12 @@ The operator `%*%` is used for matrix multiplication. If A and B are square matr
 ```
 > a <- array (1:4, dim=c(2,2))
 > a
-(snip)
+
 > b <- array (1:4, dim=c(2,2))
 > b
-(snip)
+
 > a * b
-(snip)
+
 > a %*% b
 ```
 
@@ -1434,11 +1434,11 @@ Single value composition is represented by the function svd(M), which takes a ma
  
 ```
 > svd(a)
-(snip)
+
 > absdetA <- prod(svd(A)$d)
-(snip)
+
 > det(A)
-(snip)
+
 ```
 
 The function lsfit() returns a list giving results of a least squares fitting procedure, where the first argument represents the design matrix, and the second the vector of observations, whereas the function ls.diag(), provides regression diagnostics. A preferred function is, however, lm() to fit linear models, which can also be used to carry out regression, single stratum analysis of variance and analysis of covariance. This will be reviewed later in this chapter.
@@ -1452,7 +1452,7 @@ The repeat loop it will execute a block of commands until (repeat-until) it reac
 ```
 > for (celsius in 25:30)
 +  print(c(celsius, 9/5*celsius + 32))
-(snip)
+
 ```
 
 A while() loop will execute a block of commands (do-while) until the condition is no longer satisfied, and takes the general form of while(cond) expr. A next statement can skip part of the loop, and a break will end it. 
@@ -1460,7 +1460,7 @@ A while() loop will execute a block of commands (do-while) until the condition i
 ```
 > i <- 0 
 > while(i < 5) {i <- i+1; if (i == 3) next; print(i);} 
-(snip) 
+ 
 ```
 
 The for loop of the R language is written in the form  for (i in vector) {expr1; expr2 ...}. A break statement can be used to terminate the loop abruptly. 
@@ -1476,7 +1476,7 @@ The for loop of the R language is written in the form  for (i in vector) {expr1;
 +    str <- paste(element,"is current element",sep=" ") 
 +    print(str) 
 +} 
-(snip) 
+ 
 ```
 
 The if condition has already been encountered in the loops above as conditional tests. It can be expanded into a general form as if (condition) {exp} else {exp}  and can be nested. 
@@ -1569,7 +1569,7 @@ The very short but complex function below computes Fibonacci numbers recursively
 ```
 > fib <- function(n) if (n>2) c(fib(n-1),sum(tail(fib(n-1),2))) else if (n>=0) rep(1,n) 
 > fib(17) 
-(snip)
+
 ```
 
 
@@ -1586,17 +1586,17 @@ Using the library MASS, a data-frame of some fifty-four classical European paint
 > school = painters$School 
 > school.freq = table(school)
 > school.freq 
-(snip)
+
 > help(painters)
 > cbind(school.freq) 
-(snip)
+
 > school.relfreq = school.freq / nrow(painters) 
 > school.relfreq 
-(snip)
+
 > cbind(school.relfreq) 
-(snip)
+
 > tapply(painters$Composition, painters$School, mean) 
-(snip)
+
 ```
 
 As another example, is the mean income, in thousands, for accountants in Australia can determined by the incomes vector established previously:
@@ -1670,7 +1670,7 @@ From an univariate data set its distribution can be examined in many ways. Two s
 > fivenum(eruptions)
 [1] 1.6000 2.1585 4.0000 4.4585 5.1000
 > stem(eruptions)
-(snip)
+
 > hist(eruptions)
 ## make the bins smaller, make a plot of density
 > hist(eruptions, seq(1.6, 5.2, 0.2), prob=TRUE)
@@ -1707,7 +1707,7 @@ R provides a suite of functions and facilities that make statistical models rela
 
 ```
 > head(faithful)
-(snip)
+
 > duration = faithful$eruptions 
 > mean(duration)  
  [1] 3.487783
@@ -1746,11 +1746,11 @@ R also provides various tools for interval estimations, to estimate population p
 > library(MASS)
 > help(survey)
 > head(survey) 
-(snip)
+
 >mean(height.survey)
 [1] NA
 > mean(height.survey, na.rm=TRUE) # Not everyone answered
-(snip)
+
 > height.response = na.omit(survey$Height) # filter out non-responses
 > n = length(height.response) 
 > sigma = 9.48                   # population standard deviation 
@@ -1762,7 +1762,7 @@ R also provides various tools for interval estimations, to estimate population p
 > xbar + c(-E, E) 
 [1] 171.10 173.67 # 95% confidence
 > t.test(height.response) # unknown standard deviation with 95% confidence
-(snip)
+
 ```
 
 R also provides functions for hypothesis testing from a population. For example, consider the claim that a vehicle only requires a service every 10,000 kilometers, but after thirty tests, a service was required every 9,900 kilometers. From this test population the standard deviation is 120 hours. With a .05 significance level, the claim can be rejected with the following:
@@ -2186,7 +2186,7 @@ This error message has several parts, and gives you quite a bit of information t
 
 ## 3.3 Data and Argumentation Types
 
-Octave primaily operates on scalars, vectors, and matrices. An scalar is a number with magnitude (e.g., [10]), a vector is magnitude and direction ([10, 20, 30]) and a matrix is an array ([10, 20, 30; 1, 2, 3)]. Note that a vector can be expressed as row or field (e.g., [10, 20, 30] or [10;20;30], and a matrix can have one or more rows, or one or more fields. A vector can be considered to be a matrix with an array of 1, and a scalar can be considered as an array with one element. Thus scalars, vectors, and matricies are all matrices (of a sort). Matricies are either entered as an explicit list, generated by functions, created in .m files, or loaded from external files.
+Octave primaily operates on scalars, vectors, and matrices. An scalar is a number with magnitude (e.g., [10]), a vector is magnitude and direction ([10, 20, 30]) and a matrix is an array ([10, 20, 30; 1, 2, 3)]. Note that a vector can be expressed as row or field (e.g., [10, 20, 30] or [10;20;30], and a matrix can have one or more rows, or one or more fields. A vector can be considered to be a matrix with an array of 1, and a scalar can be considered as an array with one element. Thus scalars, vectors, and matrices are all matrices (of a sort). matrices are either entered as an explicit list, generated by functions, created in .m files, or loaded from external files.
 
 Octave includes a number of built-in data types, including real and complex scalars and matrices, character strings, a data structure type, and an array that can contain all data types. A numeric constant may be a scalar, a vector, or a matrix, and it may contain complex values. A scalar is a single number that can be an integer, a decimal fraction, a number in scientific notation, or a complex number. By default numeric constants are represented within Octave in double-precision floating point format. A string constant consists of a sequence of characters, of any length, enclosed in either double-quote or single-quote marks. However, as the single quotation mark is also used as the transpose operator most Ocatve users consider the double quotation marks to be preferable.
 
@@ -2197,12 +2197,12 @@ octave:1> x.a = 1;
 octave:2> x.b = [1, 2; 3, 4]; 
 octave:3> x.c = "string"; 
 octave:4> x 
-(snip)
+
 octave:5:> y = {"a string", rand(2, 2)};
 octave:5:> y{1:2}
-(snip)
+
 octave:6:> y{3} = 3;
-(snip)
+
 ```
 
 The final data container of note deserves special mention as it is so common as both an input and an output argument type; comma-separated lists. Elements of a cell array can be extracted into a comma separated list with the { and } operators and using [ and ], elements can be concatenated into an array. 
@@ -2211,7 +2211,7 @@ The final data container of note deserves special mention as it is so common as 
 octave:7:> z{3} = 3;
 octave:8> a = {1, [2, 3], 4, 5, 6}; 
 octave:9> b = [a{1:4}] 
-(snip)
+
 ```
 
 ## 3.4 Numerical Data Types
@@ -2222,16 +2222,16 @@ Octave also supports integer matrices, both signed and unsigned represented by 8
 
 ```
 octave:26> float = rand (2, 2)
-(snip)
+
 octave:27> integer = int32 (float)
-(snip)
+
 ```
 
 In Octave, the size of a matrix is determined automatically. but it is up to the user to ensure that the rows and columns match.
 
 ```
 octave:1> octa = [1, 2; 3, 4]
-(snip)
+
 octave:2> [octa, octa ]
 octave:3>  [octa, 1 ]
 error: horizontal dimensions mismatch (2x2 vs 1x1)
@@ -2242,11 +2242,11 @@ Whitespace is important - sometimes. For example, where there is no ambiguity in
 ```
 octave:3>  octa = [ 1 2
 >            3 4 ]
-(snip)
+
 octave:4> [ 1 - 1 ]
 ans = 0
 octave:5>   [ 1 -1 ]
-(snip)
+
 ```
 
 Because the single quote character (') is used as both a transpose character and for quotating strings, this is another potential source of confusion.
@@ -2255,9 +2255,9 @@ Because the single quote character (') is used as both a transpose character and
 octave:15> var = 1
 var =  1
 octave:16> [ 1 var' ]
-(snip)
+
 octave:17> [ 1 var ' ]
-(snip)
+
 octave:17> [ a 'var' ]
 ans = var
 ```
@@ -2376,11 +2376,11 @@ When there are two matrices of the same size, element by element operations can 
 
 ```
 octave:11> A1 = [1, 6, 3; 2, 7, 4]
-(snip)
+
 octave:12> A2 = [2, 7, 2; 7, 3, 9]
-(snip)
+
 octave:13> A1 ./ A2
-(snip)
+
 ```
 
 The dot divide (./) operator is used perform element by element division. There are similar operators for addition (.+), subtraction (.-), multiplication (.*) and exponentiation (.^). In addition Octave also has a syntax for left division (\), which is equivalent of inverse(x) * y, and element-by-element left division (.\), and transpose (.'). Note that when a potentially ambigious statement is made (e.g., 1./m) Octave by default treats the dot as part of the operator, rather than the constant i.e., (1)./m, rather than (1.)/m.
@@ -2418,7 +2418,7 @@ ans =  34
 
 Stepping outside of the major square for a moment, Octave can also carry out set operations. There are different core set operations in octave basically Octave can use vector, cell arrays or matrix as its set input operation.
 
-Given two simple matricies, union, intersection, can be illustrated as follows:
+Given two simple matrices, union, intersection, can be illustrated as follows:
 
 ```
 octave:19> Aset=[1 2 3]
@@ -2454,15 +2454,15 @@ d100 =
    58   97   86   95   29   28   86   66   20   9
 ```
 
-Remember that indicies begin with 0. 
+Remember that indices begin with 0. 
 
-Matrices can be concatenated by adding existing matricies together or by providing a mathematic operation on them. For example, starting with the initial example, another set of rows and columns may be added. e.g.,
+Matrices can be concatenated by adding existing matrices together or by providing a mathematic operation on them. For example, starting with the initial example, another set of rows and columns may be added. e.g.,
 
 ```
 octave:20> A = [16 3 2 13; 5 10 11 8; 9 6 7 12; 4 15 14 1]
-(snip)
+
 octave:21> B = [A A+32; A+48 A+16]
-(snip)
+
 ```
 
 The following is a list of some of the common functions for matrix manipulation available in Octave. 
@@ -2485,7 +2485,7 @@ Index expressions in Octave permit the referencing or extracting selected elemen
 
 ```
 octave:22> z=[4 3 ; 2 1]
-(snip)
+
 octave:25> z(1,3)
 error: A(I,J): column index out of bounds; value 3 out of bound 2
 octave:26> z(2,1)
@@ -2540,7 +2540,7 @@ Polynominal multiplication is carried out by vector convolutions. This can be de
 ```
 octave:31> q = [1, 1];
 octave:37> r = conv(p, q)
-(snip)
+
 ```
 
 Division is represented by deconvolving two vectors such that where [b, r] = deconv (y, a) solves for b and r such that y = conv (a, b) + r . If y and a are polynomial coefficient vectors, b will contain the  coefficients of the polynomial quotient and R will be a remainder
@@ -2556,7 +2556,7 @@ error: operator +: nonconformant arguments (op1 is 1x3, op2 is 1x2)
 error: evaluating binary operator `+' near line 22, column 3
 octave:41> q = [0, 1, 1];
 octave:42> p + q
-(snip)
+
 octave:43> polyout(ans, 'x')
 1*x^2 + 1*x^1 + 0
 ```
@@ -2587,11 +2587,11 @@ The function lambda = eig(A) returns the eigenvalues for A in the lector lambda,
 
 ```
 octave:46> lambda = eig(A)
-(snip)
+
 octave:47> [V, lambda] = eig(A)
-(snip)
+
 octave:48> A1 = V*lambda*inv(V)
-(snip)
+
 ```
 
 In linear algebra an n-by-n (square) matrix A is called invertible (nonsingular or nondegenerate) if there exists an n-by-n matrix B such that AB = BA = In denotes the n-by-n identity matrix and the multiplication used is ordinary matrix multiplication. If this is the case, then the matrix B is uniquely determined by A and is called the inverse of A, denoted by A−1. 
@@ -2696,7 +2696,7 @@ Normally an Octave user will want to save the functions that they written for la
 ```
 octave:12> path 
 Octave's search path contains the following directories: 
-(snip)
+
 octave:14> addpath("~/mathsprog/octave") 
 octave:12> path 
 (path)
@@ -2783,7 +2783,7 @@ while (i <= 10)
 	i++;
 endwhile
 fib
-(snip)
+
 ```
 
 A variation is the do-until statement with the main difference is the conditional test occurs after an  initial execution of the body. The general structure is: do body until (condition). The Fibonacci sequence is illustrated again:
@@ -2814,12 +2814,12 @@ Within Octave is it also possible to iterate over matrices or cell arrays using 
 for i = [1,3;2,4]
 	i
 endfor
-(snip)
+
 # Cell array loop
 for i = {1,"two";"three",4}
 	 i
 endfor
-(snip)
+
 ```
 
 Loops can be escaped with the break statement, which exits the innermost loop that encloses it. Naturally enough, it can only be used within the body of a loop. The following example finds the smallest divisor of a given integer, and identifies prime numbers. It uses a break statement to escape the first while statement when the remainder equals zero, proceeding immediately to the next statement following the loop.
@@ -3895,7 +3895,7 @@ Two packages of functions are also used in Maxima for martices, `vect` and `eige
 
 For example, the `eigenvectors (M)` (`eivects (M)`) function calculates the eigenvectors of the matrix `M` and returns a list of two elements. The first being is a list of the eigenvalues of `M` and a list of the multiplicities of the eigenvalues. The second is a list of lists of eigenvectors. There is one list of eigenvectors for each eigenvalue. There may be one or more eigenvectors in each list. The function `eigenvalues (M)` (or its abbreviated form `eivals (M)`) returns a list of two lists containing the eigenvalues of the matrix `M`. The first sublist of the return value is the list of eigenvalues of the matrix, and the second sublist is the list of the multiplicities of the eigenvalues in their corresponding order. Also requiring the `load ("eigen")` package, the `columnvector(L)` (or `covect (L)`) function returns a matrix of one column and length (L) rows, containing the elements of the list L.
 
-In addition to these there are several basic functions which are preloaded and available for matricies and linear algebra. The function `addcol (M, list_1, ..., list_n)` will appends the columns given by the one or more lists (or matrices) onto the matrix `M`. The function `addrow (M, list_1, ... , list_n)`, will, as the name indicates, carry out the same behaviour but by adding rows. The `adjoint (M)` function will returns the adjoint of the matrix `M`, the transpose of the matrix of cofactors of M. 
+In addition to these there are several basic functions which are preloaded and available for matrices and linear algebra. The function `addcol (M, list_1, ..., list_n)` will appends the columns given by the one or more lists (or matrices) onto the matrix `M`. The function `addrow (M, list_1, ... , list_n)`, will, as the name indicates, carry out the same behaviour but by adding rows. The `adjoint (M)` function will returns the adjoint of the matrix `M`, the transpose of the matrix of cofactors of M. 
 
 As a selection function `col (M, i)` which returns the i'th column of the matrix `M`; the return value is also a matrix. Unsurprisingly, there is also a `row (M, i)` function which returns the i'th row of the matrix `M`. The return value is also a matrix. The `list_matrix_entries (M)` returns a list containing the elements of the matrix M.
 
@@ -4107,7 +4107,7 @@ s2
 Note that strings may be arbitrarily long and can contain special characters such as line breaks and tabs. Thus many command-line 
 functions can be performed in Gretl.
 
-## 5.4 Gretl Matricies
+## 5.4 Gretl matrices
 
 Matrices are one- or two-dimensional arrays of double-precision floating-point numbers. Matrix elements have a [r,c] syntax, where 
 indexing starts at 1. For example, X[3,4] indicates the element of X on the third row, fourth column. If the only one row (column), 
@@ -4435,7 +4435,7 @@ Julia's promise is substantial. With recent developments in just-in-time compile
 
 There are essentially three different ways to run Julia. The first is through an interactive mode, which is excellent for testing, exploration, debugging, and other times when immediate feedback is required. A second method is through script files; Julia files end a .jl and are executed with `julia script_name.jl`. A third method is like a UNIX-style script with the path to the executable as the initial line, often `#/usr/bin/julia`. In a high-performance computing enviroment, the most common method, at least in job numbers, is to invoke a module for a version and compiler of Julia and include the execution of a script as part of the job submission.
 
-Like any programming languages there are specific quirks with Julia. Comments begin with `#`, wheras multi-line comments begin with a `#=` and end with a `=#`. When running interactively, a `;` after a command suppresses output. Indentation doesn't matter, but empty spaces sometimes do. For example, functions must have the parenthesis with the inputs strictly attached to them, e.g.: `println(x)` rather than `println (x)`. As an important note, Julia's arrays and other data structures start their indicies at 1, rather than 0.
+Like any programming languages there are specific quirks with Julia. Comments begin with `#`, wheras multi-line comments begin with a `#=` and end with a `=#`. When running interactively, a `;` after a command suppresses output. Indentation doesn't matter, but empty spaces sometimes do. For example, functions must have the parenthesis with the inputs strictly attached to them, e.g.: `println(x)` rather than `println (x)`. As an important note, Julia's arrays and other data structures start their indices at 1, rather than 0.
 
 ## 5.10 Julia Variables and Types
 
@@ -4541,7 +4541,7 @@ myWeight(90, 24.79) # Jupiter
 
 **Arrays**
 
-Julia's data structures include arrays, tuples, and dictionaries. Arrays include vectors and matricies. A vector is a one-dimensional array 
+Julia's data structures include arrays, tuples, and dictionaries. Arrays include vectors and matrices. A vector is a one-dimensional array 
 of a list of ordered data with a common datatype. The following are examples of vectors.
 
 ```
@@ -4551,7 +4551,7 @@ my_ints = [2, 10, 1729]
 ```
 
 Members of an array can be accessed with the syntax: array_name[element_number], e.g., `my_strings[2]` would access "That string". Note that 
-in Julia array indicies start at 1, not 0. 
+in Julia array indices start at 1, not 0. 
 
 An `append!` function can add an element to an array, e.g., `append!(my_ints,42)`. Attempts to append elements to an array with a different 
 type will result in an error. Check the type with the `typeof` function (e.g., `typeof(my_ints)`.
@@ -4876,18 +4876,44 @@ save myauto
 
 ## 5.16 Stata in Parallel Mode and HPC Job Submission
 
-* stata_parallel.do
-version 18
-set processors 16
+Parallelisation advantages in Stata are best realised in batch mode where, assuming licensing is in place, it can run multi-threaded. As with similar systems, load the required modules. In the gitbhug repository for this book there is a benchmark.do which can be used to explore different distributions of cores to the  task.
 
-* Example task: bootstrap regression on a dataset
-sysuse auto, clear
-expand 10000
-bootstrap: logistic foreign price gear_ratio
+An example Slurm job submission script would include:
 
+#!/bin/bash
+#SBATCH --job-name=2022Stata-test.slurm
 
+# Run with two threads
+#SBATCH --ntasks=1 
+#SBATCH --cpus-per-task=4
 
-Parallelisation advantages in Stata are best realised in batch mode. 
+# set your minimum acceptable walltime=days-hours:minutes:seconds
+#SBATCH -t 0:15:00
+
+# Load the environment variables
+module purge
+module load Stata/16-legacy
+
+stata-mp < benchmark.do > benchmark.log 
+
+Note the different executable, stata-mp. The benchmark.do file requires adjustment to fit the number of cores or the size of the test.
+
+* ====================================================================
+* STATA BENCHMARK SCRIPT (benchmark.do)
+* Measures performance of core commands and parallel scalability
+* ====================================================================
+clear all
+set more off
+
+* Set the number of threads if you are using Stata/MP
+* set processors 4  // Uncomment and adjust to test specific core counts
+
+local reps = 100 // Adjust if you want a quicker or longer test
+
+set obs 100000
+set seed 12345
+
+Naturally enough, Stata can also be used with job arrays, dependencies and standard job submission parameters.
 
 ## 5.17 Grace for Plotting
 
