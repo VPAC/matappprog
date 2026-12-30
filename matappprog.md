@@ -122,7 +122,7 @@ Thanks are given to the Victorian Partnership of Advanced Computing for the time
 
 Lev Lafayette
  
-## 1.0 Linux Shell Tools, bc, Datamash
+## 1.0 Linux Shell Tools
 
 ### 1.1 Shell Arithmetic
 
