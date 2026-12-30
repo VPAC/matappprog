@@ -18,6 +18,6 @@ The Repository
 
 The most recent version of this book "Mathematical Applications and Programming : R, Octave, and Maxima" (ISBN 978-0-9943373-2-0) is kept on the VPAC github (`https://github.com/VPAC/matappprog`). Programs and PBS submission scripts and other associated files are included in each directory according to the chapter number.
 
-![ISBN Barcode](https://github.com/VPAC/superlinux/blob/master/isbn-978-0-9943373-2-0.png)
+![ISBN Barcode](./isbn-978-0-9943373-2-0.png)
 
 
