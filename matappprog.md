@@ -2069,7 +2069,7 @@ module load R/2.15.1-gcc
 R CMD BATCH --vanilla xvalidate.R xvalidate.out
 ```
 
-# 3.0 Numerical Computations with Octave
+# 3.0 Numerical Computation with Octave
 
 ## 3.1 About Octave and Setup
 
