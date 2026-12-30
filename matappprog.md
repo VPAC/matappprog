@@ -4948,12 +4948,23 @@ xmgrace -batch batch.bfile -nosafe -hardcopy
 -batch <file>: Executes the specified batch command file after startup. 
 ```
 
-
 # Bibliography and Source Material
 
-David Bloom, Benton Clarke, M183 Statistical Methods Course Notes, Murdoch University, 1985 (FP 1984)
+## Books
 
-Ronald E. Walpole, Introduction to Statistics (third edition), McMillan, 1982
+The R Core Team, "R: A Language and Environment for Statistical Computing", 2016
+
+John W. Eaton, David Bateman, Søren Hauberg, and Rik Wehbring. "GNU Octave: Free Your Numbers", 2015
+
+Mathworks, "MATLAB 7 Getting Started Guide", 2008
+
+Richard H. Rand, "Introduction to Maxima", 2010
+
+Robert A. Muenchen and Joseph M. Hilbe, "R for Stata Users", 2010
+
+... and many others!
+
+## Images
 
 Freya Holmér, Mathematical Notation Image from Twitter.
 `https://x.com/FreyaHolmer/status/1436696408506212353/`
